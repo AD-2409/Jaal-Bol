@@ -1,122 +1,141 @@
-YкчКx-ощ▄j╫Эвыi║┌+Кзj[hСщ▄вщэч^╡NЛZЦЛнжыeКwм╒┴ЕНнЕЭФБН╜┤╣йЕЕ▒Й╜░╣Е┴└╣┘╜еНФ()е╡┴╜╔╨БН╜┤╣йЕЕ▒Й╜░╣Е┴└╣╡╜СХ░╣┴┴1Е╣Э╒ЕЭФ)е╡┴╜╔╨БН╜┤╣йЕЕ▒Й╜░╣Е┴└╣╡╜СХ░╣Е╤Нб╔ЕЩ╨)е╡┴╜╔╨БН╜┤╣йЕЕ▒Й╜░╣Е┴└╣╡╜СХ░╣!Е╔Й╜╒╔]ХЕ╤бХ╚)е╡┴╜╔╨БН╜┤╣йЕЕ▒Й╜░╣Е┴└╣╡╜СХ░╣A╔еНХ╜╡┴Е╔е═╜╣IХ═╒▒╨)е╡┴╜╔╨БН╜┤╣йЕЕ▒Й╜░╣Е┴└╣╡╜СХ░╣MЕЩХ╤х1Х┘Х░()╜ЙйХН╨Б1╜НЕ▒ещХСIХ═┴╜╣СХ╚Бь((АААБЩ╒╕Б▌Х▒Н╜╡Х╔ХХ╤е╣Ьб▒Е╣Э╒ЕЭФшБ┴┴1Е╣Э╒ЕЭФдшБM╤╔е╣ЬАЇБ▌бХ╕Аб▒Е╣Э╒ЕЭФдБь(АААААААБ┴┴1Е╣Э╒ЕЭФ╣	91$А┤°АЛВЪгВЪ╗ВЪуВЮ7ВЪWВЪ√ВЪ└░ГВЪsВЪ√ВЪ╚ГВЪ│ВЪ╚╖ВЪ<ГВЪуВЮ7ВЪ│ВЪ√ВЪ_ВЪУВЪ╗ВЦРГВЪуВЪ╗ВЮВЪЫВЮ7ВЪ├ВЮВЪ└ГВЪ[ВЪ│ВЪ└░ГВЪ╗ВЪ√ВЪoВЮВЪ└ГВЪЫВЪ√ВЪ╕ГВЪ│ВЪ°ГВЪВЪлВЪгВЪ√ВЪ└ГВЪ├ВЮ/ВЪsВЪ_ВЪ√ВЪ└ГВЪsВЪ√ВЪгВЪУВЮГВЪ╗ВЪ√ВЪВЪWВЮ7ВЪ├ВЮ/ВЪпВЮ/ВЪаГВЪ│ВЮ/ВЪУВЪ√ВЪ╗ВЮГВЪkВЪ√ВЪиГВЪЫВЪ ВЪгВЦРИ(АААААААБ┴┴1Е╣Э╒ЕЭФ╣51e14А┤°АЛВ╥гВ╥╗В╥уВ╓7В╥WВ╥√В╥├В╥░ГВ╥sВ╥√В╓ЇГВ╥│В╓/В╥╦В╥ В╥╦В╓В╥WВ╓7В╥WВ╓4ГВ╥уВ╓7В╥╫В╥√В╥_В╥УВ╥╕ГВ╥WВ╥В╓ЇГВ╥╫В╥ В╥╫В╥├В╥gВ╓7В╥gВ╓√В╥WВ╓7В╥WВ╓В╥ГВ╥╗В╓В╓ьГВ╥╫В╥ В╥╦В╥┐В╓7В╥WВ╓7В╥WВ╓В╥ГВ╥╫В╥├В╓В╥╗В╥√В╥гВ╥ГВ╥├В╓В╥[В╥лВ╓7В╥лВ╓В╥В╓В╥УВ╓7В╥УВ╥√В╥гВ╓В╥ГВ╥╗В╓#В╥WВ╓7В╥WВ╓4ГВ╥│В╥В╓7В╥В╓шГВ╥В╥╗В╓єВ╥УВ╓7В╥УВ╓В╥T╕И(АААААААБ┴┴1Е╣Э╒ЕЭФ╣-99А┤°АЛВ╩гВ╩╗В╩уВ╬7В╩WВ╩√В╩└░ГВ╩sВ╩√В╩╦В╬4ГВ╩│В╬/В╩╦В╬7К3В╩_В╬ГВ╩уВ╬7В╩╫В╩√В╩_В╩Р╕ГВ╩уВ╩╗В╬В╩ЫВ╬7В╩├В╩ШГВ╩уВ╬7В╩ЧВ╩ В╩УВ╩№░ГВ╩╗В╬В╩гВ╩ В╩аГВ╩│В╬В╩╦В╬ГВ╩В╩ЧВ╩╫В╩°ГВ╩_В╩╧В╩ В╩WВ╬ГВ╩ЫВ╩√В╩[В╩╦В╩ В╩уВ╩╦В╬ГВ╩╗В╬#В╩WВ╬4ГВ╩KВ╩УВ╬7В╩УВ╩№ГВ╩╗В╩√В╩УВ╩гВ╩√В╩ЗВ╩№╕И(АААААААБ┴┴1Е╣Э╒ЕЭФ╣Q5%0А┤°АЛВ║╫В║ПВ║WВ╛7В║WВ║╗В╛4░ГВ║sВ║√В║╦В╛4ГВ║лВ╛/В║╦В╛4ГВ║kВ╛В║┐В║╦В║ В║WВ╛7В║WВ╛ГВ║╫В║├В║╫В╛В║╟В╛7В║WВ║ В║╟В╛/В║╗В╛4╕ГВ║WВ║В║╦В╛4ГВ║гВ║ В║╦В╛ ░ГВ║╗В╛В║зВ╛4ГВ║╫В║ В║╦В╛ ГВ║В║╦В╛7В║╦В║УВ╛Нz╓┌$z{-ощ▄j╫ЭvRфTфt─Х4В╙т$Т6ўV╞BцўBЖV"FЖB6╞V&╟ТўfW"FЖR&6╢w&ўVцBцЎЧ6Rт╞V6R&WVB6╞ўv╟Тт в╨авgVт6fVD╓W76vRЖ╞цwVvSв╞цwVvR┬FўF─Цч#вЦчB┬Ч4Ўff╞ЦцSв&ЎЎ╞VтУв7G&Ццr╥vЖVтЖ╞цwVvRТ░в╞цwVvRф$Tфt─Т╙тЦbЖЧ4Ўff╞ЦцRТ.(+ТGFўF─Цч"
-h^
-j╛
-k.
-kю
-h~
-jО
-xr
-kО
-x~
-j╥
-kЮ
-j■
-k╬
-x~
-i╛
-x~
-ZB
-jО
-x~
-i■
-i>
-j■
-k╬
-kю
-k
-x▐
-iR
-h■
-k.
-xr
-kО
-k■
-iЮ
-x▐
-iR
-kЮ
-j╬
-x~
-ZB"V╟6R.(+ТGFўF─Цч"
-kО
-x~
-j╥
-i^
-k
-kт
-kЮ
-j■
-k╬
-x~
-i╛
-x~
-ZB в╞цwVvRф╘─Ф─╥╙тЦbЖЧ4Ўff╞ЦцRТ.(+ТGFўF─Цч"I>J╛X▐(╬K.XОJОKюJ■KЄKОX~K^X╥IоXnJ■X▐JNXтJОXnKX▐KX▐(╬K^[╬I^X▐I^X╥K^KXJюX▐JоX╛[тKОK■IЮX▐I^X╥HnI^XH"т"V╟6R.(+ТGFўF─Цч"KОX~K^X╥IоXnJ■X▐JNXт в╞цwVvRф┤ффD╙тЦbЖЧ4Ўff╞ЦцRТ.(+ТGFўF─Цч"(n*╛8▐(╬+.8О*О8▐(╬*О+.8▐+.+Є+О8~+^8╥(n)~+■*n8bт*О8n)■8▐(╬+^+8▐)^8╥*╬(.*n+ю)r+О+■(.)^8╥(n)~8*N8▐*N*n8bт"V╟6R.(+ТGFўF─Цч"+О8~+^8╥*ю+ю*+.+ю)~+■*n8bт в╞цwVvRхD╘Ф┬╙тЦbЖЧ4Ўff╞ЦцRТ.(+ТGFўF─Цч"
-шn
-ш>
-ъо
-°▐
-ы.
-°О
-ъЮ
-ы■
-ы.
-°╥
-що
-°~
-ъю
-ы■
-щ^
-°▐
-щ^
-ъо
-°▐
-ъо
-щ■
-°▐
-щ■
-ъN
-°т
-ъО
-°n
-щ■
-°▐
-ы^
-°о
-ы
-°▐
-щ^
-°╥
-ы^
-ъО
-°▐
-ъN
-ъN
-°
-ъю
-°╥
-що
-ы■
-щЮ
-°▐
-щ^
-°╥
-шn
-щ^
-°
-ъю
-°╥т"V╟6R.(+ТGFўF─Цч"
-що
-°~
-ъю
-ы■
-щ^
-°▐
-щ^
-ъо
-°▐
-ъо
-щ■
-°▐
-щ■
-ъN
-°т в╞цwVvRфTфt─Х4В╙тЦbЖЧ4Ўff╞ЦцRТ%6fVB(+ТGFўF─Цч"Ўff╞ЦцRтЧBvЦ╞┬7Цц2WFЎ╓FЦ6╞╟ТvЖVтцWGvў&▓&WGW&ч2т"V╟6R%6fVB(+ТGFўF─Цч"FЄЦўW"FЦ╟ТV&цЦцw2т в╨з╨
+package com.jaalbol.app.voice
+
+import com.jaalbol.app.model.AppLanguage
+import com.jaalbol.app.model.CatchDraft
+import com.jaalbol.app.model.HarbourWeather
+import com.jaalbol.app.model.PriceComparisonResult
+import com.jaalbol.app.model.SafetyLevel
+
+object LocalizedResponder {
+
+    fun welcomeGreeting(language: AppLanguage): String = when (language) {
+        AppLanguage.BENGALI -> "ржиржорж╕рзНржХрж╛рж░, ржЬрж╛рж▓ ржмрж▓-ржП рж╕рзНржмрж╛ржЧрждржоред рж╕ржорзБржжрзНрж░рзЗрж░ ржЦржмрж░, ржорж╛ржЫрзЗрж░ ржжрж╛ржо ржмрж╛ ржЖржкржирж╛рж░ рж░рзЛржЬржЧрж╛рж░ ржЬрж╛ржирждрзЗ ржорж╛ржЗржХрзНрж░рзЛржлрзЛржи ржмрзЛрждрж╛ржорзЗ ржЪрж╛ржк ржжрж┐ржиред"
+        AppLanguage.MALAYALAM -> "р┤ир┤ор┤╕р╡Нр┤Хр┤╛р┤░р┤В, р┤Ьр┤╛р╡╜ р┤мр╡Лр┤▓р┤┐р┤▓р╡Зр┤Хр╡Нр┤Хр╡Н р┤╕р╡Нр┤╡р┤╛р┤Чр┤др┤В. р┤Хр┤Яр╡╜ р┤╡р┤┐р┤╡р┤░р┤Щр╡Нр┤Щр╡╛р┤Хр╡Нр┤Хр╡Бр┤В р┤ор╡Ар╡╗ р┤╡р┤┐р┤▓р┤пр╡Нр┤Хр╡Нр┤Хр╡Бр┤В р┤╡р┤░р╡Бр┤ор┤╛р┤ир┤В р┤░р╡Зр┤Цр┤кр╡Нр┤кр╡Жр┤Яр╡Бр┤др╡Нр┤др┤╛р┤ир╡Бр┤В р┤ор╡Ир┤Хр╡Нр┤Хр╡Н р┤мр┤Яр╡Нр┤Яр╡║ р┤Ер┤ор╡╝р┤др╡Нр┤др╡Бр┤Х."
+        AppLanguage.KANNADA -> "р▓ир▓ор▓╕р│Нр▓Хр▓╛р▓░, р▓Ьр▓╛р▓▓р│Н р▓мр│Лр▓▓р│НтАМр▓Чр│Ж р▓╕р│Нр▓╡р▓╛р▓Чр▓д. р▓╕р▓ор│Бр▓жр│Нр▓░р▓ж р▓╕р│Нр▓ер▓┐р▓др▓┐, р▓ор│Ар▓ир▓┐р▓и р▓мр│Жр▓▓р│Ж р▓Ер▓ер▓╡р▓╛ р▓Чр▓│р▓┐р▓Хр│Ж р▓жр▓╛р▓Цр▓▓р▓┐р▓╕р▓▓р│Б р▓ор│Ир▓Хр│Н р▓Тр▓др│Нр▓др▓┐ р▓ор▓╛р▓др▓ир▓╛р▓бр▓┐."
+        AppLanguage.TAMIL -> "ро╡рогроХрпНроХроорпН, роЬро╛ро▓рпН рокрпЛро▓рпН роЪрпЖропро▓ро┐роХрпНроХрпБ ро╡ро░ро╡рпЗро▒рпНроХро┐ро▒рпЛроорпН. роХроЯро▓рпН роиро┐ро▓рпИ, роорпАройрпН ро╡ро┐ро▓рпИ роЕро▓рпНро▓родрпБ ро╡ро░рпБрооро╛ройроорпН роЕро▒ро┐роп роорпИроХрпН рокрпКродрпНродро╛ройрпИ роЕро┤рпБродрпНродро╡рпБроорпН."
+        AppLanguage.ENGLISH -> "Welcome to Jaal Bol. Tap the microphone button to check sea safety, harbour fish prices, or log your catch."
+    }
+
+    fun safetyResponse(
+        language: AppLanguage,
+        weather: HarbourWeather?,
+        harbourName: String
+    ): String {
+        if (weather == null || weather.safetyLevel == SafetyLevel.UNAVAILABLE) {
+            return when (language) {
+                AppLanguage.BENGALI -> "$harbourName-рж░ ржирж┐рж░рзНржнрж░ржпрзЛржЧрзНржп ржЖржмрж╣рж╛ржУржпрж╝рж╛рж░ рждржерзНржп ржПржЦржи ржкрж╛ржУржпрж╝рж╛ ржпрж╛ржЪрзНржЫрзЗ ржирж╛ред ржжржпрж╝рж╛ ржХрж░рзЗ ржпрж╛ржЪрж╛ржЗ ржирж╛ ржХрж░рзЗ рж╕ржорзБржжрзНрж░рзЗ ржпрж╛ржмрзЗржи ржирж╛ред"
+                AppLanguage.MALAYALAM -> "$harbourName р┤кр╡Нр┤░р┤жр╡Зр┤╢р┤др╡Нр┤др╡Ж р┤Хр╡Гр┤др╡Нр┤пр┤ор┤╛р┤п р┤Хр┤╛р┤▓р┤╛р┤╡р┤╕р╡Нр┤ер┤╛ р┤╡р┤┐р┤╡р┤░р┤В р┤Зр┤кр╡Нр┤кр╡Лр╡╛ р┤▓р┤нр╡Нр┤пр┤ор┤▓р╡Нр┤▓. р┤Йр┤▒р┤кр╡Нр┤кр┤┐р┤▓р╡Нр┤▓р┤╛р┤др╡Ж р┤Хр┤Яр┤▓р┤┐р╡╜ р┤кр╡Лр┤Хр┤░р╡Бр┤др╡Н."
+                AppLanguage.KANNADA -> "$harbourName р▓кр│Нр▓░р▓жр│Зр▓╢р▓ж р▓ир▓┐р▓Цр▓░ р▓╣р▓╡р▓╛р▓ор▓╛р▓и р▓ор▓╛р▓╣р▓┐р▓др▓┐ р▓▓р▓нр│Нр▓пр▓╡р▓┐р▓▓р│Нр▓▓. р▓жр▓пр▓╡р▓┐р▓Яр│Нр▓Яр│Б р▓Цр▓Ър▓┐р▓др▓╡р▓┐р▓▓р│Нр▓▓р▓жр│Ж р▓╕р▓ор│Бр▓жр│Нр▓░р▓Хр│Нр▓Хр│Ж р▓╣р│Лр▓Чр▓мр│Зр▓бр▓┐."
+                AppLanguage.TAMIL -> "$harbourName рокроХрпБродро┐роХрпНроХро╛рой роироорпНрокроХрооро╛рой ро╡ро╛ройро┐ро▓рпИ родроХро╡ро▓рпН родро▒рпНрокрпЛродрпБ роЗро▓рпНро▓рпИ. роЙро▒рпБродро┐ роЪрпЖропрпНропро╛рооро▓рпН роХроЯро▓рпБроХрпНроХрпБ роЪрпЖро▓рпНро▓ ро╡рпЗрогрпНроЯро╛роорпН."
+                AppLanguage.ENGLISH -> "Reliable weather data is unavailable for $harbourName right now. Do not assume it is safe to sail."
+            }
+        }
+
+        return when (language) {
+            AppLanguage.BENGALI -> when (weather.safetyLevel) {
+                SafetyLevel.DO_NOT_SAIL -> "${weather.harbourName}-рждрзЗ ржЖржЬ ржЭрзЛржбрж╝рзЛ рж╣рж╛ржУржпрж╝рж╛ ${weather.windSpeedKmh} ржХрж┐ржорж┐ ржПржмржВ ржврзЗржЙ ${weather.waveHeightMeters} ржорж┐ржЯрж╛рж░ред рж╕рждрж░рзНржХрждрж╛ ржЬрж╛рж░рж┐ ржЖржЫрзЗ, ржжржпрж╝рж╛ ржХрж░рзЗ рж╕ржорзБржжрзНрж░рзЗ ржпрж╛ржмрзЗржи ржирж╛ред"
+                SafetyLevel.CAUTION -> "${weather.harbourName}-рждрзЗ ржмрж╛рждрж╛рж╕ ${weather.windSpeedKmh} ржХрж┐ржорж┐ ржУ ржврзЗржЙ ${weather.waveHeightMeters} ржорж┐ржЯрж╛рж░ред рж╕рж╛ржмржзрж╛ржирзЗ ржЙржкржХрзВрж▓рзЗрж░ ржХрж╛ржЫрзЗ ржерж╛ржХрзБржиред"
+                SafetyLevel.SAFE -> "${weather.harbourName}-рждрзЗ рж╕ржорзБржжрзНрж░ рж╢рж╛ржирзНржд ржЖржЫрзЗред ржмрж╛рждрж╛рж╕ ${weather.windSpeedKmh} ржХрж┐ржорж┐ ржПржмржВ ржврзЗржЙ ${weather.waveHeightMeters} ржорж┐ржЯрж╛рж░ред"
+                SafetyLevel.UNAVAILABLE -> ""
+            }
+            AppLanguage.MALAYALAM -> when (weather.safetyLevel) {
+                SafetyLevel.DO_NOT_SAIL -> "${weather.harbourName}-р╡╜ р┤Хр┤╛р┤▒р╡Нр┤▒р╡Н ${weather.windSpeedKmh} р┤Хр┤┐р┤▓р╡Лр┤ор╡Ар┤▒р╡Нр┤▒р┤▒р╡Бр┤В р┤др┤┐р┤░р┤ор┤╛р┤▓ ${weather.waveHeightMeters} р┤ор╡Ар┤▒р╡Нр┤▒р┤▒р╡Бр┤ор┤╛р┤гр╡Н. р┤ор╡Бр┤ир╡Нр┤ир┤▒р┤┐р┤пр┤┐р┤кр╡Нр┤кр╡Бр┤гр╡Нр┤Яр╡Н, р┤Хр┤Яр┤▓р┤┐р╡╜ р┤кр╡Лр┤Хр┤░р╡Бр┤др╡Н."
+                SafetyLevel.CAUTION -> "${weather.harbourName}-р╡╜ р┤Хр┤╛р┤▒р╡Нр┤▒р╡Н ${weather.windSpeedKmh} р┤Хр┤┐р┤▓р╡Лр┤ор╡Ар┤▒р╡Нр┤▒р┤▒р╡Бр┤В р┤др┤┐р┤░ ${weather.waveHeightMeters} р┤ор╡Ар┤▒р╡Нр┤▒р┤▒р╡Бр┤ор┤╛р┤гр╡Н. р┤Ьр┤╛р┤Чр╡Нр┤░р┤д р┤кр┤╛р┤▓р┤┐р┤Хр╡Нр┤Хр╡Бр┤Х."
+                SafetyLevel.SAFE -> "${weather.harbourName}-р╡╜ р┤Хр┤Яр╡╜ р┤╢р┤╛р┤ир╡Нр┤др┤ор┤╛р┤гр╡Н. р┤Хр┤╛р┤▒р╡Нр┤▒р╡Н ${weather.windSpeedKmh} р┤Хр┤┐р┤▓р╡Лр┤ор╡Ар┤▒р╡Нр┤▒р╡╝, р┤др┤┐р┤░ ${weather.waveHeightMeters} р┤ор╡Ар┤▒р╡Нр┤▒р╡╝."
+                SafetyLevel.UNAVAILABLE -> ""
+            }
+            AppLanguage.KANNADA -> when (weather.safetyLevel) {
+                SafetyLevel.DO_NOT_SAIL -> "${weather.harbourName} р▓мр▓│р▓┐ р▓Чр▓╛р▓│р▓┐ ${weather.windSpeedKmh} р▓Хр▓┐.р▓ор│А р▓ор▓др│Нр▓др│Б р▓Ер▓▓р│Ж ${weather.waveHeightMeters} р▓ор│Ар▓Яр▓░р│Н р▓Зр▓жр│Ж. р▓Ор▓Ър│Нр▓Ър▓░р▓┐р▓Хр│Ж р▓Зр▓жр│Ж, р▓жр▓пр▓╡р▓┐р▓Яр│Нр▓Яр│Б р▓╕р▓ор│Бр▓жр│Нр▓░р▓Хр│Нр▓Хр│Ж р▓╣р│Лр▓Чр▓мр│Зр▓бр▓┐."
+                SafetyLevel.CAUTION -> "${weather.harbourName} р▓мр▓│р▓┐ р▓Чр▓╛р▓│р▓┐ ${weather.windSpeedKmh} р▓Хр▓┐.р▓ор│А, р▓Ер▓▓р│Ж ${weather.waveHeightMeters} р▓ор│Ар▓Яр▓░р│Н р▓Зр▓жр│Ж. р▓Ор▓Ър│Нр▓Ър▓░р▓┐р▓Хр│Жр▓пр▓┐р▓Вр▓жр▓┐р▓░р▓┐."
+                SafetyLevel.SAFE -> "${weather.harbourName} р▓мр▓│р▓┐ р▓╕р▓ор│Бр▓жр│Нр▓░ р▓╢р▓╛р▓Вр▓др▓╡р▓╛р▓Чр▓┐р▓жр│Ж. р▓Чр▓╛р▓│р▓┐ ${weather.windSpeedKmh} р▓Хр▓┐.р▓ор│А, р▓Ер▓▓р│Ж ${weather.waveHeightMeters} р▓ор│Ар▓Яр▓░р│Н."
+                SafetyLevel.UNAVAILABLE -> ""
+            }
+            AppLanguage.TAMIL -> when (weather.safetyLevel) {
+                SafetyLevel.DO_NOT_SAIL -> "${weather.harbourName} роЕро░рпБроХрпЗ роХро╛ро▒рпНро▒рпБ ${weather.windSpeedKmh} роХро┐.роорпА, роЕро▓рпИ ${weather.waveHeightMeters} роорпАроЯрпНроЯро░рпН роЙро│рпНро│родрпБ. роОроЪрпНроЪро░ро┐роХрпНроХрпИ роЙро│рпНро│родрпБ, роХроЯро▓рпБроХрпНроХрпБ роЪрпЖро▓рпНро▓ ро╡рпЗрогрпНроЯро╛роорпН."
+                SafetyLevel.CAUTION -> "${weather.harbourName} роЕро░рпБроХрпЗ роХро╛ро▒рпНро▒рпБ ${weather.windSpeedKmh} роХро┐.роорпА, роЕро▓рпИ ${weather.waveHeightMeters} роорпАроЯрпНроЯро░рпН. роХро╡ройрооро╛роХ роЗро░рпБроХрпНроХро╡рпБроорпН."
+                SafetyLevel.SAFE -> "${weather.harbourName} роЕро░рпБроХрпЗ роХроЯро▓рпН роЕроорпИродро┐ропро╛роХ роЙро│рпНро│родрпБ. роХро╛ро▒рпНро▒рпБ ${weather.windSpeedKmh} роХро┐.роорпА, роЕро▓рпИ ${weather.waveHeightMeters} роорпАроЯрпНроЯро░рпН."
+                SafetyLevel.UNAVAILABLE -> ""
+            }
+            AppLanguage.ENGLISH -> when (weather.safetyLevel) {
+                SafetyLevel.DO_NOT_SAIL -> "Strong winds of ${weather.windSpeedKmh} km/h and ${weather.waveHeightMeters} meter waves near ${weather.harbourName}. A fishing warning is active. Please do not sail."
+                SafetyLevel.CAUTION -> "Moderate wind of ${weather.windSpeedKmh} km/h and ${weather.waveHeightMeters} meter waves near ${weather.harbourName}. Sail with caution."
+                SafetyLevel.SAFE -> "Sea is calm near ${weather.harbourName}. Wind ${weather.windSpeedKmh} km/h, waves ${weather.waveHeightMeters} meters. Safe to sail."
+                SafetyLevel.UNAVAILABLE -> ""
+            }
+        }
+    }
+
+    fun priceResponse(
+        language: AppLanguage,
+        comparison: PriceComparisonResult
+    ): String {
+        val primary = comparison.primaryQuote
+        if (primary == null) {
+            return when (language) {
+                AppLanguage.BENGALI -> "${comparison.fishName}-ржПрж░ ржЖржЬржХрзЗрж░ ржмрж╛ржЬрж╛рж░ ржжрж░ ржПржЦржи ржкрж╛ржУржпрж╝рж╛ ржпрж╛ржЪрзНржЫрзЗ ржирж╛ред"
+                AppLanguage.MALAYALAM -> "${comparison.fishName} р┤╡р┤┐р┤▓ р┤Зр┤кр╡Нр┤кр╡Лр╡╛ р┤▓р┤нр╡Нр┤пр┤ор┤▓р╡Нр┤▓."
+                AppLanguage.KANNADA -> "${comparison.fishName} р▓мр│Жр▓▓р│Ж р▓ор▓╛р▓╣р▓┐р▓др▓┐ р▓Ир▓Ч р▓▓р▓нр│Нр▓пр▓╡р▓┐р▓▓р│Нр▓▓."
+                AppLanguage.TAMIL -> "${comparison.fishName} ро╡ро┐ро▓рпИ ро╡ро┐ро╡ро░роорпН родро▒рпНрокрпЛродрпБ роЗро▓рпНро▓рпИ."
+                AppLanguage.ENGLISH -> "Market price data for ${comparison.fishName} is currently unavailable."
+            }
+        }
+
+        val nearby = comparison.bestNearbyQuote
+        val nearbyPaysBetter = nearby != null && nearby.pricePerKgInr > primary.pricePerKgInr
+
+        return when (language) {
+            AppLanguage.BENGALI -> if (nearbyPaysBetter && nearby != null) {
+                "${primary.harbourName}-рждрзЗ ${comparison.fishName} ржХрзЗржЬрж┐ ржкрзНрж░рждрж┐ ${primary.pricePerKgInr} ржЯрж╛ржХрж╛, ржПржмржВ ржкрж╛рж╢рзЗрж░ ${nearby.harbourName}-рждрзЗ ${nearby.pricePerKgInr} ржЯрж╛ржХрж╛ред ${nearby.harbourName}-рждрзЗ ржмрзЗрж╢рж┐ ржжрж╛ржо ржкрж╛ржмрзЗржиред"
+            } else {
+                "${primary.harbourName}-рждрзЗ ${comparison.fishName} ржХрзЗржЬрж┐ ржкрзНрж░рждрж┐ ${primary.pricePerKgInr} ржЯрж╛ржХрж╛ ржЪрж▓ржЫрзЗред"
+            }
+            AppLanguage.MALAYALAM -> if (nearbyPaysBetter && nearby != null) {
+                "${primary.harbourName}-р╡╜ ${comparison.fishName} р┤Хр┤┐р┤▓р╡Лр┤пр╡Нр┤Хр╡Нр┤Хр╡Н ${primary.pricePerKgInr} р┤░р╡Вр┤кр┤пр╡Бр┤В, р┤Ер┤Яр╡Бр┤др╡Нр┤др╡Бр┤│р╡Нр┤│ ${nearby.harbourName}-р╡╜ ${nearby.pricePerKgInr} р┤░р╡Вр┤кр┤пр╡Бр┤ор┤╛р┤гр╡Н. ${nearby.harbourName}-р╡╜ р┤Хр╡Вр┤Яр╡Бр┤др╡╜ р┤╡р┤┐р┤▓ р┤▓р┤нр┤┐р┤Хр╡Нр┤Хр╡Бр┤В."
+            } else {
+                "${primary.harbourName}-р╡╜ ${comparison.fishName} р┤Хр┤┐р┤▓р╡Лр┤пр╡Нр┤Хр╡Нр┤Хр╡Н ${primary.pricePerKgInr} р┤░р╡Вр┤кр┤пр┤╛р┤гр╡Н."
+            }
+            AppLanguage.KANNADA -> if (nearbyPaysBetter && nearby != null) {
+                "${primary.harbourName} р▓ир▓▓р│Нр▓▓р▓┐ ${comparison.fishName} р▓Хр│Жр▓Ьр▓┐р▓Чр│Ж тВ╣${primary.pricePerKgInr}, р▓кр▓Хр│Нр▓Хр▓ж ${nearby.harbourName} р▓ир▓▓р│Нр▓▓р▓┐ тВ╣${nearby.pricePerKgInr} р▓Зр▓жр│Ж. ${nearby.harbourName} р▓ир▓▓р│Нр▓▓р▓┐ р▓╣р│Жр▓Ър│Нр▓Ър│Б р▓мр│Жр▓▓р│Ж р▓╕р▓┐р▓Чр│Бр▓др│Нр▓др▓жр│Ж."
+            } else {
+                "${primary.harbourName} р▓ир▓▓р│Нр▓▓р▓┐ ${comparison.fishName} р▓Хр│Жр▓Ьр▓┐р▓Чр│Ж тВ╣${primary.pricePerKgInr} р▓Зр▓жр│Ж."
+            }
+            AppLanguage.TAMIL -> if (nearbyPaysBetter && nearby != null) {
+                "${primary.harbourName}-ро▓рпН ${comparison.fishName} роХро┐ро▓рпЛ тВ╣${primary.pricePerKgInr}, роЕро░рпБроХро┐ро▓рпБро│рпНро│ ${nearby.harbourName}-ро▓рпН тВ╣${nearby.pricePerKgInr}. ${nearby.harbourName}-ро▓рпН роиро▓рпНро▓ ро╡ро┐ро▓рпИ роХро┐роЯрпИроХрпНроХрпБроорпН."
+            } else {
+                "${primary.harbourName}-ро▓рпН ${comparison.fishName} роХро┐ро▓рпЛ тВ╣${primary.pricePerKgInr} роЖроХрпБроорпН."
+            }
+            AppLanguage.ENGLISH -> if (nearbyPaysBetter && nearby != null) {
+                "${comparison.fishName} is тВ╣${primary.pricePerKgInr} per kg in ${primary.harbourName} and тВ╣${nearby.pricePerKgInr} per kg in ${nearby.harbourName}. ${nearby.harbourName} offers a better price."
+            } else {
+                "${comparison.fishName} is selling at тВ╣${primary.pricePerKgInr} per kg in ${primary.harbourName}. Updated ${primary.updatedAtLabel}."
+            }
+        }
+    }
+
+    fun catchConfirmPrompt(language: AppLanguage, draft: CatchDraft): String {
+        val qtyStr = if (draft.quantityKg % 1.0 == 0.0) draft.quantityKg.toInt().toString() else draft.quantityKg.toString()
+        return when (language) {
+            AppLanguage.BENGALI -> "ржЖржкржирж┐ $qtyStr ржХрзЗржЬрж┐ ${draft.fishName} ${draft.pricePerKgInr} ржЯрж╛ржХрж╛ ржХрзЗржЬрж┐рждрзЗ ржмрж┐ржХрзНрж░рж┐ ржХрж░рзЗржЫрзЗржиред ржорзЛржЯ ${draft.totalInr} ржЯрж╛ржХрж╛ред ржПржЯрж╛ ржХрж┐ рж╕рзЗржн ржХрж░ржм?"
+            AppLanguage.MALAYALAM -> "р┤ир┤┐р┤Щр╡Нр┤Щр╡╛ $qtyStr р┤Хр┤┐р┤▓р╡Л ${draft.fishName} р┤Хр┤┐р┤▓р╡Лр┤пр╡Нр┤Хр╡Нр┤Хр╡Н тВ╣${draft.pricePerKgInr} р┤ир┤┐р┤░р┤Хр╡Нр┤Хр┤┐р╡╜ р┤╡р┤┐р┤▒р╡Нр┤▒р╡Б. р┤Жр┤Хр╡Ж тВ╣${draft.totalInr}. р┤Зр┤др╡Н р┤╕р╡Зр┤╡р╡Н р┤Ър╡Жр┤пр╡Нр┤пр┤Яр╡Нр┤Яр╡Ж?"
+            AppLanguage.KANNADA -> "р▓ир│Ар▓╡р│Б $qtyStr р▓Хр│Жр▓Ьр▓┐ ${draft.fishName} р▓Ер▓ир│Нр▓ир│Б р▓Хр│Жр▓Ьр▓┐р▓Чр│Ж тВ╣${draft.pricePerKgInr} р▓░р▓Вр▓др│Ж р▓ор▓╛р▓░р▓┐р▓жр│Нр▓жр│Ар▓░р▓┐. р▓Тр▓Яр│Нр▓Яр│Б тВ╣${draft.totalInr}. р▓Зр▓жр▓ир│Нр▓ир│Б р▓╕р│Зр▓╡р│Н р▓ор▓╛р▓бр▓▓р│З?"
+            AppLanguage.TAMIL -> "роирпАроЩрпНроХро│рпН $qtyStr роХро┐ро▓рпЛ ${draft.fishName} роХро┐ро▓рпЛ тВ╣${draft.pricePerKgInr}-роХрпНроХрпБ ро╡ро┐ро▒рпНро▒рпАро░рпНроХро│рпН. роорпКродрпНродроорпН тВ╣${draft.totalInr}. роЗродрпИ роЪрпЗрооро┐роХрпНроХро▓ро╛рооро╛?"
+            AppLanguage.ENGLISH -> "You sold $qtyStr kg of ${draft.fishName} at тВ╣${draft.pricePerKgInr} per kg. Total earnings are тВ╣${draft.totalInr}. Shall I save this entry?"
+        }
+    }
+
+    fun repeatPrompt(language: AppLanguage): String = when (language) {
+        AppLanguage.BENGALI -> "ржарж┐ржХржорждрзЛ рж╢рзБржирждрзЗ ржкрж╛ржЗржирж┐ред ржжржпрж╝рж╛ ржХрж░рзЗ ржЖржмрж╛рж░ ржкрж░рж┐рж╖рзНржХрж╛рж░ ржХрж░рзЗ ржмрж▓рзБржиред"
+        AppLanguage.MALAYALAM -> "р┤╡р╡Нр┤пр┤Хр╡Нр┤др┤ор┤╛р┤пр┤┐ р┤Хр╡Зр┤Яр╡Нр┤Яр┤┐р┤▓р╡Нр┤▓. р┤жр┤пр┤╡р┤╛р┤пр┤┐ р┤╡р╡Ар┤гр╡Нр┤Яр╡Бр┤В р┤кр┤▒р┤пр╡В."
+        AppLanguage.KANNADA -> "р▓╕р│Нр▓кр▓╖р│Нр▓Яр▓╡р▓╛р▓Чр▓┐ р▓Хр│Зр▓│р▓┐р▓╕р▓▓р▓┐р▓▓р│Нр▓▓. р▓жр▓пр▓╡р▓┐р▓Яр│Нр▓Яр│Б р▓ор▓др│Нр▓др│Кр▓ор│Нр▓ор│Ж р▓╣р│Зр▓│р▓┐."
+        AppLanguage.TAMIL -> "родрпЖро│ро┐ро╡ро╛роХ роХрпЗроЯрпНроХро╡ро┐ро▓рпНро▓рпИ. родропро╡рпБроЪрпЖропрпНродрпБ роорпАрогрпНроЯрпБроорпН роЪрпКро▓рпНро▓ро╡рпБроорпН."
+        AppLanguage.ENGLISH -> "I could not hear that clearly over the background noise. Please repeat slowly."
+    }
+
+    fun savedMessage(language: AppLanguage, totalInr: Int, isOffline: Boolean): String = when (language) {
+        AppLanguage.BENGALI -> if (isOffline) "тВ╣$totalInr ржЕржлрж▓рж╛ржЗржирзЗ рж╕рзЗржн рж╣ржпрж╝рзЗржЫрзЗред ржирзЗржЯржУржпрж╝рж╛рж░рзНржХ ржПрж▓рзЗ рж╕рж┐ржЩрзНржХ рж╣ржмрзЗред" else "тВ╣$totalInr рж╕рзЗржн ржХрж░рж╛ рж╣ржпрж╝рзЗржЫрзЗред"
+        AppLanguage.MALAYALAM -> if (isOffline) "тВ╣$totalInr р┤Ур┤лр╡НтАМр┤▓р╡Ир┤ир┤╛р┤пр┤┐ р┤╕р╡Зр┤╡р╡Н р┤Ър╡Жр┤пр╡Нр┤др╡Б. р┤ир╡Жр┤▒р╡Нр┤▒р╡НтАМр┤╡р╡╝р┤Хр╡Нр┤Хр╡Н р┤╡р┤░р╡Бр┤ор╡Нр┤кр╡Лр╡╛ р┤╕р┤┐р┤Щр╡Нр┤Хр╡Н р┤Жр┤Хр╡Бр┤В." else "тВ╣$totalInr р┤╕р╡Зр┤╡р╡Н р┤Ър╡Жр┤пр╡Нр┤др╡Б."
+        AppLanguage.KANNADA -> if (isOffline) "тВ╣$totalInr р▓Жр▓лр│НтАМр▓▓р│Ир▓ир│НтАМр▓ир▓▓р│Нр▓▓р▓┐ р▓╕р│Зр▓╡р│Н р▓Жр▓Чр▓┐р▓жр│Ж. р▓ир│Жр▓Яр│НтАМр▓╡р▓░р│Нр▓Хр│Н р▓мр▓Вр▓жр▓╛р▓Ч р▓╕р▓┐р▓Вр▓Хр│Н р▓Жр▓Чр│Бр▓др│Нр▓др▓жр│Ж." else "тВ╣$totalInr р▓╕р│Зр▓╡р│Н р▓ор▓╛р▓бр▓▓р▓╛р▓Чр▓┐р▓жр│Ж."
+        AppLanguage.TAMIL -> if (isOffline) "тВ╣$totalInr роЖроГрокрпНро▓рпИройро┐ро▓рпН роЪрпЗрооро┐роХрпНроХрокрпНрокроЯрпНроЯродрпБ. роирпЖроЯрпНро╡рпКро░рпНроХрпН ро╡роирпНродродрпБроорпН роЪро┐роЩрпНроХрпН роЖроХрпБроорпН." else "тВ╣$totalInr роЪрпЗрооро┐роХрпНроХрокрпНрокроЯрпНроЯродрпБ."
+        AppLanguage.ENGLISH -> if (isOffline) "Saved тВ╣$totalInr offline. It will sync automatically when network returns." else "Saved тВ╣$totalInr to your daily earnings."
+    }
+}

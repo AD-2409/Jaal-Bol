@@ -1,4 +1,26 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éí×N=N‹Z–‹­¦ëeŠw¬ÔŒ)……°	½°€´Y½¥”¥ÉÍĞ½…ÍÑ…°ÍÍ¥ÍÑ…¹Ğ())……°	½°¥Ì„µ½‰¥±”µ™¥ÉÍĞÁÉ½Ñ½ÑåÁ”™½ÈÍµ…±°µÍ…±”™¥Í¡•ÉÌ¥¸]•ÍĞ	•¹…°°-•É…±„°-…É¹…Ñ…­„…¹Q…µ¥°9…‘Ô¸UÍ•ÉÌÍÁ•…¬Ñ¼…Í¬…‰½ÕĞÍ•„Í…™•Ñä°½µÁ…É”¹•…É‰ä™¥Í ÁÉ¥•Ì°½È‘¥Ñ…Ñ”„…Ñ …¹•…É¹¥¹Ì•¹ÑÉä¸Q¡”ÁÉ½Ñ½ÑåÁ”ÍÕÁÁ½ÉÑÌ	•¹…±¤°5…±…å…±…´°-…¹¹…‘„°Q…µ¥°…¹¹±¥Í °İ¥Ñ Í•±•Ñ•µ¥á•µ±…¹Õ…”•á…µÁ±•Ì¸((ŒŒIÕ¸İ¥Ñ ½­•È½µÁ½Í”()É½´Ñ¡”É•Á½Í¥Ñ½ÉäÉ½½Ğ°ÉÕ¸è()‰…Í )‘½­•È½µÁ½Í”ÕÀ€´µ‰Õ¥±)€()=Á•¸¡ÑÑÀè¼½±½…±¡½ÍĞèàÀÀÀ¸9¼€¹•¹Ø™¥±”°A$­•åÌ°‘…Ñ…‰…Í”Í•ÑÕÀ½È•áÑ•É¹…°…½Õ¹Ğ¥ÌÉ•ÅÕ¥É•¸…Ñ É•½É‘ÌÁ•ÉÍ¥ÍĞ¥¸„¹…µ•½­•ÈÙ½±Õµ”¸Q¼ÕÍ”„‘¥™™•É•¹Ğ¡½ÍĞÁ½ÉĞ°Í•Ğ!=MQ}A=IP€¡™½È•á…µÁ±”°!=MQ}A=IPôàÀàÀ‘½­•È½µÁ½Í”ÕÀ€´µ‰Õ¥±¤¸()MÑ½Àİ¥Ñ ÑÉ°­°Ñ¡•¸ÉÕ¸‘½­•È½µÁ½Í”‘½İ¸¸Q¡”‘…Ñ„Ù½±Õµ”É•µ…¥¹Ì¸((ŒŒY½¥”‘•µ¼((Ä¸¡½½Í”„±…¹Õ…”…¹…±±½Üµ¥É½Á¡½¹”…•ÍÌ¸(È¸Q…ÀÑ¡”µ¥É½Á¡½¹”…¹…Í¬è!½Ü¥ÌÑ¡”Í•„Ñ½‘…ä¹•…È5…±Á”ü=È°İ¡…Ğ¥ÌÑ½‘…äÌÁÉ¥”½˜!¥±Í„¥¸¥¡„ü(Ì¸½È•…É¹¥¹Ì°Í…äè$…Õ¡Ğ€ÈÀ­œ½˜!¥±Í„…¹Í½±¥Ğ™½È€ØÀÀÉÕÁ••ÌÁ•È­œ¸Q¡”…ÍÍ¥ÍÑ…¹ĞÉ•…‘Ì‰…¬Ñ¡”Ñ½Ñ…°…¹İ…¥ÑÌ™½ÈÍÁ½­•¸å•Ì½¹¼½È‰ÕÑÑ½¸½¹™¥Éµ…Ñ¥½¸‰•™½É”Í…Ù¥¹œ¸()1¥Ù”ÍÁ•• É•½¹¥Ñ¥½¸ÕÍ•ÌÑ¡”‰É½İÍ•È½‘•Ù¥”ÍÁ•• Í•ÉÙ¥”¥¸Ñ¡”Í•±•Ñ•±½…±”¸UÍ”¡É½µ”°‘”½È¹‘É½¥¡É½µ”ìµ¥É½Á¡½¹”…•ÍÌÉ•ÅÕ¥É•Ì±½…±¡½ÍĞ½È!QQAL¸MÁ•• ÍÕÁÁ½ÉĞ°É•½¹¥Ñ¥½¸ÅÕ…±¥Ñä…¹…Ù…¥±…‰±”Ù½¥•ÌÙ…Éä‰ä‰É½İÍ•È°‘•Ù¥”°±…¹Õ…”Á…¬°¹•Ñİ½É¬…¹…•¹Ğ¸9½¥Í”°Õ¹ÍÕÁÁ½ÉÑ•±½…±•Ì…¹Õ¹±•…È¥¹ÁÕĞÁÉ½‘Õ”„É•Á•…Ğ½—m¢G§²ÚîÆ­yÕ understanding is limited to the included demo vocabulary; it is not open-ended translation.
+# Jaal Bol - Voice First Coastal Assistant
+
+Jaal Bol is a mobile-first prototype for small-scale fishers in West Bengal, Kerala, Karnataka and Tamil Nadu. Users speak to ask about sea safety, compare nearby fish prices, or dictate a catch and earnings entry. The prototype supports Bengali, Malayalam, Kannada, Tamil and English, with selected mixed-language examples.
+
+## Run with Docker Compose
+
+From the repository root, run:
+
+```bash
+docker compose up --build
+```
+
+Open http://localhost:8000. No .env file, API keys, database setup or external account is required. Catch records persist in a named Docker volume. To use a different host port, set HOST_PORT (for example, HOST_PORT=8080 docker compose up --build).
+
+Stop with Ctrl+C, then run docker compose down. The data volume remains.
+
+## Voice demo
+
+1. Choose a language and allow microphone access.
+2. Tap the microphone and ask: How is the sea today near Malpe? Or, what is today's price of Hilsa in Digha?
+3. For earnings, say: I caught 20 kg of Hilsa and sold it for 600 rupees per kg. The assistant reads back the total and waits for spoken yes/no or button confirmation before saving.
+
+Live speech recognition uses the browser/device speech service in the selected locale. Use Chrome, Edge or Android Chrome; microphone access requires localhost or HTTPS. Speech support, recognition quality and available voices vary by browser, device, language pack, network and accent. Noise, unsupported locales and unclear input produce a repeat/error message. The home screen sample phrases demonstrate the same local intent flow when browser speech recognition is unavailable. Mixed-language understanding is limited to the included demo vocabulary; it is not open-ended translation.
 
 ## Data limits
 

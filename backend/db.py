@@ -1,1 +1,119 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éí×]úN‹Z–‹­¦ëeŠw¬Õ™É½´}}™ÕÑÕÉ•}|¥µÁ½ÉÐ…¹¹½Ñ…Ñ¥½¹Ì()¥µÁ½ÉÐ½Ì)¥µÁ½ÉÐÍÅ±¥Ñ”Ì)¥µÁ½ÉÐÑ¥µ”)™É½´Á…Ñ¡±¥ˆ¥µÁ½ÉÐA…Ñ )™É½´ÑåÁ¥¹œ¥µÁ½ÉÐ1¥ÍÐ(()‘•˜•Ñ}‘‰}Á…Ñ  ¤€´øA…Ñ è(€€€‘•™…Õ±Ñ}Á…Ñ €ôA…Ñ ¡}}™¥±•}|¤¹É•Í½±Ù” ¤¹Á…É•¹Ð¹Á…É•¹Ð€¼€‰‘…Ñ„ˆ€¼€‰©……±}‰½°¹‘ˆˆ(€€€É…Ü€ô½Ì¹•Ñ•¹Ø ‰	}AQ ˆ°ÍÑÈ¡‘•™…Õ±Ñ}Á…Ñ ¤¤(€€€Á…Ñ €ôA…Ñ ¡É…Ü¤(€€€Á…Ñ ¹Á…É•¹Ð¹µ­‘¥È¡Á…É•¹ÑÌõQÉÕ”°•á¥ÍÑ}½¬õQÉÕ”¤(€€€É•ÑÕÉ¸Á…Ñ (()‘•˜}½¹¹•Ð ¤€´øÍÅ±¥Ñ”Ì¹½¹¹•Ñ¥½¸è(€€€½¹¸€ôÍÅ±¥Ñ”Ì¹½¹¹•Ð¡•Ñ}‘‰}Á…Ñ  ¤¤(€€€½¹¸¹É½Ý}™…Ñ½Éä€ôÍÅ±¥Ñ”Ì¹I½Ü(€€€É•ÑÕÉ¸½¹¸(()‘•˜¥¹¥Ñ}‘ˆ ¤€´ø9½¹”è(€€€Ý¥Ñ }½¹¹•Ð ¤…Ì½¹¸è(€€€€€€€½¹¸¹•á•ÕÑ” (€€€€€€€€€€€€ˆˆˆ(€€€€€€€€€€€IQQ	1%9=Pa%MQL…Ñ¡}•¹ÑÉ¥•Ì€ (€€€€€€€€€€€€€€€¥%9QHAI%5Id-dUQ=%9I59P°(€€€€€€€€€€€€€€€™¥Í¡}¹…µ”QaP9=P9U10°(€€€€€€€€€€€€€€€ÅÕ…¹Ñ¥Ñå}­œI09=P9U10°(€€€€€€€€€€€€€€€ÁÉ¥•}Á•É}­œ%9QH9=P9U10°(€€€€€€€€€€€€€€€Ñ½Ñ…±}¥¹È%9QH9=P9U10°(€€€€€€€€€€€€€€€¡…É‰½ÕÉ}¹…µ”QaP9=P9U10°(€€€€€€€€€€€€€€€ÍÁ½­•¹}ÑÉ…¹ÍÉ¥ÁÐQaP9=P9U10°(€€€€€€€€€€€€€€€É•…Ñ•‘}…Ñ}µÌ%9QH9=P9U10°(€€€€€€€€€€€€€€€¥Í}Íå¹•%9QH9=P9U10U1P€Ä(€€€€€€€€€€€€¤(€€€€€€€€€€€€ˆˆˆ(€€€€€€€€¤(€€€€€€€½¹¸¹½µµ¥Ð ¤(()‘•˜±¥ÍÑ}•¹ÑÉ¥•Ì ¤€´ø1¥ÍÑm‘¥Ñtè(€€€Ý¥Ñ }½¹¹•Ð ¤…Ì½¹¸è(€€€€€€€É½ÝÌ€ô½¹¸¹•á•ÕÑ” (€€€€€€€€€€€€‰M1P€¨I=4…Ñ¡}•¹ÑÉ¥•Ì=IH	dÉ•…Ñ•‘}…Ñ}µÌMˆ(€€€€€€€€¤¹™•Ñ¡…±° ¤(€€€É•ÑÕÉ¸l(€€€€€€€ì(€€€€€€€€€€€€‰¥ˆèÉl‰¥‰t°(€€€€€€€€€€€€‰™¥Í¡}¹…µ”ˆèÉl‰™¥Í¡}¹…µ”‰t°(€€€€€€€€€€€€‰ÅÕ…¹Ñ¥Ñå}­œˆèÉl‰ÅÕ…¹Ñ¥Ñå}­œ‰t°(€€€€€€€€€€€€‰ÁÉ¥•}Á•É}­œˆèÉl‰ÁÉ¥•}Á•É}¯]ú¶‰žËkºwµçTèÍÑÈ°(€€€ÍÁ½­•¹}ÑÉ…¹ÍÉ¥ÁÐèÍÑÈ°(€€€¥Í}Íå¹•è‰½½°€ôQÉÕ”°(¤€´ø‘¥Ðè(€€€É•…Ñ•‘}…Ñ}µÌ€ô¥¹Ð¡Ñ¥µ”¹Ñ¥µ” ¤€¨€ÄÀÀÀ¤(€€€Ý¥Ñ }½¹¹•Ð ¤…Ì½¹¸è(€€€€€€€ÕÈ€ô½¹¸¹•á•ÕÑ” (€€€€€€€€€€€€ˆˆˆ(€€€€€€€€€€€%9MIP%9Q<…Ñ¡}•¹ÑÉ¥•Ì(€€€€€€€€€€€€¡™¥Í¡}¹…µ”°ÅÕ…¹Ñ¥Ñå}­œ°ÁÉ¥•}Á•É}­œ°Ñ½Ñ…±}¥¹È°¡…É‰½ÕÉ}¹…µ”°ÍÁ½­•¹}ÑÉ…¹ÍÉ¥ÁÐ°É•…Ñ•‘}…Ñ}µÌ°¥Í}Íå¹•¤(€€€€€€€€€€€Y1UL€ ü°€ü°€ü°€ü°€ü°€ü°€ü°€ü¤(€€€€€€€€€€€€ˆˆˆ°(€€€€€€€€€€€€ (€€€€€€€€€€€€€€€™¥Í¡}¹…µ”°(€€€€€€€€€€€€€€€ÅÕ…¹Ñ¥Ñå}­œ°(€€€€€€€€€€€€€€€ÁÉ¥•}Á•É}­œ°(€€€€€€€€€€€€€€€Ñ½Ñ…±}¥¹È°(€€€€€€€€€€€€€€€¡…É‰½ÕÉ}¹…µ”°(€€€€€€€€€€€€€€€ÍÁ½­•¹}ÑÉ…¹ÍÉ¥ÁÐ°(€€€€€€€€€€€€€€€É•…Ñ•‘}…Ñ}µÌ°(€€€€€€€€€€€€€€€€Ä¥˜¥Í}Íå¹••±Í”€À°(€€€€€€€€€€€€¤°(€€€€€€€€¤(€€€€€€€½¹¸¹½µµ¥Ð ¤(€€€€€€€¹•Ý}¥€ôÕÈ¹±…ÍÑÉ½Ý¥(€€€É•ÑÕÉ¸ì(€€€€€€€€‰¥ˆè¹•Ý}¥°(€€€€€€€€‰™¥Í¡}¹…µ”ˆè™¥Í¡}¹…µ”°(€€€€€€€€‰ÅÕ…¹Ñ¥Ñå}­œˆèÅÕ…¹Ñ¥Ñå}­œ°(€€€€€€€€‰ÁÉ¥•}Á•É}­œˆèÁÉ¥•}Á•É}­œ°(€€€€€€€€‰Ñ½Ñ…±}¥¹ÈˆèÑ½Ñ…±}¥¹È°(€€€€€€€€‰¡…É‰½ÕÉ}¹…µ”ˆè¡…É‰½ÕÉ}¹…µ”°(€€€€€€€€‰ÍÁ½­•¹}ÑÉ…¹ÍÉ¥ÁÐˆèÍÁ½­•¹}ÑÉ…¹ÍÉ¥ÁÐ°(€€€€€€€€‰É•…Ñ•‘}…Ñ}µÌˆèÉ•…Ñ•‘}…Ñ}µÌ°(€€€€€€€€‰¥Í}Íå¹•ˆè¥Í}Íå¹•°(€€€ô(()‘•˜µ…É­}…±±}Íå¹• ¤€´ø¥¹Ðè(€€€Ý¥Ñ }½¹¹•Ð ¤…Ì½¹¸è(€€€€€€€ÕÈ€ô½¹¸¹•á•ÕÑ” ‰UAQ…Ñ¡}•¹ÑÉ¥•ÌMP¥Í}Íå¹•€ô€Ä]!I¥Í}Íå¹•€ô€Àˆ¤(€€€€€€€½¹¸¹½µµ¥Ð ¤(€€€€€€€É•ÑÕÉ¸ÕÈ¹É½Ý½Õ¹Ð(()‘•˜‘•±•Ñ•}•¹ÑÉä¡•¹ÑÉå}¥è¥¹Ð¤€´ø‰½½°è(€€€Ý¥Ñ }½¹¹•Ð ¤…Ì½¹¸è(€€€€€€€ÕÈ€ô½¹¸¹•á•ÕÑ” ‰1QI=4…Ñ¡}•¹ÑÉ¥•Ì]!I¥€ô€üˆ°€¡•¹ÑÉå}¥°¤¤(€€€€€€€½¹¸¹½µµ¥Ð ¤(€€€€€€€É•ÑÕÉ¸ÕÈ¹É½Ý½Õ¹Ð€ø€À(
+from __future__ import annotations
+
+import os
+import sqlite3
+import time
+from pathlib import Path
+from typing import List
+
+
+def get_db_path() -> Path:
+    default_path = Path(__file__).resolve().parent.parent / "data" / "jaal_bol.db"
+    raw = os.getenv("DB_PATH", str(default_path))
+    path = Path(raw)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    return path
+
+
+def _connect() -> sqlite3.Connection:
+    conn = sqlite3.connect(get_db_path())
+    conn.row_factory = sqlite3.Row
+    return conn
+
+
+def init_db() -> None:
+    with _connect() as conn:
+        conn.execute(
+            """
+            CREATE TABLE IF NOT EXISTS catch_entries (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                fish_name TEXT NOT NULL,
+                quantity_kg REAL NOT NULL,
+                price_per_kg INTEGER NOT NULL,
+                total_inr INTEGER NOT NULL,
+                harbour_name TEXT NOT NULL,
+                spoken_transcript TEXT NOT NULL,
+                created_at_ms INTEGER NOT NULL,
+                is_synced INTEGER NOT NULL DEFAULT 1
+            )
+            """
+        )
+        conn.commit()
+
+
+def list_entries() -> List[dict]:
+    with _connect() as conn:
+        rows = conn.execute(
+            "SELECT * FROM catch_entries ORDER BY created_at_ms DESC"
+        ).fetchall()
+    return [
+        {
+            "id": r["id"],
+            "fish_name": r["fish_name"],
+            "quantity_kg": r["quantity_kg"],
+            "price_per_kg": r["price_per_kg"],
+            "total_inr": r["total_inr"],
+            "harbour_name": r["harbour_name"],
+            "spoken_transcript": r["spoken_transcript"],
+            "created_at_ms": r["created_at_ms"],
+            "is_synced": bool(r["is_synced"]),
+        }
+        for r in rows
+    ]
+
+
+def insert_entry(
+    fish_name: str,
+    quantity_kg: float,
+    price_per_kg: int,
+    total_inr: int,
+    harbour_name: str,
+    spoken_transcript: str,
+    is_synced: bool = True,
+) -> dict:
+    created_at_ms = int(time.time() * 1000)
+    with _connect() as conn:
+        cur = conn.execute(
+            """
+            INSERT INTO catch_entries
+            (fish_name, quantity_kg, price_per_kg, total_inr, harbour_name, spoken_transcript, created_at_ms, is_synced)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            (
+                fish_name,
+                quantity_kg,
+                price_per_kg,
+                total_inr,
+                harbour_name,
+                spoken_transcript,
+                created_at_ms,
+                1 if is_synced else 0,
+            ),
+        )
+        conn.commit()
+        new_id = cur.lastrowid
+    return {
+        "id": new_id,
+        "fish_name": fish_name,
+        "quantity_kg": quantity_kg,
+        "price_per_kg": price_per_kg,
+        "total_inr": total_inr,
+        "harbour_name": harbour_name,
+        "spoken_transcript": spoken_transcript,
+        "created_at_ms": created_at_ms,
+        "is_synced": is_synced,
+    }
+
+
+def mark_all_synced() -> int:
+    with _connect() as conn:
+        cur = conn.execute("UPDATE catch_entries SET is_synced = 1 WHERE is_synced = 0")
+        conn.commit()
+        return cur.rowcount
+
+
+def delete_entry(entry_id: int) -> bool:
+    with _connect() as conn:
+        cur = conn.execute("DELETE FROM catch_entries WHERE id = ?", (entry_id,))
+        conn.commit()
+        return cur.rowcount > 0

@@ -1,7 +1,264 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíßÍüN‹Z–‹­¦ëeŠw¬ÕÁ…­…”½´¹©……±‰½°¹…ÁÀ¹Ù½¥”()¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹‘…Ñ„¹M…µÁ±•½…ÍÑ…±…Ñ„)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹µ½‘•°¹ÁÁ1…¹Õ…”)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹µ½‘•°¹½¹™¥‘•¹•1•Ù•°)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹µ½‘•°¹Y½¥•%¹Ñ•¹Ğ)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹µ½‘•°¹Y½¥•A…ÉÍ•I•ÍÕ±Ğ()½‰©•ĞY½¥•%¹Ñ•¹ÑA…ÉÍ•Èì((€€€ÁÉ¥Ù…Ñ”Ù…°Í…™•Ñå-•åİ½É‘Ì€ôÍ•Ñ=˜ (€€€€€€€€‰Í•„ˆ°€‰İ•…Ñ¡•Èˆ°€‰Í…µÕ‘É„ˆ°€‰Í…µÕ‘É¼ˆ°€‰Í…µÕ¹‘…Èˆ°€‰Í……Èˆ°€‰ÍÑ½É´ˆ°(€€€€€€€€‰İ¥¹ˆ°€‰İ…Ù”ˆ°€‰İ…Ù•Ìˆ°€‰É…¥¸ˆ°€‰å±½¹”ˆ°€‰Í…¥°ˆ°€‰İ…É¹¥¹œˆ°€‰…±•ÉĞˆ°(€€€€€€€€‰µ…ÕÍ…´ˆ°€‰…‰¡…İ„ˆ°€‰…‰½¡…İ„ˆ°€‰­…‘…°ˆ°€‰­…±…Ù…ÍÑ¡„ˆ°€‰¡…Ù…µ……¹„ˆ°(€€€€€€€€‰Ù…¹¥±…¤ˆ°€‰­•µ½¸ˆ°€‰Í…™”ˆ°€‰Í…™•Ñäˆ°(€€€€€€€€‹‚šã‚š»‚‚š›‚7‚šÀˆ°€‹‚š‚š³‚šç‚šû‚šO‚š¿‚šó‚šøˆ°€‹‚šw‚š‡‚šğˆ°€‹‚š‹‚‚š$ˆ°€‹‚š³‚šû‚š“‚šû‚šàˆ°(€€€€€€€€‹‚ÒW‚Ò‚Öôˆ°€‹‚ÒW‚Òû‚ÒË‚Òû‚Ò×‚Òã‚Ö7‚Ò”ˆ°€‹‚ÒW‚Òû‚ÒÇ‚Ö7‚ÒÇ‚Ö4ˆ°€‹‚Ò“‚Òÿ‚ÒÀˆ°(€€€€€€€€‹‚Êã‚Ê»‚Î‚Ê›‚Î7‚ÊÀˆ°€‹‚Êç‚Ê×‚Êû‚Ê»‚Êû‚Ê ˆ°€‹‚Ê_‚Êû‚ÊÏ‚Êüˆ°€‹‚Ê‚ÊË‚Îˆ°(€€€€€€€€‹‚ºW‚º‚ºË‚¾4ˆ°€‹‚º×‚ºû‚º§‚ºÿ‚ºË‚¾ ˆ°€‹‚ºW‚ºû‚ºÇ‚¾7‚ºÇ‚¾ˆ°€‹‚º‚ºË‚¾ ˆ(€€€€¤((€€€ÁÉ¥Ù…Ñ”Ù…°ÁÉ¥•-•åİ½É‘Ì€ôÍ•Ñ=˜ (€€€€€€€€‰ÁÉ¥”ˆ°€‰É…Ñ”ˆ°€‰‘…´ˆ°€‰‘……´ˆ°€‰‘…µ•Èˆ°€‰µ…É­•Ğˆ°€‰‰…é…Èˆ°€‰‰…é……Èˆ°(€€€€€€€€‰­½Ñ¼ˆ°€‰µ…¹‘¤ˆ°€‰Ù¥±„ˆ°€‰‰•±”ˆ°€‰Ù¥±…¤ˆ°€‰½µÁ…É”ˆ°€‰¡…É‰½ÕÈˆ°€‰¡…É‰½Èˆ°(€€€€€€€€‹‚š›‚šû‚š¸ˆ°€‹‚š³‚šû‚šs‚šû‚šÀˆ°€‹‚š›‚šÀˆ°€‹‚šW‚šˆ°(€€€€€€€€‹‚Ò×‚Òÿ‚ÒÈˆ°€‹‚Ò»‚Òû‚Öó‚ÒW‚Ö7‚ÒW‚ÒÇ‚Ö7‚ÒÇ‚Ö4ˆ°€‹‚Ò;‚Ò“‚Ö7‚ÒÀˆ°(€€€€€€€€‹‚Ê³‚Î‚ÊË‚Îˆ°€‹‚Ê»‚Êû‚ÊÃ‚Î‚ÊW‚Ê‚Î7‚Ê‚Îˆ°€‹‚Ê;‚Êß‚Î7‚Ê‚Îˆ°(€€€€€€€€‹‚º×‚ºÿ‚ºË‚¾ ˆ°€‹‚ºk‚º£‚¾7‚º“‚¾ ˆ°€‹‚º;‚º×‚¾7‚º×‚ºÏ‚º×‚¾ˆ(€€€€¤((€€€ÁÉ¥Ù…Ñ”Ù…°…Ñ¡-•åİ½É‘Ì€ôÍ•Ñ=˜ (€€€€€€€€‰…Õ¡Ğˆ°€‰…Ñ ˆ°€‰Í¿o7òÚ$z{-®éÜj×F÷V&ÆT÷$çVÆÂ‚¢fÂc"ÒÒæw&÷WfÇVW2ævWD÷$çVÆÂƒ"“òçF¶T–b²—Bæ—4æ÷DV×G’‚’ÓòçFôF÷V&ÆT÷$çVÆÂ‚¢có¢c ¢ÒçFôÆ—7B‚ ¢fÂÆÄçVÖ&W'2Ò&VvW‚‚""%ÆB²ƒó¥ÂåÆB²“ò"""’æf–æDÆÂ†Æ÷vW"’æÖæ÷DçVÆÂ°¢—BçfÇVRçFôF÷V&ÆT÷$çVÆÂ‚¢ÒçFôÆ—7B‚ ¢fÂ&W6öÇfVEG’ÒG”g&öÔ¶ró¢ÆÄçVÖ&W'2æf—'7D÷$çVÆÂ²çVÒÓà¢&–6TÖF6†W2ææöæR²¶÷FÆ–âæÖF‚æ'2†—BÒçVÒ’ÂãĞ¢Ğ¢fÂ&W6öÇfVE&–6RÒ&–6TÖF6†W2æf—'7D÷$çVÆÂ²çVÒÓà¢&W6öÇfVEG’ÓÒçVÆÂÇÂ¶÷FÆ–âæÖF‚æ'2†çVÒÒ&W6öÇfVEG’’âã¢ÓòçFô–çB‚’ó¢ÆÄçVÖ&W'2æf—'7D÷$çVÆÂ²çVÒÓà¢&W6öÇfVEG’ÓÒçVÆÂÇÂ¶÷FÆ–âæÖF‚æ'2†çVÒÒ&W6öÇfVEG’’âã¢ÓòçFô–çB‚ ¢&WGW&â&W6öÇfVEG’Fò&W6öÇfVE&–6P¢Ğ ¢&—fFRgVâFö¶Væ—¦R‡FW‡C¢7G&–ær“¢Æ—7CÅ7G&–æsâ°¢&WGW&âFW‡@¢ç&WÆ6R‚.(+’"Â"(+’"¢ç7Æ—B…&VvW‚‚""%µÇ2Ãòã³¢"r‚•Ò²"""’¢æf–ÇFW"²—Bæ—4æ÷D&Ææ²‚’Ğ¢Ğ ¢–çFW&æÂgVâæ÷&ÖÆ—¦TF–v—G2†–çWC¢7G&–ær“¢7G&–ær°¢fÂ6"Ò7G&–æt'V–ÆFW"†–çWBæÆVæwF‚¢f÷"†6‚–â–çWB’°¢fÂÖVBÒv†Vâ†6‚’°¢–â~
-zbrââ~
-zòrÓâ‚sr²†6‚Ò~
-zbr’¢–â~Zbrââ~ZòrÓâ‚sr²†6‚Ò~Zbr’¢–â~:brââ~:òrÓâ‚sr²†6‚Ò~:br’¢–â~
-úbrââ~
-úòrÓâ‚sr²†6‚Ò~
-úbr’¢VÇ6RÓâ6€¢Ğ¢6"æVæB†ÖVB¢Ğ¢&WGW&â6"çFõ7G&–ær‚¢Ğ§Ğ
+package com.jaalbol.app.voice
+
+import com.jaalbol.app.data.SampleCoastalData
+import com.jaalbol.app.model.AppLanguage
+import com.jaalbol.app.model.ConfidenceLevel
+import com.jaalbol.app.model.VoiceIntent
+import com.jaalbol.app.model.VoiceParseResult
+
+object VoiceIntentParser {
+
+    private val safetyKeywords = setOf(
+        "sea", "weather", "samudra", "samudro", "samundar", "sagar", "storm",
+        "wind", "wave", "waves", "rain", "cyclone", "sail", "warning", "alert",
+        "mausam", "abhawa", "abohawa", "kadal", "kalavastha", "havamaana",
+        "vanilai", "kemon", "safe", "safety",
+        "à¦¸à¦®à§à¦¦à§à¦°", "à¦†à¦¬à¦¹à¦¾à¦“à¦¯à¦¼à¦¾", "à¦à¦¡à¦¼", "à¦¢à§‡à¦‰", "à¦¬à¦¾à¦¤à¦¾à¦¸",
+        "à´•à´Ÿàµ½", "à´•à´¾à´²à´¾à´µà´¸àµà´¥", "à´•à´¾à´±àµà´±àµ", "à´¤à´¿à´°",
+        "à²¸à²®à³à²¦à³à²°", "à²¹à²µà²¾à²®à²¾à²¨", "à²—à²¾à²³à²¿", "à²…à²²à³†",
+        "à®•à®Ÿà®²à¯", "à®µà®¾à®©à®¿à®²à¯ˆ", "à®•à®¾à®±à¯à®±à¯", "à®…à®²à¯ˆ"
+    )
+
+    private val priceKeywords = setOf(
+        "price", "rate", "dam", "daam", "damer", "market", "bazar", "bazaar",
+        "koto", "mandi", "vila", "bele", "vilai", "compare", "harbour", "harbor",
+        "à¦¦à¦¾à¦®", "à¦¬à¦¾à¦œà¦¾à¦°", "à¦¦à¦°", "à¦•à¦¤",
+        "à´µà´¿à´²", "à´®à´¾àµ¼à´•àµà´•à´±àµà´±àµ", "à´à´¤àµà´°",
+        "à²¬à³†à²²à³†", "à²®à²¾à²°à³à²•à²Ÿà³à²Ÿà³†", "à²à²·à³à²Ÿà³",
+        "à®µà®¿à®²à¯ˆ", "à®šà®¨à¯à®¤à¯ˆ", "à®à®µà¯à®µà®³à®µà¯"
+    )
+
+    private val catchKeywords = setOf(
+        "caught", "catch", "sold", "sell", "sale", "bechlam", "becha", "bikri",
+        "dhorechi", "dhorlam", "log", "record", "earn", "earnings", "hisab",
+        "hishab", "kg", "kilo", "kilogram", "taka", "rupee", "rupees", "rs",
+        "à¦•à§‡à¦œà¦¿", "à¦•à¦¿à¦²à§‹", "à¦¬à¦¿à¦•à§à¦°à¦¿", "à¦§à¦°à§‡à¦›à¦¿", "à¦¹à¦¿à¦¸à¦¾à¦¬",
+        "à´•à´¿à´²àµ‹", "à´µà´¿à´±àµà´±àµ", "à´ªà´¿à´Ÿà´¿à´šàµà´šàµ",
+        "à²•à³†à²œà²¿", "à²®à²¾à²°à²¿à²¦à³†", "à²¹à²¿à²¡à²¿à²¦à³†",
+        "à®•à®¿à®²à¯‹", "à®µà®¿à®±à¯à®±à¯‡à®©à¯", "à®ªà®¿à®Ÿà®¿à®¤à¯à®¤à¯‡à®©à¯"
+    )
+
+    private val yesKeywords = setOf(
+        "yes", "yeah", "yep", "save", "confirm", "ok", "okay", "sure",
+        "haan", "ha", "hyan", "han", "theek", "thik",
+        "à¦¹à§à¦¯à¦¾à¦", "à¦¹à¦¾à¦", "à¦¸à§‡à¦­", "à¦ à¦¿à¦•",
+        "à´…à´¤àµ†", "à´¶à´°à´¿",
+        "à²¹à³Œà²¦à³", "à²¸à²°à²¿",
+        "à®†à®®à¯", "à®šà®°à®¿"
+    )
+
+    private val noKeywords = setOf(
+        "no", "nope", "cancel", "stop", "dont", "don't", "na", "nahi", "nahin",
+        "à¦¨à¦¾", "à¦¬à¦¾à¦¤à¦¿à¦²",
+        "à´µàµ‡à´£àµà´Ÿ", "à´…à´²àµà´²",
+        "à²¬à³‡à²¡", "à²‡à²²à³à²²",
+        "à®µà¯‡à®£à¯à®Ÿà®¾à®®à¯", "à®‡à®²à¯à®²à¯ˆ"
+    )
+
+    fun parse(
+        transcript: String,
+        activeLanguage: AppLanguage,
+        awaitingConfirmation: Boolean = false
+    ): VoiceParseResult {
+        val cleaned = normalizeDigits(transcript).trim()
+        if (cleaned.length < 2) {
+            return VoiceParseResult(
+                intent = VoiceIntent.UNKNOWN,
+                confidence = ConfidenceLevel.LOW,
+                rawTranscript = transcript,
+                clarificationHint = "Empty or unclear audio"
+            )
+        }
+
+        val lower = cleaned.lowercase()
+        val tokens = tokenize(lower)
+
+        if (awaitingConfirmation) {
+            if (tokens.any { it in yesKeywords }) {
+                return VoiceParseResult(
+                    intent = VoiceIntent.CONFIRM_YES,
+                    confidence = ConfidenceLevel.HIGH,
+                    rawTranscript = transcript
+                )
+            }
+            if (tokens.any { it in noKeywords }) {
+                return VoiceParseResult(
+                    intent = VoiceIntent.CONFIRM_NO,
+                    confidence = ConfidenceLevel.HIGH,
+                    rawTranscript = transcript
+                )
+            }
+        }
+
+        val harbourId = matchHarbourId(lower, tokens)
+        val fishId = matchFishId(lower, tokens)
+
+        val safetyScore = tokens.count { it in safetyKeywords } +
+            if (lower.contains("how is the sea") || lower.contains("samudra kemon")) 2 else 0
+        val priceScore = tokens.count { it in priceKeywords } +
+            if (lower.contains("market price") || lower.contains("dam koto")) 2 else 0
+        val catchScore = tokens.count { it in catchKeywords } +
+            if (lower.contains("â‚¹") || lower.contains("per kg")) 2 else 0
+
+        // Catch & Earnings logging takes precedence when quantity/price + sell/caught cues exist
+        if (catchScore >= 2 || (catchScore >= 1 && (lower.contains("sold") || lower.contains("sell") || lower.contains("caught") || lower.contains("bechlam")))) {
+            val (qty, price) = extractQuantityAndPrice(lower)
+            if (qty != null && price != null) {
+                val resolvedFish = fishId ?: SampleCoastalData.defaultFishForLanguage(activeLanguage).id
+                val needsConfirm = fishId == null
+                return VoiceParseResult(
+                    intent = VoiceIntent.LOG_CATCH,
+                    confidence = if (fishId != null) ConfidenceLevel.HIGH else ConfidenceLevel.MEDIUM,
+                    rawTranscript = transcript,
+                    harbourId = harbourId ?: SampleCoastalData.defaultHarbourForLanguage(activeLanguage).id,
+                    fishId = resolvedFish,
+                    quantityKg = qty,
+                    pricePerKgInr = price,
+                    needsConfirmation = true,
+                    clarificationHint = if (needsConfirm) "Fish species inferred from region" else null
+                )
+            }
+            return VoiceParseResult(
+                intent = VoiceIntent.LOG_CATCH,
+                confidence = ConfidenceLevel.LOW,
+                rawTranscript = transcript,
+                harbourId = harbourId,
+                fishId = fishId,
+                quantityKg = qty,
+                pricePerKgInr = price,
+                needsConfirmation = true,
+                clarificationHint = "Missing quantity or price per kg"
+            )
+        }
+
+        if (safetyScore > priceScore && safetyScore > 0) {
+            val resolvedHarbour = harbourId ?: SampleCoastalData.defaultHarbourForLanguage(activeLanguage).id
+            val confidence = if (harbourId != null) ConfidenceLevel.HIGH else ConfidenceLevel.MEDIUM
+            return VoiceParseResult(
+                intent = VoiceIntent.SEA_SAFETY,
+                confidence = confidence,
+                rawTranscript = transcript,
+                harbourId = resolvedHarbour,
+                needsConfirmation = harbourId == null,
+                clarificationHint = if (harbourId == null) "Harbour not heard clearly; using regional default" else null
+            )
+        }
+
+        if (priceScore > 0 || fishId != null) {
+            val resolvedFish = fishId ?: SampleCoastalData.defaultFishForLanguage(activeLanguage).id
+            val resolvedHarbour = harbourId ?: SampleCoastalData.defaultHarbourForLanguage(activeLanguage).id
+            val confidence = when {
+                fishId != null && harbourId != null -> ConfidenceLevel.HIGH
+                fishId != null || priceScore >= 2 -> ConfidenceLevel.MEDIUM
+                else -> ConfidenceLevel.LOW
+            }
+            return VoiceParseResult(
+                intent = VoiceIntent.FISH_PRICE,
+                confidence = confidence,
+                rawTranscript = transcript,
+                harbourId = resolvedHarbour,
+                fishId = resolvedFish,
+                needsConfirmation = fishId == null
+            )
+        }
+
+        if (harbourId != null) {
+            return VoiceParseResult(
+                intent = VoiceIntent.SEA_SAFETY,
+                confidence = ConfidenceLevel.MEDIUM,
+                rawTranscript = transcript,
+                harbourId = harbourId,
+                needsConfirmation = true
+            )
+        }
+
+        return VoiceParseResult(
+            intent = VoiceIntent.UNKNOWN,
+            confidence = ConfidenceLevel.LOW,
+            rawTranscript = transcript,
+            clarificationHint = "Could not identify sea safety, fish price, or catch entry"
+        )
+    }
+
+    private fun matchHarbourId(lower: String, tokens: List<String>): String? {
+        for (harbour in SampleCoastalData.harbours) {
+            for (alias in harbour.aliases) {
+                if (alias.contains(' ')) {
+                    if (lower.contains(alias)) return harbour.id
+                } else {
+                    if (tokens.any { it == alias || it.startsWith(alias) && it.length <= alias.length + 3 }) {
+                        return harbour.id
+                    }
+                }
+            }
+        }
+        return null
+    }
+
+    private fun matchFishId(lower: String, tokens: List<String>): String? {
+        for (fish in SampleCoastalData.fishSpecies) {
+            for (alias in fish.aliases) {
+                if (alias.contains(' ')) {
+                    if (lower.contains(alias)) return fish.id
+                } else {
+                    if (tokens.any { it == alias || (alias.length >= 4 && it.startsWith(alias)) }) {
+                        return fish.id
+                    }
+                }
+            }
+        }
+        return null
+    }
+
+    internal fun extractQuantityAndPrice(lower: String): Pair<Double?, Int?> {
+        // Look specifically for patterns around kg/kilo and currency/per kg
+        val kgRegex = Regex("""(\d+(?:\.\d+)?)\s*(?:kg|kilo|kilogram|kgs|à¦•à§‡à¦œà¦¿|à¦•à¦¿à¦²à§‹|à´•à´¿à´²àµ‹|à²•à³†à²œà²¿|à®•à®¿à®²à¯‹)\b""")
+        val priceRegex = Regex("""(?:â‚¹|rs\.?|rupees?|for|at|@)\s*(\d+(?:\.\d+)?)|(\d+(?:\.\d+)?)\s*(?:per\s*kg|/|taka|takay|rupees?|rs|à¦Ÿà¦¾à¦•à¦¾|à¦Ÿà¦¾à¦•à¦¾à¦¯à¦¼)""")
+
+        val kgMatch = kgRegex.find(lower)
+        val qtyFromKg = kgMatch?.groupValues?.getOrNull(1)?.toDoubleOrNull()
+
+        val priceMatches = priceRegex.findAll(lower).mapNotNull { m ->
+            val v1 = m.groupValues.getOrNull(1)?.takeIf { it.isNotEmpty() }?.toDoubleOrNull()
+            val v2 = m.groupValues.getOrNull(2)?.takeIf { it.isNotEmpty() }?.toDoubleOrNull()
+            v1 ?: v2
+        }.toList()
+
+        val allNumbers = Regex("""\d+(?:\.\d+)?""").findAll(lower).mapNotNull {
+            it.value.toDoubleOrNull()
+        }.toList()
+
+        val resolvedQty = qtyFromKg ?: allNumbers.firstOrNull { num ->
+            priceMatches.none { kotlin.math.abs(it - num) < 0.001 }
+        }
+        val resolvedPrice = priceMatches.firstOrNull { num ->
+            resolvedQty == null || kotlin.math.abs(num - resolvedQty) > 0.001
+        }?.toInt() ?: allNumbers.firstOrNull { num ->
+            resolvedQty == null || kotlin.math.abs(num - resolvedQty) > 0.001
+        }?.toInt()
+
+        return resolvedQty to resolvedPrice
+    }
+
+    private fun tokenize(text: String): List<String> {
+        return text
+            .replace("â‚¹", " â‚¹ ")
+            .split(Regex("""[\s,?!.;:"'()]+"""))
+            .filter { it.isNotBlank() }
+    }
+
+    internal fun normalizeDigits(input: String): String {
+        val sb = StringBuilder(input.length)
+        for (ch in input) {
+            val mapped = when (ch) {
+                in 'à§¦'..'à§¯' -> ('0' + (ch - 'à§¦'))
+                in 'àµ¦'..'àµ¯' -> ('0' + (ch - 'àµ¦'))
+                in 'à³¦'..'à³¯' -> ('0' + (ch - 'à³¦'))
+                in 'à¯¦'..'à¯¯' -> ('0' + (ch - 'à¯¦'))
+                else -> ch
+            }
+            sb.append(mapped)
+        }
+        return sb.toString()
+    }
+}

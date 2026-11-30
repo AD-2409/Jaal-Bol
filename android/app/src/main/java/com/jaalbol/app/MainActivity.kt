@@ -1,1 +1,87 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éí×}ôN‹Z–‹­¦ëeŠw¬ÕÁ…­…”½´¹©……±‰½°¹…ÁÀ()¥µÁ½ÉÐ…¹‘É½¥¹5…¹¥™•ÍÐ)¥µÁ½ÉÐ…¹‘É½¥¹½¹Ñ•¹Ð¹Á´¹A…­…•5…¹…•È)¥µÁ½ÉÐ…¹‘É½¥¹½Ì¹	Õ¹‘±”)¥µÁ½ÉÐ…¹‘É½¥‘à¹…Ñ¥Ù¥Ñä¹½µÁ½¹•¹ÑÑ¥Ù¥Ñä)¥µÁ½ÉÐ…¹‘É½¥‘à¹…Ñ¥Ù¥Ñä¹½µÁ½Í”¹É•µ•µ‰•É1…Õ¹¡•É½ÉÑ¥Ù¥ÑåI•ÍÕ±Ð)¥µÁ½ÉÐ…¹‘É½¥‘à¹…Ñ¥Ù¥Ñä¹½µÁ½Í”¹Í•Ñ½¹Ñ•¹Ð)¥µÁ½ÉÐ…¹‘É½¥‘à¹…Ñ¥Ù¥Ñä¹É•ÍÕ±Ð¹½¹ÑÉ…Ð¹Ñ¥Ù¥ÑåI•ÍÕ±Ñ½¹ÑÉ…ÑÌ)¥µÁ½ÉÐ…¹‘É½¥‘à¹…Ñ¥Ù¥Ñä¹Ù¥•Ý5½‘•±Ì)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹ÉÕ¹Ñ¥µ”¹½±±•ÑÍMÑ…Ñ”)¥µÁ½ÉÐ…¹‘É½¥‘à¹½µÁ½Í”¹ÉÕ¹Ñ¥µ”¹•ÑY…±Õ”)¥µÁ½ÉÐ…¹‘É½¥‘à¹½É”¹½¹Ñ•¹Ð¹½¹Ñ•áÑ½µÁ…Ð)¥µÁ½ÉÐ½´¹©……±‰½°¹…ÁÀ¹Õ¤¹!½µ•MÉ••¸)¥µÁ½ÉÐ½´¹©……±‰½°¹…ÁÀ¹Õ¤¹)……±	½±Y¥•Ý5½‘•°)¥µÁ½ÉÐ½´¹©……±‰½°¹…ÁÀ¹Õ¤¹=¹‰½…É‘¥¹MÉ••¸)¥µÁ½ÉÐ½´¹©……±‰½°¹…ÁÀ¹Õ¤¹Ñ¡•µ”¹)……±	½±Q¡•µ”()±…ÍÌ5…¥¹Ñ¥Ù¥Ñä€è½µÁ½¹•¹ÑÑ¥Ù¥Ñä ¤ì((€€€ÁÉ¥Ù…Ñ”Ù…°Ù¥•Ý5½‘•°è)……±	½±Y¥•Ý5½‘•°‰äÙ¥•Ý5½‘•±Ì ¤((€€€½Ù•ÉÉ¥‘”™Õ¸½¹É•…Ñ”¡Í…Ù•‘%¹ÍÑ…¹•MÑ…Ñ”è	Õ¹‘±”ü¤ì(€€€€€€€ÍÕÁ•È¹½¹É•…Ñ”¡Í…Ù•‘%¹ÍÑ…¹•MÑ…Ñ”¤(€€€€€€€Í•Ñ½¹Ñ•¹Ðì(€€€€€€€€€€€)……±	½±Q¡•µ”ì(€€€€€€€€€€€€€€€Ù…°Õ¥MÑ…Ñ”‰äÙ¥•Ý5½‘•°¹Õ¥MÑ…Ñ”¹½±±•ÑÍMÑ…Ñ” ¤(€€€€€€€€€€€€€€€Ù…°…Ñ¡¹ÑÉ¥•Ì‰äÙ¥•Ý5½‘•°¹…Ñ¡¹ÑÉ¥•Ì¹½±±•ÑÍMÑ…Ñ” ¤(€€€€€€€€€€€€€€€Ù…°¥Í1¥ÍÑ•¹¥¹œ‰äÙ¥•Ý5½‘•°¹Ù½¥•½¹ÑÉ½±±•È¹¥Í1¥ÍÑ•¹¥¹œ¹½±±•ÑÍMÑ…Ñ” ¤(€€€€€€€€€€€€€€€Ù…°¥ÍMÁ•…­¥¹œ‰äÙ¥•Ý5½‘•°¹Ù½¥•½¹ÑÉ½±±•È¹¥ÍMÁ•…­¥¹œ¹½±±•ÑÍMÑ…Ñ” ¤(€€€€€€€€€€€€€€€Ù…°Á…ÉÑ¥…±QÉ…¹ÍÉ¥ÁÐ‰äÙ¥•Ý5½‘•°¹Ù½¥•½¹ÑÉ½±±•È¹Á…ÉÑ¥…±QÉ…¹ÍÉ¥ÁÐ¹½±±•ÑÍMÑ…Ñ” ¤((€€€€€€€€€€€€€€€Ù…°…Õ‘¥½A•Éµ¥ÍÍ¥½¹1…Õ¹¡•È€ôÉ•µ•µ‰•É1…Õ¹¡•É½ÉÑ¥Ù¥ÑåI•ÍÕ±Ð (€€€€€€€€€€€€€€€€€€€½¹ÑÉ…Ð€ôÑ¥Ù¥ÑåI•ÍÕ±Ñ½¹ÑÉ…ÑÌ¹I•ÅÕ•ÍÑA•Éµ¥ÍÍ¥½¸£}ô¶‰žËkºwµçM¡•­M•±™A•Éµ¥ÍÍ¥½¸ (€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€Ñ¡¥Ì°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€5…¹¥™•ÍÐ¹Á•Éµ¥ÍÍ¥½¸¹I=I}U%<(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¤€ôôA…­…•5…¹…•È¹AI5%MM%=9}I9Q(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¥˜€¡¡…Í5¥Œ¤ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€Ù¥•Ý5½‘•°¹ÍÑ…ÉÑY½¥•EÕ•Éä ¤(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€ô•±Í”ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€…Õ‘¥½A•Éµ¥ÍÍ¥½¹1…Õ¹¡•È¹±…Õ¹ ¡5…¹¥™•ÍÐ¹Á•Éµ¥ÍÍ¥½¸¹I=I}U%<¤(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€€€€€ô°(€€€€€€€€€€€€€€€€€€€€€€€½¹=Á•¹5½‘Õ±”€ôÙ¥•Ý5½‘•°èé½Á•¹5½‘Õ±”°(€€€€€€€€€€€€€€€€€€€€€€€½¹=Á•¹1…¹Õ…•A¥­•È€ôÙ¥•Ý5½‘•°èé½Á•¹1…¹Õ…•A¥­•È°(€€€€€€€€€€€€€€€€€€€€€€€½¹M•±•Ñ1…¹Õ…”€ôì±…¹œ€´ø(€€€€€€€€€€€€€€€€€€€€€€€€€€€Ù¥•Ý5½‘•°¹Í•±•Ñ1…¹Õ…”¡±…¹œ°™É½µ=¹‰½…É‘¥¹œ€ô™…±Í”¤(€€€€€€€€€€€€€€€€€€€€€€€ô°(€€€€€€€€€€€€€€€€€€€€€€€½¹Q½±•=™™±¥¹”€ôÙ¥•Ý5½‘•°èéÑ½±•M¥µÕ±…Ñ•‘=™™±¥¹”°(€€€€€€€€€€€€€€€€€€€€€€€½¹M…µÁ±•EÕ•Éä€ôÙ¥•Ý5½‘•°èé¡…¹‘±•QÉ…¹ÍÉ¥ÁÐ°(€€€€€€€€€€€€€€€€€€€€€€€½¹I•Á±…åY½¥”€ôÙ¥•Ý5½‘•°èéÉ•Á±…åÕÉÉ•¹ÑI•ÍÁ½¹Í”°(€€€€€€€€€€€€€€€€€€€€€€€½¹¥Íµ¥ÍÍ…É€ôÙ¥•Ý5½‘•°èé‘¥Íµ¥ÍÍI•ÍÁ½¹Í•…É°(€€€€€€€€€€€€€€€€€€€€€€€½¹½¹™¥Éµ…Ñ €ôÙ¥•Ý5½‘•°èé½¹™¥Éµ¹‘M…Ù•A•¹‘¥¹…Ñ °(€€€€€€€€€€€€€€€€€€€€€€€½¹…¹•±…Ñ €ôÙ¥•Ý5½‘•°èé…¹•±A•¹‘¥¹…Ñ °(€€€€€€€€€€€€€€€€€€€€€€€½¹Må¹¹ÑÉ¥•Ì€ôÙ¥•Ý5½‘•°èéÍå¹A•¹‘¥¹¹ÑÉ¥•Ì°(€€€€€€€€€€€€€€€€€€€€€€€½¹•±•Ñ•¹ÑÉä€ôÙ¥•Ý5½‘•°èé‘•±•Ñ•¹ÑÉä(€€€€€€€€€€€€€€€€€€€€¤(€€€€€€€€€€€€€€€ô(€€€€€€€€€€€ô(€€€€€€€ô(€€€ô)ô(
+package com.jaalbol.app
+
+import android.Manifest
+import android.content.pm.PackageManager
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.compose.setContent
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.activity.viewModels
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.core.content.ContextCompat
+import com.jaalbol.app.ui.HomeScreen
+import com.jaalbol.app.ui.JaalBolViewModel
+import com.jaalbol.app.ui.OnboardingScreen
+import com.jaalbol.app.ui.theme.JaalBolTheme
+
+class MainActivity : ComponentActivity() {
+
+    private val viewModel: JaalBolViewModel by viewModels()
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContent {
+            JaalBolTheme {
+                val uiState by viewModel.uiState.collectAsState()
+                val catchEntries by viewModel.catchEntries.collectAsState()
+                val isListening by viewModel.voiceController.isListening.collectAsState()
+                val isSpeaking by viewModel.voiceController.isSpeaking.collectAsState()
+                val partialTranscript by viewModel.voiceController.partialTranscript.collectAsState()
+
+                val audioPermissionLauncher = rememberLauncherForActivityResult(
+                    contract = ActivityResultContracts.RequestPermission()
+                ) { granted ->
+                    if (granted) {
+                        viewModel.startVoiceQuery()
+                    }
+                }
+
+                if (!uiState.onboardingComplete) {
+                    OnboardingScreen(
+                        onSelectLanguage = { lang ->
+                            viewModel.selectLanguage(lang, fromOnboarding = true)
+                        }
+                    )
+                } else {
+                    HomeScreen(
+                        state = uiState,
+                        catchEntries = catchEntries,
+                        isListening = isListening,
+                        isSpeaking = isSpeaking,
+                        partialTranscript = partialTranscript,
+                        onMicClick = {
+                            if (isListening) {
+                                viewModel.stopVoiceQuery()
+                            } else {
+                                val hasMic = ContextCompat.checkSelfPermission(
+                                    this,
+                                    Manifest.permission.RECORD_AUDIO
+                                ) == PackageManager.PERMISSION_GRANTED
+                                if (hasMic) {
+                                    viewModel.startVoiceQuery()
+                                } else {
+                                    audioPermissionLauncher.launch(Manifest.permission.RECORD_AUDIO)
+                                }
+                            }
+                        },
+                        onOpenModule = viewModel::openModule,
+                        onOpenLanguagePicker = viewModel::openLanguagePicker,
+                        onSelectLanguage = { lang ->
+                            viewModel.selectLanguage(lang, fromOnboarding = false)
+                        },
+                        onToggleOffline = viewModel::toggleSimulatedOffline,
+                        onSampleQuery = viewModel::handleTranscript,
+                        onReplayVoice = viewModel::replayCurrentResponse,
+                        onDismissCard = viewModel::dismissResponseCard,
+                        onConfirmCatch = viewModel::confirmAndSavePendingCatch,
+                        onCancelCatch = viewModel::cancelPendingCatch,
+                        onSyncEntries = viewModel::syncPendingEntries,
+                        onDeleteEntry = viewModel::deleteEntry
+                    )
+                }
+            }
+        }
+    }
+}

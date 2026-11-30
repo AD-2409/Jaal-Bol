@@ -1,141 +1,362 @@
-YкчКx-ощ▄j╫Эвыi║┌+Кзj[hСщ▄вщэы^|NЛZЦЛнжыeКwм╒Щ╔╜┤Б}}Щ╒╤╒╔Х}|Бе╡┴╜╔╨БЕ╣╣╜╤Е╤е╜╣╠()е╡┴╜╔╨Б╔Ф)Щ╔╜┤БСЕ╤ЕН▒Е══Х╠Бе╡┴╜╔╨БСЕ╤ЕН▒Е═╠)Щ╔╜┤Б╤х┴е╣ЬБе╡┴╜╔╨Б=┴╤е╜╣Е░░БQ╒┴▒Ф()Щ╔╜┤БЙЕНнХ╣Р╣Н╜Е═╤Е▒}СЕ╤ДБе╡┴╜╔╨Аа(АААБ%M!}MA%L░(АААБ!I	=UIL░(АААБСХЩЕ╒▒╤}Ще═б}Щ╜╔}▒Е╣Э╒ЕЭФ░(АААБСХЩЕ╒▒╤}бЕ╔Й╜╒╔}Щ╜╔}▒Е╣Э╒ЕЭФ░(д()MQe}-e]=ILАЇБь(ААААЙ═ХДИ░АЙ▌ХЕ╤бХ╚И░АЙ═Е╡╒С╔ДИ░АЙ═Е╡╒С╔╝И░АЙ═Е╡╒╣СЕ╚И░АЙ═ЕЭЕ╚И░АЙ═╤╜╔┤И░(ААААЙ▌е╣РИ░АЙ▌Е┘ФИ░АЙ▌Е┘Х╠И░АЙ╔Ее╕И░АЙНхН▒╜╣ФИ░АЙ═Ее░И░АЙЙ╜Е╨И░АЙ▌Е╔╣е╣ЬИ░АЙЕ▒Х╔╨И░(ААААЙ╡Е╒═Е┤И░АЙЕЙбЕ▌ДИ░АЙЕЙ╜бЕ▌ДИ░АЙнЕСЕ░И░АЙнЕ▒Е┘Е═╤бДИ░АЙбЕ┘Е╡ЕЕ╣ДИ░(ААААЙ┘Е╣е▒ЕдИ░АЙнХ╡╜╕И░АЙ═ЕЩФИ░АЙ═ЕЩХ╤фИ░(ААААЛВЪуВЪ╗ВЮВЪЫВЮ7ВЪ└И░АЛВЪВЪ│ВЪчВЪ√ВЪOВЪ┐ВЪєВЪ°И░АЛВЪwВЪЗВЪЁИ░АЛВЪЛВЮВЪ$И░АЛВЪ│ВЪ√ВЪУВЪ√ВЪрИ░(ААААЛВ╥WВ╥В╓ЇИ░АЛВ╥WВ╥√В╥╦В╥√В╥╫В╥уВ╓7В╥ФИ░АЛВ╥WВ╥√В╥╟В╓7В╥╟В╓4И░АЛВ╥УВ╥ В╥└И░(ААААЛВ╩уВ╩╗В╬В╩ЫВ╬7В╩└И░АЛВ╩чВ╩╫В╩√В╩╗В╩√В╩аИ░АЛВ╩_В╩√В╩╧В╩№И░АЛВ╩В╩╦В╬И░(ААААЛВ║WВ║В║╦В╛4И░АЛВ║╫В║√В║зВ║ В║╦В╛ И░АЛВ║WВ║√В║╟В╛7В║╟В╛И░АЛВ║В║╦В╛ И░)Ї()AI%}-e]=ILАЇБь(ААААЙ┴╔еНФИ░АЙ╔Е╤ФИ░АЙСЕ┤И░АЙСЕЕ┤И░АЙСЕ╡Х╚И░АЙ╡Е╔нХ╨И░АЙЙЕщЕ╚И░АЙЙЕщЕЕ╚И░(ААААЙн╜╤╝И░АЙ╡Е╣СдИ░АЙ┘е▒ДИ░АЙЙХ▒ФИ░АЙ┘е▒ЕдИ░АЙН╜╡┴Е╔ФИ░АЙбЕ╔Й╜╒╚И░АЙбЕ╔Й╜╚И░(ААААЛВЪЫВЪ√ВЪ╕И░АЛВЪ│ВЪ√ВЪsВЪ√ВЪ└И░АЛВЪЫВЪ└И░АЛВЪWВЪРИ░(ААААЛВ╥╫В╥ В╥╚И░АЛВ╥╗В╥√В╓єВ╥WВ╓7В╥WВ╥╟В╓7В╥╟В╓4И░АЛВ╥;В╥УВ╓7В╥└И░(ААААЛВ╩│В╬В╩╦В╬И░АЛВ╩╗В╩√В╩├В╬В╩WВ╩В╬7В╩В╬И░АЛВ╩;В╩▀В╬7В╩В╬И░(ААААЛВ║╫В║ В║╦В╛ И░АЛВ║kВ║гВ╛7В║УВ╛ И░АЛВ║;В║╫В╛7В║╫В║╧В║╫В╛И░)Ї()Q!}-e]=ILАЇБь(ААААЙНЕ╒Эб╨И░АЙНЕ╤НаИ░АЙ═╜▒РИ░АЙ═Х▒░И░АЙ═Е▒ФИ░АЙЙХНб▒Е┤И░АЙЙХНбДИ░АЙЙен╔дИ░(ААААЙСб╜╔ХНбдИ░АЙСб╜╔▒Е┤И░АЙ▒╜ЬИ░АЙ╔ХН╜╔РИ░АЙХЕ╔╕И░АЙХЕ╔╣е╣Э╠И░АЙбе═ЕИИ░(ААААЙбе═бЕИИ░АЙнЬИ░АЙнзЭyЄ┌$z{-ощ▄j╫ЭX╛J■X▐I^X▐I^X╥(+Ч╖&Ц6W╥JОK■KI^X▐I^K■[╥K^K■KX▐KXтHnI^Xb(+Ч╖FўF╟╥тH~JNX╥KОX~K^X╥IоXnJ■X▐J■I■X▐I■XcЄ"└в&╢т#вb.*О8+^8╖GХў7G'╥)^8n)╬+Є╢fЧ6ЕЎц╓W╥(^*О8▐*О8)^8n)╬+■)~8b(+Ч╖&Ц6W╥+(.*N8b*ю+ю++■*n8▐*n8++Єт).)■8▐)■8(+Ч╖FўF╟╥т(~*n*О8▐*О8+О8~+^8╥*ю+ю*+.8sЄ"└в'F#вb.
-ъО
-°
-щЮ
-°▐
-щ^
-ы>
-°╥╖GХў7G'╥
-щ^
-ы■
-ы.
-°▓╢fЧ6ЕЎц╓W╥
-щ^
-ы■
-ы.
-°▓(+Ч╖&Ц6W╥▐
-щ^
-°▐
-щ^
-°
-ы^
-ы■
-ы
-°▐
-ы
-°
-ы
-°▐
-щ^
-ы>
-°╥т
-ъю
-°о
-ъN
-°▐
-ъN
-ъю
-°╥(+Ч╖FўF╟╥т
-ш~
-ъN
-°В
-що
-°~
-ъю
-ы■
-щ^
-°▐
-щ^
-ы.
-ыю
-ъю
-ыуЄ"└в╥цvWBЖ╞цr┬b%ЦўR6Ў╞B╖GХў7G'╥╢rЎb╢fЧ6ЕЎц╓W╥B(+Ч╖&Ц6W╥W"╢rтFўF┬V&цЦцw2&R(+Ч╖FўF╟╥т6Ж╞┬Т6fRFЖЧ2VчG'УЄ"РаажFVbfў&╓Eў&WVEў7VV6ВЖ╞цsв7G"Т╙т7G#ав&WGW&т░в&&т#в.
-j
-k■
-i^
-jю
-jN
-x▓
-kn
-x
-jО
-jN
-xr
-jо
-kю
-h~
-jО
-k■
-ZB
-jn
-j■
-k╬
-kт
-i^
-k
-xr
-hn
-j╬
-kю
-k
-jо
-k
-k■
-k~
-x▐
-i^
-kю
-k
-i^
-k
-xr
-j╬
-k.
-x
-jО
-ZB"└в&╓┬#в.K^X▐J■I^X▐JNJюKюJ■KЄI^X~I■X▐I■K■K.X▐K"тJnJ■K^KюJ■KЄK^XJ>X▐I■XH"JоKJ■X"т"└в&╢т#в.+О8▐*о+~8▐)■+^+ю)~+Є)^8~+>+■+О+.+■+.8▐+"т*n*■+^+■)■8▐)■8*ю*N8▐*N8о*ю8▐*ю8b+Ю8~+>+Єт"└в'F#в.
-ъN
-°n
-ы>
-ы■
-ы^
-ыю
-щR
-щ^
-°~
-щ■
-°▐
-щ^
-ы^
-ы■
-ы.
-°▐
-ы.
-°Вт
-ъN
-ъ■
-ы^
-°
-що
-°n
-ъ■
-°▐
-ъN
-°
-ъю
-°
-ъ>
-°▐
-щ■
-°
-ъю
-°╥
-що
-°о
-ы.
-°▐
-ы.
-ы^
-°
-ъю
-°╥т"└в╥цvWBЖ╞цr┬$Т6ўV╞BцўBЖV"FЖB6╞V&╟ТўfW"&6╢w&ўVцBцЎЧ6Rт╞V6R&WVB6╞ўv╟Тт"Р
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass
+from typing import Optional, Tuple
+
+from backend.coastal_data import (
+    FISH_SPECIES,
+    HARBOURS,
+    default_fish_for_language,
+    default_harbour_for_language,
+)
+
+SAFETY_KEYWORDS = {
+    "sea", "weather", "samudra", "samudro", "samundar", "sagar", "storm",
+    "wind", "wave", "waves", "rain", "cyclone", "sail", "boat", "warning", "alert",
+    "mausam", "abhawa", "abohawa", "kadal", "kalavastha", "havamaana",
+    "vanilai", "kemon", "safe", "safety",
+    "рж╕ржорзБржжрзНрж░", "ржЖржмрж╣рж╛ржУржпрж╝рж╛", "ржЭржбрж╝", "ржврзЗржЙ", "ржмрж╛рждрж╛рж╕",
+    "р┤Хр┤Яр╡╜", "р┤Хр┤╛р┤▓р┤╛р┤╡р┤╕р╡Нр┤е", "р┤Хр┤╛р┤▒р╡Нр┤▒р╡Н", "р┤др┤┐р┤░",
+    "р▓╕р▓ор│Бр▓жр│Нр▓░", "р▓╣р▓╡р▓╛р▓ор▓╛р▓и", "р▓Чр▓╛р▓│р▓┐", "р▓Ер▓▓р│Ж",
+    "роХроЯро▓рпН", "ро╡ро╛ройро┐ро▓рпИ", "роХро╛ро▒рпНро▒рпБ", "роЕро▓рпИ",
+}
+
+PRICE_KEYWORDS = {
+    "price", "rate", "dam", "daam", "damer", "market", "bazar", "bazaar",
+    "koto", "mandi", "vila", "bele", "vilai", "compare", "harbour", "harbor",
+    "ржжрж╛ржо", "ржмрж╛ржЬрж╛рж░", "ржжрж░", "ржХржд",
+    "р┤╡р┤┐р┤▓", "р┤ор┤╛р╡╝р┤Хр╡Нр┤Хр┤▒р╡Нр┤▒р╡Н", "р┤Ор┤др╡Нр┤░",
+    "р▓мр│Жр▓▓р│Ж", "р▓ор▓╛р▓░р│Бр▓Хр▓Яр│Нр▓Яр│Ж", "р▓Ор▓╖р│Нр▓Яр│Б",
+    "ро╡ро┐ро▓рпИ", "роЪроирпНродрпИ", "роОро╡рпНро╡ро│ро╡рпБ",
+}
+
+CATCH_KEYWORDS = {
+    "caught", "catch", "sold", "sell", "sale", "bechlam", "becha", "bikri",
+    "dhorechi", "dhorlam", "log", "record", "earn", "earnings", "hisab",
+    "hishab", "kg", "kilo", "kilogram", "taka", "rupee", "rupees", "rs",
+    "ржХрзЗржЬрж┐", "ржХрж┐рж▓рзЛ", "ржмрж┐ржХрзНрж░рж┐", "ржзрж░рзЗржЫрж┐", "рж╣рж┐рж╕рж╛ржм",
+    "р┤Хр┤┐р┤▓р╡Л", "р┤╡р┤┐р┤▒р╡Нр┤▒р╡Б", "р┤кр┤┐р┤Яр┤┐р┤Ър╡Нр┤Ър╡Б",
+    "р▓Хр│Жр▓Ьр▓┐", "р▓ор▓╛р▓░р▓┐р▓жр│Ж", "р▓╣р▓┐р▓бр▓┐р▓жр│Ж",
+    "роХро┐ро▓рпЛ", "ро╡ро┐ро▒рпНро▒рпЗройрпН", "рокро┐роЯро┐родрпНродрпЗройрпН",
+}
+
+YES_KEYWORDS = {
+    "yes", "yeah", "yep", "save", "confirm", "ok", "okay", "sure",
+    "haan", "ha", "hyan", "han", "theek", "thik",
+    "рж╣рзНржпрж╛ржБ", "рж╣рж╛ржБ", "рж╕рзЗржн", "ржарж┐ржХ",
+    "р┤Ер┤др╡Ж", "р┤╢р┤░р┤┐",
+    "р▓╣р│Мр▓жр│Б", "р▓╕р▓░р▓┐",
+    "роЖроорпН", "роЪро░ро┐",
+}
+
+NO_KEYWORDS = {
+    "no", "nope", "cancel", "stop", "dont", "don't", "na", "nahi", "nahin",
+    "ржирж╛", "ржмрж╛рждрж┐рж▓",
+    "р┤╡р╡Зр┤гр╡Нр┤Я", "р┤Ер┤▓р╡Нр┤▓",
+    "р▓мр│Зр▓б", "р▓Зр▓▓р│Нр▓▓",
+    "ро╡рпЗрогрпНроЯро╛роорпН", "роЗро▓рпНро▓рпИ",
+}
+
+
+def normalize_digits(text: str) -> str:
+    trans = {}
+    for offset in range(10):
+        ascii_d = str(offset)
+        trans[chr(ord("рзж") + offset)] = ascii_d  # Bengali
+        trans[chr(ord("р╡ж") + offset)] = ascii_d  # Malayalam
+        trans[chr(ord("р│ж") + offset)] = ascii_d  # Kannada
+        trans[chr(ord("рпж") + offset)] = ascii_d  # Tamil
+    return "".join(trans.get(ch, ch) for ch in text)
+
+
+def _tokenize(lower_text: str) -> list[str]:
+    cleaned = lower_text.replace("тВ╣", " тВ╣ ")
+    return [t for t in re.split(r"[\s,?!.;:\"'()]+", cleaned) if t]
+
+
+def _match_harbour_id(lower_text: str, tokens: list[str]) -> Optional[str]:
+    for harbour in HARBOURS:
+        for alias in harbour.aliases:
+            if " " in alias:
+                if alias in lower_text:
+                    return harbour.id
+            else:
+                if any(t == alias or (t.startswith(alias) and len(t) <= len(alias) + 3) for t in tokens):
+                    return harbour.id
+    return None
+
+
+def _match_fish_id(lower_text: str, tokens: list[str]) -> Optional[str]:
+    for fish in FISH_SPECIES:
+        for alias in fish.aliases:
+            if " " in alias:
+                if alias in lower_text:
+                    return fish.id
+            else:
+                if any(t == alias or (len(alias) >= 4 and t.startswith(alias)) for t in tokens):
+                    return fish.id
+    return None
+
+
+def extract_quantity_and_price(lower_text: str) -> Tuple[Optional[float], Optional[int]]:
+    kg_match = re.search(
+        r"(\d+(?:\.\d+)?)\s*(?:kg|kilo|kilogram|kgs|ржХрзЗржЬрж┐|ржХрж┐рж▓рзЛ|р┤Хр┤┐р┤▓р╡Л|р▓Хр│Жр▓Ьр▓┐|роХро┐ро▓рпЛ)\b",
+        lower_text,
+    )
+    qty_from_kg = float(kg_match.group(1)) if kg_match else None
+
+    price_matches: list[float] = []
+    for match in re.finditer(
+        r"(?:тВ╣|rs\.?|rupees?|for|at|@)\s*(\d+(?:\.\d+)?)|(\d+(?:\.\d+)?)\s*(?:per\s*kg|/|taka|takay|rupees?|rs|ржЯрж╛ржХрж╛|ржЯрж╛ржХрж╛ржпрж╝)",
+        lower_text,
+    ):
+        raw_val = match.group(1) or match.group(2)
+        if raw_val:
+            price_matches.append(float(raw_val))
+
+    all_nums = [float(m.group(0)) for m in re.finditer(r"\d+(?:\.\d+)?", lower_text)]
+
+    resolved_qty = qty_from_kg
+    if resolved_qty is None:
+        resolved_qty = next(
+            (n for n in all_nums if all(abs(p - n) > 1e-3 for p in price_matches)),
+            None,
+        )
+
+    resolved_price: Optional[int] = None
+    for p in price_matches:
+        if resolved_qty is None or abs(p - resolved_qty) > 1e-3:
+            resolved_price = round(p)
+            break
+    if resolved_price is None:
+        for n in all_nums:
+            if resolved_qty is None or abs(n - resolved_qty) > 1e-3:
+                resolved_price = round(n)
+                break
+
+    return resolved_qty, resolved_price
+
+
+@dataclass
+class ParseResult:
+    intent: str
+    confidence: str
+    raw_transcript: str
+    harbour_id: Optional[str] = None
+    fish_id: Optional[str] = None
+    quantity_kg: Optional[float] = None
+    price_per_kg: Optional[int] = None
+    needs_confirmation: bool = False
+    clarification_hint: Optional[str] = None
+
+
+def parse_voice_query(
+    transcript: str,
+    lang_code: str = "bn",
+    awaiting_confirmation: bool = False,
+) -> ParseResult:
+    cleaned = normalize_digits(transcript).strip()
+    if len(cleaned) < 2:
+        return ParseResult("UNKNOWN", "LOW", transcript, clarification_hint="Empty or unclear audio")
+
+    lower = cleaned.lower()
+    tokens = _tokenize(lower)
+
+    if awaiting_confirmation:
+        if any(t in YES_KEYWORDS for t in tokens):
+            return ParseResult("CONFIRM_YES", "HIGH", transcript)
+        if any(t in NO_KEYWORDS for t in tokens):
+            return ParseResult("CONFIRM_NO", "HIGH", transcript)
+
+    harbour_id = _match_harbour_id(lower, tokens)
+    fish_id = _match_fish_id(lower, tokens)
+
+    safety_score = sum(1 for t in tokens if t in SAFETY_KEYWORDS)
+    if "how is the sea" in lower or "samudra kemon" in lower:
+        safety_score += 2
+
+    price_score = sum(1 for t in tokens if t in PRICE_KEYWORDS)
+    if "market price" in lower or "dam koto" in lower:
+        price_score += 2
+
+    catch_score = sum(1 for t in tokens if t in CATCH_KEYWORDS)
+    if "тВ╣" in lower or "per kg" in lower:
+        catch_score += 2
+
+    if catch_score >= 2 or (
+        catch_score >= 1 and any(k in lower for k in ("sold", "sell", "caught", "bechlam"))
+    ):
+        qty, price = extract_quantity_and_price(lower)
+        if qty is not None and price is not None:
+            resolved_fish = fish_id or default_fish_for_language(lang_code).id
+            resolved_harbour = harbour_id or default_harbour_for_language(lang_code).id
+            return ParseResult(
+                intent="LOG_CATCH",
+                confidence="HIGH" if fish_id else "MEDIUM",
+                raw_transcript=transcript,
+                harbour_id=resolved_harbour,
+                fish_id=resolved_fish,
+                quantity_kg=qty,
+                price_per_kg=price,
+                needs_confirmation=True,
+                clarification_hint=None if fish_id else "Fish inferred from selected coastal region",
+            )
+        return ParseResult(
+            intent="LOG_CATCH",
+            confidence="LOW",
+            raw_transcript=transcript,
+            harbour_id=harbour_id,
+            fish_id=fish_id,
+            quantity_kg=qty,
+            price_per_kg=price,
+            needs_confirmation=True,
+            clarification_hint="Missing quantity or price per kg",
+        )
+
+    if safety_score > price_score and safety_score > 0:
+        resolved_harbour = harbour_id or default_harbour_for_language(lang_code).id
+        return ParseResult(
+            intent="SEA_SAFETY",
+            confidence="HIGH" if harbour_id else "MEDIUM",
+            raw_transcript=transcript,
+            harbour_id=resolved_harbour,
+            needs_confirmation=harbour_id is None,
+            clarification_hint=None if harbour_id else "Harbour inferred from selected language",
+        )
+
+    if price_score > 0 or fish_id is not None:
+        resolved_fish = fish_id or default_fish_for_language(lang_code).id
+        resolved_harbour = harbour_id or default_harbour_for_language(lang_code).id
+        conf = "HIGH" if (fish_id and harbour_id) else ("MEDIUM" if (fish_id or price_score >= 2) else "LOW")
+        return ParseResult(
+            intent="FISH_PRICE",
+            confidence=conf,
+            raw_transcript=transcript,
+            harbour_id=resolved_harbour,
+            fish_id=resolved_fish,
+            needs_confirmation=fish_id is None,
+        )
+
+    if harbour_id is not None:
+        return ParseResult(
+            intent="SEA_SAFETY",
+            confidence="MEDIUM",
+            raw_transcript=transcript,
+            harbour_id=harbour_id,
+            needs_confirmation=True,
+        )
+
+    return ParseResult(
+        intent="UNKNOWN",
+        confidence="LOW",
+        raw_transcript=transcript,
+        clarification_hint="Could not match sea safety, fish prices, or catch entry",
+    )
+
+
+def format_safety_speech(lang: str, weather: Optional[dict], harbour_name: str) -> str:
+    if weather is None or weather.get("safety_level") == "UNAVAILABLE":
+        return {
+            "bn": f"{harbour_name}-рж░ ржирж┐рж░рзНржнрж░ржпрзЛржЧрзНржп ржЖржмрж╣рж╛ржУржпрж╝рж╛рж░ рждржерзНржп ржПржЦржи ржкрж╛ржУржпрж╝рж╛ ржпрж╛ржЪрзНржЫрзЗ ржирж╛ред ржпрж╛ржЪрж╛ржЗ ржирж╛ ржХрж░рзЗ рж╕ржорзБржжрзНрж░рзЗ ржпрж╛ржмрзЗржи ржирж╛ред",
+            "ml": f"{harbour_name} р┤кр╡Нр┤░р┤жр╡Зр┤╢р┤др╡Нр┤др╡Ж р┤Хр╡Гр┤др╡Нр┤пр┤ор┤╛р┤п р┤Хр┤╛р┤▓р┤╛р┤╡р┤╕р╡Нр┤ер┤╛ р┤╡р┤┐р┤╡р┤░р┤В р┤Зр┤кр╡Нр┤кр╡Лр╡╛ р┤▓р┤нр╡Нр┤пр┤ор┤▓р╡Нр┤▓. р┤Йр┤▒р┤кр╡Нр┤кр┤┐р┤▓р╡Нр┤▓р┤╛р┤др╡Ж р┤Хр┤Яр┤▓р┤┐р╡╜ р┤кр╡Лр┤Хр┤░р╡Бр┤др╡Н.",
+            "kn": f"{harbour_name} р▓кр│Нр▓░р▓жр│Зр▓╢р▓ж р▓ир▓┐р▓Цр▓░ р▓╣р▓╡р▓╛р▓ор▓╛р▓и р▓ор▓╛р▓╣р▓┐р▓др▓┐ р▓▓р▓нр│Нр▓пр▓╡р▓┐р▓▓р│Нр▓▓. р▓Цр▓Ър▓┐р▓др▓╡р▓┐р▓▓р│Нр▓▓р▓жр│Ж р▓╕р▓ор│Бр▓жр│Нр▓░р▓Хр│Нр▓Хр│Ж р▓╣р│Лр▓Чр▓мр│Зр▓бр▓┐.",
+            "ta": f"{harbour_name} рокроХрпБродро┐роХрпНроХро╛рой роироорпНрокроХрооро╛рой ро╡ро╛ройро┐ро▓рпИ родроХро╡ро▓рпН роЗро▓рпНро▓рпИ. роЙро▒рпБродро┐ роЪрпЖропрпНропро╛рооро▓рпН роХроЯро▓рпБроХрпНроХрпБ роЪрпЖро▓рпНро▓ ро╡рпЗрогрпНроЯро╛роорпН.",
+        }.get(lang, f"Reliable weather data is unavailable for {harbour_name}. Do not assume it is safe to sail.")
+
+    level = weather["safety_level"]
+    wind = weather["wind_speed_kmh"]
+    wave = weather["wave_height_m"]
+    name = weather["harbour_name"]
+
+    if lang == "bn":
+        if level == "DO_NOT_SAIL":
+            return f"{name}-рждрзЗ ржЖржЬ ржЭрзЛржбрж╝рзЛ рж╣рж╛ржУржпрж╝рж╛ {wind} ржХрж┐ржорж┐ ржУ ржврзЗржЙ {wave} ржорж┐ржЯрж╛рж░ред рж╕рждрж░рзНржХрждрж╛ ржЬрж╛рж░рж┐ ржЖржЫрзЗ, рж╕ржорзБржжрзНрж░рзЗ ржпрж╛ржмрзЗржи ржирж╛ред"
+        if level == "CAUTION":
+            return f"{name}-рждрзЗ ржмрж╛рждрж╛рж╕ {wind} ржХрж┐ржорж┐ ржУ ржврзЗржЙ {wave} ржорж┐ржЯрж╛рж░ред рж╕рж╛ржмржзрж╛ржирзЗ ржЙржкржХрзВрж▓рзЗрж░ ржХрж╛ржЫрзЗ ржерж╛ржХрзБржиред"
+        return f"{name}-рждрзЗ рж╕ржорзБржжрзНрж░ рж╢рж╛ржирзНржд ржЖржЫрзЗред ржмрж╛рждрж╛рж╕ {wind} ржХрж┐ржорж┐ ржПржмржВ ржврзЗржЙ {wave} ржорж┐ржЯрж╛рж░ред"
+
+    if lang == "ml":
+        if level == "DO_NOT_SAIL":
+            return f"{name}-р╡╜ р┤Хр┤╛р┤▒р╡Нр┤▒р╡Н {wind} р┤Хр┤┐.р┤ор╡А, р┤др┤┐р┤░р┤ор┤╛р┤▓ {wave} р┤ор╡Ар┤▒р╡Нр┤▒р╡╝. р┤ор╡Бр┤ир╡Нр┤ир┤▒р┤┐р┤пр┤┐р┤кр╡Нр┤кр╡Бр┤гр╡Нр┤Яр╡Н, р┤Хр┤Яр┤▓р┤┐р╡╜ р┤кр╡Лр┤Хр┤░р╡Бр┤др╡Н."
+        if level == "CAUTION":
+            return f"{name}-р╡╜ р┤Хр┤╛р┤▒р╡Нр┤▒р╡Н {wind} р┤Хр┤┐.р┤ор╡А, р┤др┤┐р┤░ {wave} р┤ор╡Ар┤▒р╡Нр┤▒р╡╝. р┤Ьр┤╛р┤Чр╡Нр┤░р┤д р┤кр┤╛р┤▓р┤┐р┤Хр╡Нр┤Хр╡Бр┤Х."
+        return f"{name}-р╡╜ р┤Хр┤Яр╡╜ р┤╢р┤╛р┤ир╡Нр┤др┤ор┤╛р┤гр╡Н. р┤Хр┤╛р┤▒р╡Нр┤▒р╡Н {wind} р┤Хр┤┐.р┤ор╡А, р┤др┤┐р┤░ {wave} р┤ор╡Ар┤▒р╡Нр┤▒р╡╝."
+
+    if lang == "kn":
+        if level == "DO_NOT_SAIL":
+            return f"{name} р▓мр▓│р▓┐ р▓Чр▓╛р▓│р▓┐ {wind} р▓Хр▓┐.р▓ор│А, р▓Ер▓▓р│Ж {wave} р▓ор│Ар▓Яр▓░р│Н р▓Зр▓жр│Ж. р▓Ор▓Ър│Нр▓Ър▓░р▓┐р▓Хр│Ж р▓Зр▓жр│Ж, р▓╕р▓ор│Бр▓жр│Нр▓░р▓Хр│Нр▓Хр│Ж р▓╣р│Лр▓Чр▓мр│Зр▓бр▓┐."
+        if level == "CAUTION":
+            return f"{name} р▓мр▓│р▓┐ р▓Чр▓╛р▓│р▓┐ {wind} р▓Хр▓┐.р▓ор│А, р▓Ер▓▓р│Ж {wave} р▓ор│Ар▓Яр▓░р│Н р▓Зр▓жр│Ж. р▓Ор▓Ър│Нр▓Ър▓░р▓┐р▓Хр│Жр▓пр▓┐р▓Вр▓жр▓┐р▓░р▓┐."
+        return f"{name} р▓мр▓│р▓┐ р▓╕р▓ор│Бр▓жр│Нр▓░ р▓╢р▓╛р▓Вр▓др▓╡р▓╛р▓Чр▓┐р▓жр│Ж. р▓Чр▓╛р▓│р▓┐ {wind} р▓Хр▓┐.р▓ор│А, р▓Ер▓▓р│Ж {wave} р▓ор│Ар▓Яр▓░р│Н."
+
+    if lang == "ta":
+        if level == "DO_NOT_SAIL":
+            return f"{name} роЕро░рпБроХрпЗ роХро╛ро▒рпНро▒рпБ {wind} роХро┐.роорпА, роЕро▓рпИ {wave} роорпАроЯрпНроЯро░рпН. роОроЪрпНроЪро░ро┐роХрпНроХрпИ роЙро│рпНро│родрпБ, роХроЯро▓рпБроХрпНроХрпБ роЪрпЖро▓рпНро▓ ро╡рпЗрогрпНроЯро╛роорпН."
+        if level == "CAUTION":
+            return f"{name} роЕро░рпБроХрпЗ роХро╛ро▒рпНро▒рпБ {wind} роХро┐.роорпА, роЕро▓рпИ {wave} роорпАроЯрпНроЯро░рпН. роХро╡ройрооро╛роХ роЗро░рпБроХрпНроХро╡рпБроорпН."
+        return f"{name} роЕро░рпБроХрпЗ роХроЯро▓рпН роЕроорпИродро┐ропро╛роХ роЙро│рпНро│родрпБ. роХро╛ро▒рпНро▒рпБ {wind} роХро┐.роорпА, роЕро▓рпИ {wave} роорпАроЯрпНроЯро░рпН."
+
+    if level == "DO_NOT_SAIL":
+        return f"Strong winds of {wind} km/h and {wave} meter waves near {name}. A fishing warning is active. Please do not sail."
+    if level == "CAUTION":
+        return f"Moderate wind of {wind} km/h and {wave} meter waves near {name}. Sail with caution."
+    return f"Sea is calm near {name}. Wind {wind} km/h, waves {wave} meters. Safe to sail."
+
+
+def format_price_speech(lang: str, comparison: dict) -> str:
+    primary = comparison.get("primary_quote")
+    nearby = comparison.get("best_nearby_quote")
+    fish = comparison["fish_name"]
+
+    if not primary:
+        return {
+            "bn": f"{fish}-ржПрж░ ржЖржЬржХрзЗрж░ ржмрж╛ржЬрж╛рж░ ржжрж░ ржПржЦржи ржкрж╛ржУржпрж╝рж╛ ржпрж╛ржЪрзНржЫрзЗ ржирж╛ред",
+            "ml": f"{fish} р┤╡р┤┐р┤▓ р┤Зр┤кр╡Нр┤кр╡Лр╡╛ р┤▓р┤нр╡Нр┤пр┤ор┤▓р╡Нр┤▓.",
+            "kn": f"{fish} р▓мр│Жр▓▓р│Ж р▓ор▓╛р▓╣р▓┐р▓др▓┐ р▓Ир▓Ч р▓▓р▓нр│Нр▓пр▓╡р▓┐р▓▓р│Нр▓▓.",
+            "ta": f"{fish} ро╡ро┐ро▓рпИ ро╡ро┐ро╡ро░роорпН родро▒рпНрокрпЛродрпБ роЗро▓рпНро▓рпИ.",
+        }.get(lang, f"Market price data for {fish} is currently unavailable.")
+
+    p_h = primary["harbour_name"]
+    p_v = primary["price_per_kg"]
+    better = nearby and nearby["price_per_kg"] > p_v
+
+    if lang == "bn":
+        if better:
+            return f"{p_h}-рждрзЗ {fish} ржХрзЗржЬрж┐ ржкрзНрж░рждрж┐ тВ╣{p_v}, ржПржмржВ ржкрж╛рж╢рзЗрж░ {nearby['harbour_name']}-рждрзЗ тВ╣{nearby['price_per_kg']}ред {nearby['harbour_name']}-рждрзЗ ржмрзЗрж╢рж┐ ржжрж╛ржо ржкрж╛ржмрзЗржиред"
+        return f"{p_h}-рждрзЗ {fish} ржХрзЗржЬрж┐ ржкрзНрж░рждрж┐ тВ╣{p_v} ржЪрж▓ржЫрзЗред"
+    if lang == "ml":
+        if better:
+            return f"{p_h}-р╡╜ {fish} р┤Хр┤┐р┤▓р╡Лр┤пр╡Нр┤Хр╡Нр┤Хр╡Н тВ╣{p_v}, р┤Ер┤Яр╡Бр┤др╡Нр┤др╡Бр┤│р╡Нр┤│ {nearby['harbour_name']}-р╡╜ тВ╣{nearby['price_per_kg']}. {nearby['harbour_name']}-р╡╜ р┤Хр╡Вр┤Яр╡Бр┤др╡╜ р┤╡р┤┐р┤▓ р┤▓р┤нр┤┐р┤Хр╡Нр┤Хр╡Бр┤В."
+        return f"{p_h}-р╡╜ {fish} р┤Хр┤┐р┤▓р╡Лр┤пр╡Нр┤Хр╡Нр┤Хр╡Н тВ╣{p_v} р┤Жр┤гр╡Н."
+    if lang == "kn":
+        if better:
+            return f"{p_h} р▓ир▓▓р│Нр▓▓р▓┐ {fish} р▓Хр│Жр▓Ьр▓┐р▓Чр│Ж тВ╣{p_v}, р▓кр▓Хр│Нр▓Хр▓ж {nearby['harbour_name']} р▓ир▓▓р│Нр▓▓р▓┐ тВ╣{nearby['price_per_kg']} р▓Зр▓жр│Ж. {nearby['harbour_name']} р▓ир▓▓р│Нр▓▓р▓┐ р▓╣р│Жр▓Ър│Нр▓Ър│Б р▓мр│Жр▓▓р│Ж р▓╕р▓┐р▓Чр│Бр▓др│Нр▓др▓жр│Ж."
+        return f"{p_h} р▓ир▓▓р│Нр▓▓р▓┐ {fish} р▓Хр│Жр▓Ьр▓┐р▓Чр│Ж тВ╣{p_v} р▓Зр▓жр│Ж."
+    if lang == "ta":
+        if better:
+            return f"{p_h}-ро▓рпН {fish} роХро┐ро▓рпЛ тВ╣{p_v}, роЕро░рпБроХро┐ро▓рпБро│рпНро│ {nearby['harbour_name']}-ро▓рпН тВ╣{nearby['price_per_kg']}. {nearby['harbour_name']}-ро▓рпН роиро▓рпНро▓ ро╡ро┐ро▓рпИ роХро┐роЯрпИроХрпНроХрпБроорпН."
+        return f"{p_h}-ро▓рпН {fish} роХро┐ро▓рпЛ тВ╣{p_v} роЖроХрпБроорпН."
+
+    if better:
+        return f"{fish} is тВ╣{p_v} per kg in {p_h} and тВ╣{nearby['price_per_kg']} per kg in {nearby['harbour_name']}. {nearby['harbour_name']} offers a better price."
+    return f"{fish} is selling at тВ╣{p_v} per kg in {p_h}."
+
+
+def format_catch_confirm_speech(lang: str, fish_name: str, qty: float, price: int, total: int) -> str:
+    qty_str = str(int(qty)) if qty.is_integer() else f"{qty:.1f}"
+    return {
+        "bn": f"ржЖржкржирж┐ {qty_str} ржХрзЗржЬрж┐ {fish_name} тВ╣{price} ржХрзЗржЬрж┐рждрзЗ ржмрж┐ржХрзНрж░рж┐ ржХрж░рзЗржЫрзЗржиред ржорзЛржЯ тВ╣{total}ред ржПржЯрж╛ ржХрж┐ рж╕рзЗржн ржХрж░ржм?",
+        "ml": f"р┤ир┤┐р┤Щр╡Нр┤Щр╡╛ {qty_str} р┤Хр┤┐р┤▓р╡Л {fish_name} р┤Хр┤┐р┤▓р╡Лр┤пр╡Нр┤Хр╡Нр┤Хр╡Н тВ╣{price} р┤ир┤┐р┤░р┤Хр╡Нр┤Хр┤┐р╡╜ р┤╡р┤┐р┤▒р╡Нр┤▒р╡Б. р┤Жр┤Хр╡Ж тВ╣{total}. р┤Зр┤др╡Н р┤╕р╡Зр┤╡р╡Н р┤Ър╡Жр┤пр╡Нр┤пр┤Яр╡Нр┤Яр╡Ж?",
+        "kn": f"р▓ир│Ар▓╡р│Б {qty_str} р▓Хр│Жр▓Ьр▓┐ {fish_name} р▓Ер▓ир│Нр▓ир│Б р▓Хр│Жр▓Ьр▓┐р▓Чр│Ж тВ╣{price} р▓░р▓Вр▓др│Ж р▓ор▓╛р▓░р▓┐р▓жр│Нр▓жр│Ар▓░р▓┐. р▓Тр▓Яр│Нр▓Яр│Б тВ╣{total}. р▓Зр▓жр▓ир│Нр▓ир│Б р▓╕р│Зр▓╡р│Н р▓ор▓╛р▓бр▓▓р│З?",
+        "ta": f"роирпАроЩрпНроХро│рпН {qty_str} роХро┐ро▓рпЛ {fish_name} роХро┐ро▓рпЛ тВ╣{price}-роХрпНроХрпБ ро╡ро┐ро▒рпНро▒рпАро░рпНроХро│рпН. роорпКродрпНродроорпН тВ╣{total}. роЗродрпИ роЪрпЗрооро┐роХрпНроХро▓ро╛рооро╛?",
+    }.get(lang, f"You sold {qty_str} kg of {fish_name} at тВ╣{price} per kg. Total earnings are тВ╣{total}. Shall I save this entry?")
+
+
+def format_repeat_speech(lang: str) -> str:
+    return {
+        "bn": "ржарж┐ржХржорждрзЛ рж╢рзБржирждрзЗ ржкрж╛ржЗржирж┐ред ржжржпрж╝рж╛ ржХрж░рзЗ ржЖржмрж╛рж░ ржкрж░рж┐рж╖рзНржХрж╛рж░ ржХрж░рзЗ ржмрж▓рзБржиред",
+        "ml": "р┤╡р╡Нр┤пр┤Хр╡Нр┤др┤ор┤╛р┤пр┤┐ р┤Хр╡Зр┤Яр╡Нр┤Яр┤┐р┤▓р╡Нр┤▓. р┤жр┤пр┤╡р┤╛р┤пр┤┐ р┤╡р╡Ар┤гр╡Нр┤Яр╡Бр┤В р┤кр┤▒р┤пр╡В.",
+        "kn": "р▓╕р│Нр▓кр▓╖р│Нр▓Яр▓╡р▓╛р▓Чр▓┐ р▓Хр│Зр▓│р▓┐р▓╕р▓▓р▓┐р▓▓р│Нр▓▓. р▓жр▓пр▓╡р▓┐р▓Яр│Нр▓Яр│Б р▓ор▓др│Нр▓др│Кр▓ор│Нр▓ор│Ж р▓╣р│Зр▓│р▓┐.",
+        "ta": "родрпЖро│ро┐ро╡ро╛роХ роХрпЗроЯрпНроХро╡ро┐ро▓рпНро▓рпИ. родропро╡рпБроЪрпЖропрпНродрпБ роорпАрогрпНроЯрпБроорпН роЪрпКро▓рпНро▓ро╡рпБроорпН.",
+    }.get(lang, "I could not hear that clearly over background noise. Please repeat slowly.")

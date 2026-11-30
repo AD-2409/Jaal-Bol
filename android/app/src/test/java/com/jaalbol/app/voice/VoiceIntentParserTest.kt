@@ -1,1 +1,97 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éí×muN‹Z–‹­¦ëeŠw¬ÕÁ…­…”½´¹©……±‰½°¹…ÁÀ¹Ù½¥”()¥µÁ½ÉÐ½´¹©……±‰½°¹…ÁÀ¹µ½‘•°¹ÁÁ1…¹Õ…”)¥µÁ½ÉÐ½´¹©……±‰½°¹…ÁÀ¹µ½‘•°¹½¹™¥‘•¹•1•Ù•°)¥µÁ½ÉÐ½´¹©……±‰½°¹…ÁÀ¹µ½‘•°¹Y½¥•%¹Ñ•¹Ð)¥µÁ½ÉÐ½Éœ¹©Õ¹¥Ð¹ÍÍ•ÉÐ¹…ÍÍ•ÉÑÅÕ…±Ì)¥µÁ½ÉÐ½Éœ¹©Õ¹¥Ð¹ÍÍ•ÉÐ¹…ÍÍ•ÉÑQÉÕ”)¥µÁ½ÉÐ½Éœ¹©Õ¹¥Ð¹Q•ÍÐ()±…ÍÌY½¥•%¹Ñ•¹ÑA…ÉÍ•ÉQ•ÍÐì((€€€Q•ÍÐ(€€€™Õ¸Á…ÉÍ•Ì	•¹…±¤µ¥á•Í•„ÅÕ•Éä™½È5…±Á•€ ¤ì(€€€€€€€Ù…°É•ÍÕ±Ð€ôY½¥•%¹Ñ•¹ÑA…ÉÍ•È¹Á…ÉÍ” (€€€€€€€€€€€ÑÉ…¹ÍÉ¥ÁÐ€ô€‰…¨5…±Á”µÑ”Í…µÕ‘É„­•µ½¸üˆ°(€€€€€€€€€€€…Ñ¥Ù•1…¹Õ…”€ôÁÁ1…¹Õ…”¹	91$(€€€€€€€€¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì¡Y½¥•%¹Ñ•¹Ð¹M}MQd°É•ÍÕ±Ð¹¥¹Ñ•¹Ð¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì ‰µ…±Á”ˆ°É•ÍÕ±Ð¹¡…É‰½ÕÉ%¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì¡½¹™¥‘•¹•1•Ù•°¹!% °É•ÍÕ±Ð¹½¹™¥‘•¹”¤(€€€ô((€€€Q•ÍÐ(€€€™Õ¸Á…ÉÍ•Ì½‘”µÍÝ¥Ñ¡•!¥¹‘¤	•¹…±¤¹±¥Í !¥±Í„ÁÉ¥”ÅÕ•Éå€ ¤ì(€€€€€€€Ù…°É•ÍÕ±Ð€ôY½¥•%¹Ñ•¹ÑA…ÉÍ•È¹Á…ÉÍ” (€€€€€€€€€€€ÑÉ…¹ÍÉ¥ÁÐ€ô€‰…¨!¥±Í„­„µ…É­•ÐÁÉ¥”­½Ñ¼üˆ°(€€€€€€€€€€€…Ñ¥Ù•1…¹Õ…”€ôÁÁ1…¹Õ…”¹	91$(€€€€€€€€¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì¡Y½¥•%¹Ñ•¹Ð¹%M!}AI%°É•ÍÕ±Ð¹¥¹Ñ•¹Ð¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì ‰¡¥±Í„ˆ°É•ÍÕ±Ð¹™¥Í¡%¤(€€€ô((€€€Q•ÍÐ(€€€™Õ¸Á…ÉÍ•Ì	•¹…±¤¥¡„!¥±Í„ÁÉ¥”ÅÕ•Éå€ ¤ì(€€€€€€€Ù…°É•ÍÕ±Ð€ôY½¥•%¹Ñ•¹ÑA…ÉÍ•È¹Á…ÉÍ” (€€€€€€€€€€€ÑÉ…¹ÍÉ¥ÁÐ€ô€‰…¨¥¡„µä¥±¥Í µ•È‘…´­½Ñ¼üˆ°(€€€€€€€€€€€…Ñ¥Ù•1…¹Õ…”€ôÁÁ1…¹Õ…”¹	91$(€€€€€€€€¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì¡Y½¥•%¹Ñ•¹Ð¹%M!}AI%°É•ÍÕ±Ð¹¥¹Ñ•¹Ð¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì ‰¡¥±Í„ˆ°É•ÍÕ±Ð¹™¥Í¡%¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì ‰‘¥¡„ˆ°É•ÍÕ±Ð¹¡…É‰½ÕÉ%¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì¡½¹™¥‘•¹•1•Ù•°¹!% °É•ÍÕ±Ð¹½¹™¥‘•¹”¤(€€€ô((€ƒmu¶‰žËkºwµç@€€€€€€€€€ÑÉ…¹ÍÉ¥ÁÐ€ô€‹‚ž£‚ž˜ƒ‚šW‚ž‚šs‚šüƒ‚š‚šË‚šÿ‚šØƒ‚ž³‚ž›‚ž˜ƒ‚š‚šû‚šW‚šøƒ‚š³‚šÿ‚šW‚ž7‚šÃ‚šüˆ°(€€€€€€€€€€€…Ñ¥Ù•1…¹Õ…”€ôÁÁ1…¹Õ…”¹	91$(€€€€€€€€¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì¡Y½¥•%¹Ñ•¹Ð¹1=}Q °É•ÍÕ±Ð¹¥¹Ñ•¹Ð¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì ‰¡¥±Í„ˆ°É•ÍÕ±Ð¹™¥Í¡%¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì ÈÀ¸À°É•ÍÕ±Ð¹ÅÕ…¹Ñ¥Ñå-œ€üè€À¸À°€À¸ÀÄ¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì ØÀÀ°É•ÍÕ±Ð¹ÁÉ¥•A•É-%¹È¤(€€€ô((€€€Q•ÍÐ(€€€™Õ¸¡…¹‘±•Ì½¹™¥Éµ…Ñ¥½¸å•Ì…¹¹¼Ý¡•¸…Ý…¥Ñ¥¹œ½¹™¥Éµ…Ñ¥½¹€ ¤ì(€€€€€€€Ù…°å•ÍI•ÍÕ±Ð€ôY½¥•%¹Ñ•¹ÑA…ÉÍ•È¹Á…ÉÍ” (€€€€€€€€€€€ÑÉ…¹ÍÉ¥ÁÐ€ô€‹‚šç‚ž7‚š¿‚šû‚šƒ‚šã‚ž‚š´ˆ°(€€€€€€€€€€€…Ñ¥Ù•1…¹Õ…”€ôÁÁ1…¹Õ…”¹	91$°(€€€€€€€€€€€…Ý…¥Ñ¥¹½¹™¥Éµ…Ñ¥½¸€ôÑÉÕ”(€€€€€€€€¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì¡Y½¥•%¹Ñ•¹Ð¹=9%I5}eL°å•ÍI•ÍÕ±Ð¹¥¹Ñ•¹Ð¤((€€€€€€€Ù…°¹½I•ÍÕ±Ð€ôY½¥•%¹Ñ•¹ÑA…ÉÍ•È¹Á…ÉÍ” (€€€€€€€€€€€ÑÉ…¹ÍÉ¥ÁÐ€ô€‰9¼…¹•°ˆ°(€€€€€€€€€€€…Ñ¥Ù•1…¹Õ…”€ôÁÁ1…¹Õ…”¹91%M °(€€€€€€€€€€€…Ý…¥Ñ¥¹½¹™¥Éµ…Ñ¥½¸€ôÑÉÕ”(€€€€€€€€¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì¡Y½¥•%¹Ñ•¹Ð¹=9%I5}9<°¹½I•ÍÕ±Ð¹¥¹Ñ•¹Ð¤(€€€ô((€€€Q•ÍÐ(€€€™Õ¸É•ÑÕÉ¹ÌU9-9=]8Ý¥Ñ 1=\½¹™¥‘•¹”™½È¹½¥Í”½È•µÁÑä¥¹ÁÕÑ€ ¤ì(€€€€€€€Ù…°•µÁÑåI•ÍÕ±Ð€ôY½¥•%¹Ñ•¹ÑA…ÉÍ•È¹Á…ÉÍ” ˆ€ˆ°ÁÁ1…¹Õ…”¹Q5%0¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì¡Y½¥•%¹Ñ•¹Ð¹U9-9=]8°•µÁÑåI•ÍÕ±Ð¹¥¹Ñ•¹Ð¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì¡½¹™¥‘•¹•1•Ù•°¹1=\°•µÁÑåI•ÍÕ±Ð¹½¹™¥‘•¹”¤((€€€€€€€Ù…°¹½¥Í•I•ÍÕ±Ð€ôY½¥•%¹Ñ•¹ÑA…ÉÍ•È¹Á…ÉÍ” ‰¡µ´Õ¡ ¹½¥Í”ˆ°ÁÁ1…¹Õ…”¹-99¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì¡Y½¥•%¹Ñ•¹Ð¹U9-9=]8°¹½¥Í•I•ÍÕ±Ð¹¥¹Ñ•¹Ð¤(€€€€€€€…ÍÍ•ÉÑÅÕ…±Ì¡½¹™¥‘•¹•1•Ù•°¹1=\°¹½¥Í•I•ÍÕ±Ð¹½¹™¥‘•¹”¤(€€€ô)ô(
+package com.jaalbol.app.voice
+
+import com.jaalbol.app.model.AppLanguage
+import com.jaalbol.app.model.ConfidenceLevel
+import com.jaalbol.app.model.VoiceIntent
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class VoiceIntentParserTest {
+
+    @Test
+    fun `parses Bengali mixed sea query for Malpe`() {
+        val result = VoiceIntentParser.parse(
+            transcript = "Aaj Malpe-te samudra kemon?",
+            activeLanguage = AppLanguage.BENGALI
+        )
+        assertEquals(VoiceIntent.SEA_SAFETY, result.intent)
+        assertEquals("malpe", result.harbourId)
+        assertEquals(ConfidenceLevel.HIGH, result.confidence)
+    }
+
+    @Test
+    fun `parses code-switched Hindi Bengali English Hilsa price query`() {
+        val result = VoiceIntentParser.parse(
+            transcript = "Aaj Hilsa ka market price koto?",
+            activeLanguage = AppLanguage.BENGALI
+        )
+        assertEquals(VoiceIntent.FISH_PRICE, result.intent)
+        assertEquals("hilsa", result.fishId)
+    }
+
+    @Test
+    fun `parses Bengali Digha Hilsa price query`() {
+        val result = VoiceIntentParser.parse(
+            transcript = "Aaj Digha-y ilish-er dam koto?",
+            activeLanguage = AppLanguage.BENGALI
+        )
+        assertEquals(VoiceIntent.FISH_PRICE, result.intent)
+        assertEquals("hilsa", result.fishId)
+        assertEquals("digha", result.harbourId)
+        assertEquals(ConfidenceLevel.HIGH, result.confidence)
+    }
+
+    @Test
+    fun `parses English catch sale with quantity and price`() {
+        val result = VoiceIntentParser.parse(
+            transcript = "I caught 20 kg of Hilsa and sold it for â‚¹600 per kg",
+            activeLanguage = AppLanguage.ENGLISH
+        )
+        assertEquals(VoiceIntent.LOG_CATCH, result.intent)
+        assertEquals("hilsa", result.fishId)
+        assertEquals(20.0, result.quantityKg ?: 0.0, 0.01)
+        assertEquals(600, result.pricePerKgInr)
+        assertTrue(result.needsConfirmation)
+    }
+
+    @Test
+    fun `parses Bengali digits and catch entry`() {
+        val result = VoiceIntentParser.parse(
+            transcript = "à§¨à§¦ à¦•à§‡à¦œà¦¿ à¦‡à¦²à¦¿à¦¶ à§¬à§¦à§¦ à¦Ÿà¦¾à¦•à¦¾ à¦¬à¦¿à¦•à§à¦°à¦¿",
+            activeLanguage = AppLanguage.BENGALI
+        )
+        assertEquals(VoiceIntent.LOG_CATCH, result.intent)
+        assertEquals("hilsa", result.fishId)
+        assertEquals(20.0, result.quantityKg ?: 0.0, 0.01)
+        assertEquals(600, result.pricePerKgInr)
+    }
+
+    @Test
+    fun `handles confirmation yes and no when awaiting confirmation`() {
+        val yesResult = VoiceIntentParser.parse(
+            transcript = "à¦¹à§à¦¯à¦¾à¦ à¦¸à§‡à¦­",
+            activeLanguage = AppLanguage.BENGALI,
+            awaitingConfirmation = true
+        )
+        assertEquals(VoiceIntent.CONFIRM_YES, yesResult.intent)
+
+        val noResult = VoiceIntentParser.parse(
+            transcript = "No cancel",
+            activeLanguage = AppLanguage.ENGLISH,
+            awaitingConfirmation = true
+        )
+        assertEquals(VoiceIntent.CONFIRM_NO, noResult.intent)
+    }
+
+    @Test
+    fun `returns UNKNOWN with LOW confidence for noise or empty input`() {
+        val emptyResult = VoiceIntentParser.parse(" ", AppLanguage.TAMIL)
+        assertEquals(VoiceIntent.UNKNOWN, emptyResult.intent)
+        assertEquals(ConfidenceLevel.LOW, emptyResult.confidence)
+
+        val noiseResult = VoiceIntentParser.parse("hmm uhh noise", AppLanguage.KANNADA)
+        assertEquals(VoiceIntent.UNKNOWN, noiseResult.intent)
+        assertEquals(ConfidenceLevel.LOW, noiseResult.confidence)
+    }
+}

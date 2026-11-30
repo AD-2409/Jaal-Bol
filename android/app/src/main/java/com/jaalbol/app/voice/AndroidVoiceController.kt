@@ -1,1 +1,178 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíÛ~=N‹Z–‹­¦ëeŠw¬ÕÁ…­…”½´¹©……±‰½°¹…ÁÀ¹Ù½¥”()¥µÁ½ÉĞ…¹‘É½¥¹½¹Ñ•¹Ğ¹½¹Ñ•áĞ)¥µÁ½ÉĞ…¹‘É½¥¹½¹Ñ•¹Ğ¹%¹Ñ•¹Ğ)¥µÁ½ÉĞ…¹‘É½¥¹½Ì¹	Õ¹‘±”)¥µÁ½ÉĞ…¹‘É½¥¹ÍÁ•• ¹I•½¹¥Ñ¥½¹1¥ÍÑ•¹•È)¥µÁ½ÉĞ…¹‘É½¥¹ÍÁ•• ¹I•½¹¥é•É%¹Ñ•¹Ğ)¥µÁ½ÉĞ…¹‘É½¥¹ÍÁ•• ¹MÁ••¡I•½¹¥é•È)¥µÁ½ÉĞ…¹‘É½¥¹ÍÁ•• ¹ÑÑÌ¹Q•áÑQ½MÁ•• )¥µÁ½ÉĞ…¹‘É½¥¹ÍÁ•• ¹ÑÑÌ¹UÑÑ•É…¹•AÉ½É•ÍÍ1¥ÍÑ•¹•È)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹µ½‘•°¹ÁÁ1…¹Õ…”)¥µÁ½ÉĞ­½Ñ±¥¹à¹½É½ÕÑ¥¹•Ì¹™±½Ü¹5ÕÑ…‰±•MÑ…Ñ•±½Ü)¥µÁ½ÉĞ­½Ñ±¥¹à¹½É½ÕÑ¥¹•Ì¹™±½Ü¹MÑ…Ñ•±½Ü)¥µÁ½ÉĞ­½Ñ±¥¹à¹½É½ÕÑ¥¹•Ì¹™±½Ü¹…ÍMÑ…Ñ•±½Ü)¥µÁ½ÉĞ©…Ù„¹ÕÑ¥°¹1½…±”)¥µÁ½ÉĞ©…Ù„¹ÕÑ¥°¹UU%()±…ÍÌ¹‘É½¥‘Y½¥•½¹ÑÉ½±±•È¡ÁÉ¥Ù…Ñ”Ù…°½¹Ñ•áĞè½¹Ñ•áĞ¤ì((€€€ÁÉ¥Ù…Ñ”Ù…ÈÍÁ••¡I•½¹¥é•ÈèMÁ••¡I•½¹¥é•Èü€ô¹Õ±°(€€€ÁÉ¥Ù…Ñ”Ù…ÈÑÑÌèQ•áÑQ½MÁ•• ü€ô¹Õ±°(€€€ÁÉ¥Ù…Ñ”Ù…ÈÑÑÍI•…‘ä€ô™…±Í”((€€€ÁÉ¥Ù…Ñ”Ù…°}¥Í1¥ÍÑ•¹¥¹œ€ô5ÕÑ…‰±•MÑ…Ñ•±½Ü¡™…±Í”¤(€€€Ù…°¥Í1¥ÍÑ•¹¥¹œèMÑ…Ñ•±½Üñ	½½±•…¸ø€ô}¥Í1¥ÍÑ•¹¥¹œ¹…ÍMÑ…Ñ•±½Ü ¤((€€€ÁÉ¥Ù…Ñ”Ù…°}¥ÍMÁ•…­¥¹œ€ô5ÕÑ…‰±•MÑ…Ñ•±½Ü¡™…±Í”¤(€€€Ù…°¥ÍMÁ•…­¥¹œèMÑ…Ñ•±½Üñ	½½±•…¸ø€ô}¥ÍMÁ•…­¥¹œ¹…ÍMÑ…Ñ•±½Ü ¤((€€€ÁÉ¥Ù…Ñ”Ù…°}Á…ÉÑ¥…±QÉ…¹ÍÉ¥ÁĞ€ô5ÕÑ…‰±•MÑ…Ñ•±½Ü ˆˆ¤(€€€Ù…°Á…ÉÑ¥…±QÉ…¹ÍÉ¥ÁĞèMÑ…Ñ•±½ÜñMÑÉ¥¹œø€ô}Á…ÉÑ¥…±QÉ…¹ÍÉ¥ÁĞ¹…ÍMÑ…Ñ•±½Ü ¤((€€€ÁÉ¥Ù…Ñ”Ù…°}Ù½¥•ÉÉ½È€ô5ÕÑ…‰±•MÑ…Ñ•±½ÜñMÑÉ¥¹œüø¡¹Õ±°¤(€€€Ù…°Ù½¥•ÉÉ½ÈèMÑ…Ñ•±½ÜñMÑÉ¥¹œüø€ô}Ù½¥•ÉÉ½È¹…ÍMÑ…Ñ•±½Ü ¤((€€€¥¹¥Ğì(€€€€€€€ÑÑÌ€ôQ•áÑQ½MÁ•• ¡½¹Ñ•áĞ¹…ÁÁ±¥…Ñ¥½¹½¹Ñ•áĞ¤ìÍÑ…ÑÕÌ€´ø(€€€€€€€€€€€ÑÑÍI•…‘ä€ôÍÑ…ÑÕÌ€ôôQ•áÑQ½MÁ•• ¹MUML(€€€€€€€€€€€¥˜€¡ÑÑÍI•…‘ä¤ì(€€€€€€€€€€€€€€€ÑÑÌü¹Í•ÑMÁ••¡I…Ñ” À¸äÕ˜¤(€€€€€€€€€€€€€€€ÑÑÌü¹Í•Ñ=¹UÑÑ•É…¹•AË]øöÚ$z{-®éÜj×äuTtUôÔôDTÅôe$TUôdõ$Ò¢WDW‡G&…&V6övæ—¦W$–çFVçBäU…E$ôÄäuTtRÂÆæwVvRæÆö6ÆUFr¢WDW‡G&…&V6övæ—¦W$–çFVçBäU…E$ôÄäuTtUõ$TdU$Tä4RÂÆæwVvRæÆö6ÆUFr¢WDW‡G&…&V6övæ—¦W$–çFVçBäU…E$õ%D”Åõ$U5TÅE2ÂG'VR¢WDW‡G&…&V6övæ—¦W$–çFVçBäU…E$ôÔ…õ$U5TÅE2Â2¢WDW‡G&…&V6övæ—¦W$–çFVçBäU…E$õ5TT4…ô”åUEô4ôÕÄUDUõ4”ÄTä4UôÄTäuD…ôÔ”ÄÄ•2ÂƒÂ¢–b‡&VfW$öffÆ–æR’°¢WDW‡G&…&V6övæ—¦W$–çFVçBäU…E$õ$TdU%ôôddÄ”äRÂG'VR¢Ğ¢Ğ¢7VV6…&V6övæ—¦W#òç7F'DÆ—7FVæ–ær†–çFVçB¢Ğ ¢gVâ7F÷Æ—7FVæ–ær‚’°¢ö—4Æ—7FVæ–ærçfÇVRÒfÇ6P¢7VV6…&V6övæ—¦W#òç7F÷Æ—7FVæ–ær‚¢Ğ ¢gVâ7V²‡FW‡C¢7G&–ærÂÆæwVvS¢ÆæwVvR’°¢–b‚GG5&VG’ÇÂFW‡Bæ—4&Ææ²‚’’&WGW&à¢fÂFW6—&VDÆö6ÆRÒÆö6ÆRæf÷$ÆæwVvUFr†ÆæwVvRæÆö6ÆUFr¢fÂf–Æ&–Æ—G’ÒGG3òæ—4ÆæwVvTf–Æ&ÆR†FW6—&VDÆö6ÆR’ó¢FW‡EFõ7VV6‚äÄäuôÔ•54”äuôDD¢–b†f–Æ&–Æ—G’ãÒFW‡EFõ7VV6‚äÄäuôd”Ä$ÄR’°¢GG3òæÆæwVvRÒFW6—&VDÆö6ÆP¢ÒVÇ6R°¢GG3òæÆæwVvRÒÆö6ÆRæf÷$ÆæwVvUFr‚&VâÔ”â"¢Ğ¢GG3òç7V²‡FW‡BÂFW‡EFõ7VV6‚åTUTUôdÅU4‚ÂçVÆÂÂUT”Bç&æFöÕUT”B‚’çFõ7G&–ær‚’¢Ğ ¢gVâ7F÷7V¶–ær‚’°¢ö—57V¶–ærçfÇVRÒfÇ6P¢GG3òç7F÷‚¢Ğ ¢gVâ&VÆV6R‚’°¢7VV6…&V6övæ—¦W#òæFW7G&÷’‚¢7VV6…&V6övæ—¦W"ÒçVÆÀ¢GG3òç7F÷‚¢GG3òç6‡WFF÷vâ‚¢GG2ÒçVÆÀ¢Ğ§Ğ 
+package com.jaalbol.app.voice
+
+import android.content.Context
+import android.content.Intent
+import android.os.Bundle
+import android.speech.RecognitionListener
+import android.speech.RecognizerIntent
+import android.speech.SpeechRecognizer
+import android.speech.tts.TextToSpeech
+import android.speech.tts.UtteranceProgressListener
+import com.jaalbol.app.model.AppLanguage
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import java.util.Locale
+import java.util.UUID
+
+class AndroidVoiceController(private val context: Context) {
+
+    private var speechRecognizer: SpeechRecognizer? = null
+    private var tts: TextToSpeech? = null
+    private var ttsReady = false
+
+    private val _isListening = MutableStateFlow(false)
+    val isListening: StateFlow<Boolean> = _isListening.asStateFlow()
+
+    private val _isSpeaking = MutableStateFlow(false)
+    val isSpeaking: StateFlow<Boolean> = _isSpeaking.asStateFlow()
+
+    private val _partialTranscript = MutableStateFlow("")
+    val partialTranscript: StateFlow<String> = _partialTranscript.asStateFlow()
+
+    private val _voiceError = MutableStateFlow<String?>(null)
+    val voiceError: StateFlow<String?> = _voiceError.asStateFlow()
+
+    init {
+        tts = TextToSpeech(context.applicationContext) { status ->
+            ttsReady = status == TextToSpeech.SUCCESS
+            if (ttsReady) {
+                tts?.setSpeechRate(0.95f)
+                tts?.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
+                    override fun onStart(utteranceId: String?) {
+                        _isSpeaking.value = true
+                    }
+
+                    override fun onDone(utteranceId: String?) {
+                        _isSpeaking.value = false
+                    }
+
+                    @Deprecated("Deprecated in Java")
+                    override fun onError(utteranceId: String?) {
+                        _isSpeaking.value = false
+                    }
+                })
+            }
+        }
+    }
+
+    fun isSpeechRecognitionAvailable(): Boolean {
+        return SpeechRecognizer.isRecognitionAvailable(context)
+    }
+
+    fun startListening(
+        language: AppLanguage,
+        preferOffline: Boolean,
+        onFinalResult: (String) -> Unit,
+        onFailure: (String) -> Unit
+    ) {
+        stopSpeaking()
+        _voiceError.value = null
+        _partialTranscript.value = ""
+
+        if (!SpeechRecognizer.isRecognitionAvailable(context)) {
+            val msg = "Voice recognition service is unavailable on this device. Tap any sample phrase below to test."
+            _voiceError.value = msg
+            onFailure(msg)
+            return
+        }
+
+        speechRecognizer?.destroy()
+        speechRecognizer = SpeechRecognizer.createSpeechRecognizer(context).apply {
+            setRecognitionListener(object : RecognitionListener {
+                override fun onReadyForSpeech(params: Bundle?) {
+                    _isListening.value = true
+                }
+
+                override fun onBeginningOfSpeech() {}
+                override fun onRmsChanged(rmsdB: Float) {}
+                override fun onBufferReceived(buffer: ByteArray?) {}
+
+                override fun onEndOfSpeech() {
+                    _isListening.value = false
+                }
+
+                override fun onError(error: Int) {
+                    _isListening.value = false
+                    val message = when (error) {
+                        SpeechRecognizer.ERROR_NO_MATCH,
+                        SpeechRecognizer.ERROR_SPEECH_TIMEOUT -> "Could not hear clearly. Please tap the mic and repeat."
+                        SpeechRecognizer.ERROR_AUDIO -> "Microphone audio error. Check noisy surroundings or mic access."
+                        SpeechRecognizer.ERROR_NETWORK,
+                        SpeechRecognizer.ERROR_NETWORK_TIMEOUT -> "Network unavailable for cloud speech. Download offline voice pack or use offline mode."
+                        SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS -> "Microphone permission is required to speak."
+                        else -> "Voice input interrupted. Please try again."
+                    }
+                    _voiceError.value = message
+                    onFailure(message)
+                }
+
+                override fun onResults(results: Bundle?) {
+                    _isListening.value = false
+                    val matches = results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
+                    val best = matches?.firstOrNull()?.trim().orEmpty()
+                    if (best.isBlank()) {
+                        onFailure("No speech detected. Please repeat.")
+                    } else {
+                        _partialTranscript.value = best
+                        onFinalResult(best)
+                    }
+                }
+
+                override fun onPartialResults(partialResults: Bundle?) {
+                    val partial = partialResults
+                        ?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
+                        ?.firstOrNull()
+                    if (!partial.isNullOrBlank()) {
+                        _partialTranscript.value = partial
+                    }
+                }
+
+                override fun onEvent(eventType: Int, params: Bundle?) {}
+            })
+        }
+
+        val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE, language.localeTag)
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE_PREFERENCE, language.localeTag)
+            putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, true)
+            putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 3)
+            putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, 1800L)
+            if (preferOffline) {
+                putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE, true)
+            }
+        }
+        speechRecognizer?.startListening(intent)
+    }
+
+    fun stopListening() {
+        _isListening.value = false
+        speechRecognizer?.stopListening()
+    }
+
+    fun speak(text: String, language: AppLanguage) {
+        if (!ttsReady || text.isBlank()) return
+        val desiredLocale = Locale.forLanguageTag(language.localeTag)
+        val availability = tts?.isLanguageAvailable(desiredLocale) ?: TextToSpeech.LANG_MISSING_DATA
+        if (availability >= TextToSpeech.LANG_AVAILABLE) {
+            tts?.language = desiredLocale
+        } else {
+            tts?.language = Locale.forLanguageTag("en-IN")
+        }
+        tts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, UUID.randomUUID().toString())
+    }
+
+    fun stopSpeaking() {
+        _isSpeaking.value = false
+        tts?.stop()
+    }
+
+    fun release() {
+        speechRecognizer?.destroy()
+        speechRecognizer = null
+        tts?.stop()
+        tts?.shutdown()
+        tts = null
+    }
+}

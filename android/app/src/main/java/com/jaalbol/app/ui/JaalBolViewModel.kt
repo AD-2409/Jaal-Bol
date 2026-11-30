@@ -1,1 +1,372 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíãÎ¹N‹Z–‹­¦ëeŠw¬ÕÁ…­…”½´¹©……±‰½°¹…ÁÀ¹Õ¤()¥µÁ½ÉĞ…¹‘É½¥¹…ÁÀ¹ÁÁ±¥…Ñ¥½¸)¥µÁ½ÉĞ…¹‘É½¥¹½¹Ñ•¹Ğ¹½¹Ñ•áĞ)¥µÁ½ÉĞ…¹‘É½¥¹¹•Ğ¹½¹¹•Ñ¥Ù¥Ñå5…¹…•È)¥µÁ½ÉĞ…¹‘É½¥¹¹•Ğ¹9•Ñİ½É¬)¥µÁ½ÉĞ…¹‘É½¥¹¹•Ğ¹9•Ñİ½É­…Á…‰¥±¥Ñ¥•Ì)¥µÁ½ÉĞ…¹‘É½¥¹¹•Ğ¹9•Ñİ½É­I•ÅÕ•ÍĞ)¥µÁ½ÉĞ…¹‘É½¥‘à¹±¥™•å±”¹¹‘É½¥‘Y¥•İ5½‘•°)¥µÁ½ÉĞ…¹‘É½¥‘à¹±¥™•å±”¹Ù¥•İ5½‘•±M½Á”)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹)……±	½±ÁÁ±¥…Ñ¥½¸)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹‘…Ñ„¹M…µÁ±•½…ÍÑ…±…Ñ„)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹‘…Ñ„¹±½…°¹…Ñ¡¹ÑÉå¹Ñ¥Ñä)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹µ½‘•°¹ÁÁ1…¹Õ…”)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹µ½‘•°¹ÁÁ5½‘Õ±”)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹µ½‘•°¹ÍÍ¥ÍÑ…¹ÑI•ÍÁ½¹Í•…É)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹µ½‘•°¹…Ñ¡É…™Ğ)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹µ½‘•°¹½¹™¥‘•¹•1•Ù•°)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹µ½‘•°¹Y½¥•%¹Ñ•¹Ğ)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹Ù½¥”¹¹‘É½¥‘Y½¥•½¹ÑÉ½±±•È)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹Ù½¥”¹1½…±¥é•‘I•ÍÁ½¹‘•È)¥µÁ½ÉĞ½´¹©……±‰½°¹…ÁÀ¹Ù½¥”¹Y½¥•%¹Ñ•¹ÑA…ÉÍ•È)¥µÁ½ÉĞ­½Ñ±¥¹à¹½É½ÕÑ¥¹•Ì¹™±½Ü¹5ÕÑ…‰±•MÑ…Ñ•±½Ü)¥µÁ½ÉĞ­½Ñ±¥¹à¹½É½ÕÑ¥¹•Ì¹™±½Ü¹M¡…É¥¹MÑ…ÉÑ•)¥µÁ½ÉĞ­½Ñ±¥¹à¹½É½ÕÑ¥¹•Ì¹™±½Ü¹MÑ…Ñ•±½Ü)¥µÁ½ÉĞ­½Ñ±¥¹à¹½É½ÕÑ¥¹•Ì¹™±½Ü¹…ÍMÑ…Ñ•±½Ü)¥µÁ½ÉĞ­½Ñ±¥¹à¹½É½ÕÑ¥¹•Ì¹™±½Ü¹ÍÑ…Ñ•%¸)¥µÁ½ÉĞ­½Ñ±¥¹à¹½É½ÕÑ¥¹•Ì¹±…Õ¹ ()‘…Ñ„±…ÍÌ)……±	½±U¥MÑ…Ñ” (€€€Ù…°½¹‰½…É‘¥¹½µÁ±•Ñ”è	½½±•…¸€ô™…±Í”°(€€€Ù…°Í•±•Ñ•‘1…¹Õ…”èÁÁ1…¹Õ…”€ôÁÁ1…¹Õ…”¹	91$°(€€€Ù…°…Ñ¥Ù•5½‘Õ±”èÁÁ5½‘Õ±”€ôÁÁ5½‘Õ±”¹!=5°(€€€Ù…°¥Í=™™±¥¹”è	½½±•…¸€ô™…±Í”°(€€€Ù…°Í¥µÕ±…Ñ•‘=™™±¥¹”è	½½±•…¸€ô™…±Í”°(€€€Ù…°±…ÍÑ!•…É‘Q•áĞèMÑÉ¥¹œ€ô€ˆˆ°(€€€Ù…°É•ÍÁ½¹Í•…ÉèÍÍ¥ÍÑ…¹ÑI•ÍÁ½¹Í•…Éü€ô¹Õ±°°(€€€Ù…°Á•¹‘¥¹…Ñ¡É…™Ğè…Ñ¡É…™Ğü€ô»:æÚ$z{-®éÜj×fVD×6rÂÆæwVvR¢Ğ¢Ğ ¢gVâ6æ6VÅVæF–æt6F6‚‚’°¢÷V•7FFRçfÇVRÒ÷V•7FFRçfÇVRæ6÷’€¢VæF–æt6F6„G&gBÒçVÆÂÀ¢&W7öç6T6&BÒ76—7FçE&W7öç6T6&Bä–æfô6&B€¢F—FÆRÒ$6æ6VÆÆVB"À¢&öG’Ò$VçG'’v2æ÷B6fVBâFF†RÖ–7&÷†öæRFò7V²v–ââ ¢¢¢Ğ ¢gVâ7–æ5VæF–ætVçG&–W2‚’°¢–b…÷V•7FFRçfÇVRæ—4öffÆ–æR’°¢÷V•7FFRçfÇVRÒ÷V•7FFRçfÇVRæ6÷’€¢&W7öç6T6&BÒ76—7FçE&W7öç6T6&Bä–æfô6&B€¢F—FÆRÒ$æòæWGv÷&²"À¢&öG’Ò%7F–ÆÂöffÆ–æRâ6fVBVçG&–W27F’6fRöâ–÷W"†öæRVçF–Â6–væÂ&WGW&ç2â"À¢—5v&æ–ærÒG'VP¢¢¢&WGW&à¢Ğ¢f–WtÖöFVÅ66÷RæÆVæ6‚°¢fÂ6÷VçBÒ6F6„FòæÖ&´ÆÅ7–æ6VB‚¢÷V•7FFRçfÇVRÒ÷V•7FFRçfÇVRæ6÷’€¢&W7öç6T6&BÒ76—7FçE&W7öç6T6&Bä–æfô6&B€¢F—FÆRÒ%7–æ26ö×ÆWFR"À¢&öG’Ò–b†6÷VçBâ’%7–æ6VBF6÷VçBöffÆ–æR6F6‚VçG&–W2â"VÇ6R$ÆÂVçG&–W2&RÇ&VG’7–æ6VBâ ¢¢¢Ğ¢Ğ ¢gVâFVÆWFTVçG'’†–C¢Æöær’°¢f–WtÖöFVÅ66÷RæÆVæ6‚°¢6F6„FòæFVÆWFT'”–B†–B¢Ğ¢Ğ ¢÷fW'&–FRgVâöä6ÆV&VB‚’°¢7WW"æöä6ÆV&VB‚¢'Vä6F6†–ær²6öææV7F—f—G”ÖævW"çVç&Vv—7FW$æWGv÷&´6ÆÆ&6²†æWGv÷&´6ÆÆ&6²’Ğ¢fö–6T6öçG&öÆÆW"ç&VÆV6R‚¢Ğ§Ğ
+package com.jaalbol.app.ui
+
+import android.app.Application
+import android.content.Context
+import android.net.ConnectivityManager
+import android.net.Network
+import android.net.NetworkCapabilities
+import android.net.NetworkRequest
+import androidx.lifecycle.AndroidViewModel
+import androidx.lifecycle.viewModelScope
+import com.jaalbol.app.JaalBolApplication
+import com.jaalbol.app.data.SampleCoastalData
+import com.jaalbol.app.data.local.CatchEntryEntity
+import com.jaalbol.app.model.AppLanguage
+import com.jaalbol.app.model.AppModule
+import com.jaalbol.app.model.AssistantResponseCard
+import com.jaalbol.app.model.CatchDraft
+import com.jaalbol.app.model.ConfidenceLevel
+import com.jaalbol.app.model.VoiceIntent
+import com.jaalbol.app.voice.AndroidVoiceController
+import com.jaalbol.app.voice.LocalizedResponder
+import com.jaalbol.app.voice.VoiceIntentParser
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+
+data class JaalBolUiState(
+    val onboardingComplete: Boolean = false,
+    val selectedLanguage: AppLanguage = AppLanguage.BENGALI,
+    val activeModule: AppModule = AppModule.HOME,
+    val isOffline: Boolean = false,
+    val simulatedOffline: Boolean = false,
+    val lastHeardText: String = "",
+    val responseCard: AssistantResponseCard? = null,
+    val pendingCatchDraft: CatchDraft? = null,
+    val showLanguagePicker: Boolean = false
+)
+
+class JaalBolViewModel(application: Application) : AndroidViewModel(application) {
+
+    private val prefs = application.getSharedPreferences("jaal_bol_prefs", Context.MODE_PRIVATE)
+    private val catchDao = (application as JaalBolApplication).database.catchDao()
+    val voiceController = AndroidVoiceController(application)
+
+    private val _uiState = MutableStateFlow(loadInitialState())
+    val uiState: StateFlow<JaalBolUiState> = _uiState.asStateFlow()
+
+    val catchEntries: StateFlow<List<CatchEntryEntity>> = catchDao.observeAll()
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
+
+    private val connectivityManager =
+        application.getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
+
+    private val networkCallback = object : ConnectivityManager.NetworkCallback() {
+        override fun onAvailable(network: Network) {
+            updateNetworkOfflineState(isSystemOffline = false)
+        }
+
+        override fun onLost(network: Network) {
+            updateNetworkOfflineState(isSystemOffline = !hasActiveInternet())
+        }
+    }
+
+    init {
+        updateNetworkOfflineState(isSystemOffline = !hasActiveInternet())
+        runCatching {
+            val request = NetworkRequest.Builder()
+                .addCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
+                .build()
+            connectivityManager.registerNetworkCallback(request, networkCallback)
+        }
+    }
+
+    private fun loadInitialState(): JaalBolUiState {
+        val savedCode = prefs.getString("language_code", AppLanguage.BENGALI.code)
+        val lang = AppLanguage.entries.firstOrNull { it.code == savedCode } ?: AppLanguage.BENGALI
+        val done = prefs.getBoolean("onboarding_done", false)
+        return JaalBolUiState(
+            onboardingComplete = done,
+            selectedLanguage = lang
+        )
+    }
+
+    private fun hasActiveInternet(): Boolean {
+        val activeNetwork = connectivityManager.activeNetwork ?: return false
+        val caps = connectivityManager.getNetworkCapabilities(activeNetwork) ?: return false
+        return caps.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
+    }
+
+    private fun updateNetworkOfflineState(isSystemOffline: Boolean) {
+        val effectiveOffline = isSystemOffline || _uiState.value.simulatedOffline
+        _uiState.value = _uiState.value.copy(isOffline = effectiveOffline)
+    }
+
+    fun selectLanguage(language: AppLanguage, fromOnboarding: Boolean = false) {
+        prefs.edit()
+            .putString("language_code", language.code)
+            .putBoolean("onboarding_done", true)
+            .apply()
+
+        _uiState.value = _uiState.value.copy(
+            selectedLanguage = language,
+            onboardingComplete = true,
+            showLanguagePicker = false
+        )
+
+        if (fromOnboarding) {
+            val greeting = LocalizedResponder.welcomeGreeting(language)
+            _uiState.value = _uiState.value.copy(
+                responseCard = AssistantResponseCard.InfoCard(
+                    title = "Jaal Bol â€¢ ${language.nativeName}",
+                    body = greeting
+                )
+            )
+            voiceController.speak(greeting, language)
+        }
+    }
+
+    fun openLanguagePicker(show: Boolean) {
+        _uiState.value = _uiState.value.copy(showLanguagePicker = show)
+    }
+
+    fun openModule(module: AppModule) {
+        _uiState.value = _uiState.value.copy(activeModule = module)
+    }
+
+    fun toggleSimulatedOffline() {
+        val nextSim = !_uiState.value.simulatedOffline
+        val effectiveOffline = nextSim || !hasActiveInternet()
+        _uiState.value = _uiState.value.copy(
+            simulatedOffline = nextSim,
+            isOffline = effectiveOffline
+        )
+    }
+
+    fun dismissResponseCard() {
+        _uiState.value = _uiState.value.copy(
+            responseCard = null,
+            pendingCatchDraft = null
+        )
+    }
+
+    fun replayCurrentResponse() {
+        val lang = _uiState.value.selectedLanguage
+        val text = when (val card = _uiState.value.responseCard) {
+            is AssistantResponseCard.SafetyCard -> card.spokenMessage
+            is AssistantResponseCard.PriceCard -> card.spokenMessage
+            is AssistantResponseCard.CatchConfirmCard -> card.spokenMessage
+            is AssistantResponseCard.InfoCard -> card.body
+            null -> LocalizedResponder.welcomeGreeting(lang)
+        }
+        voiceController.speak(text, lang)
+    }
+
+    fun startVoiceQuery() {
+        val state = _uiState.value
+        voiceController.startListening(
+            language = state.selectedLanguage,
+            preferOffline = state.isOffline,
+            onFinalResult = { transcript ->
+                handleTranscript(transcript)
+            },
+            onFailure = { errorMessage ->
+                _uiState.value = _uiState.value.copy(
+                    responseCard = AssistantResponseCard.InfoCard(
+                        title = "Voice Input",
+                        body = errorMessage,
+                        isWarning = true
+                    )
+                )
+            }
+        )
+    }
+
+    fun stopVoiceQuery() {
+        voiceController.stopListening()
+    }
+
+    fun handleTranscript(transcript: String) {
+        val state = _uiState.value
+        val language = state.selectedLanguage
+        val awaitingConfirm = state.pendingCatchDraft != null
+
+        _uiState.value = state.copy(lastHeardText = transcript)
+
+        val parsed = VoiceIntentParser.parse(
+            transcript = transcript,
+            activeLanguage = language,
+            awaitingConfirmation = awaitingConfirm
+        )
+
+        when (parsed.intent) {
+            VoiceIntent.CONFIRM_YES -> {
+                confirmAndSavePendingCatch()
+                return
+            }
+
+            VoiceIntent.CONFIRM_NO -> {
+                cancelPendingCatch()
+                return
+            }
+
+            VoiceIntent.UNKNOWN -> {
+                val repeatText = LocalizedResponder.repeatPrompt(language)
+                _uiState.value = _uiState.value.copy(
+                    responseCard = AssistantResponseCard.InfoCard(
+                        title = "Please Repeat",
+                        body = "$repeatText\n\nHeard: \"$transcript\"",
+                        isWarning = true
+                    )
+                )
+                voiceController.speak(repeatText, language)
+                return
+            }
+
+            VoiceIntent.SEA_SAFETY -> {
+                val harbourId = parsed.harbourId
+                    ?: SampleCoastalData.defaultHarbourForLanguage(language).id
+                val harbourName = SampleCoastalData.findHarbourById(harbourId)?.name ?: "Selected Harbour"
+                val weather = SampleCoastalData.getWeather(harbourId)
+                val spoken = LocalizedResponder.safetyResponse(language, weather, harbourName)
+
+                _uiState.value = _uiState.value.copy(
+                    activeModule = AppModule.SAFETY,
+                    pendingCatchDraft = null,
+                    responseCard = AssistantResponseCard.SafetyCard(
+                        weather = weather,
+                        requestedHarbourName = harbourName,
+                        spokenMessage = spoken
+                    )
+                )
+                voiceController.speak(spoken, language)
+            }
+
+            VoiceIntent.FISH_PRICE -> {
+                val fishId = parsed.fishId ?: SampleCoastalData.defaultFishForLanguage(language).id
+                val harbourId = parsed.harbourId ?: SampleCoastalData.defaultHarbourForLanguage(language).id
+                val comparison = SampleCoastalData.comparePrices(fishId, harbourId)
+                val spoken = LocalizedResponder.priceResponse(language, comparison)
+
+                _uiState.value = _uiState.value.copy(
+                    activeModule = AppModule.PRICES,
+                    pendingCatchDraft = null,
+                    responseCard = AssistantResponseCard.PriceCard(
+                        comparison = comparison,
+                        spokenMessage = spoken
+                    )
+                )
+                voiceController.speak(spoken, language)
+            }
+
+            VoiceIntent.LOG_CATCH -> {
+                val qty = parsed.quantityKg
+                val price = parsed.pricePerKgInr
+                if (qty == null || price == null || parsed.confidence == ConfidenceLevel.LOW) {
+                    val clarify = LocalizedResponder.repeatPrompt(language)
+                    _uiState.value = _uiState.value.copy(
+                        activeModule = AppModule.EARNINGS,
+                        responseCard = AssistantResponseCard.InfoCard(
+                            title = "Confirm Catch Details",
+                            body = "$clarify\nExample: \"I caught 20 kg of Hilsa and sold it for â‚¹600 per kg\"",
+                            isWarning = true
+                        )
+                    )
+                    voiceController.speak(clarify, language)
+                    return
+                }
+
+                val fishName = SampleCoastalData.findFishById(parsed.fishId)?.displayName
+                    ?: SampleCoastalData.defaultFishForLanguage(language).displayName
+                val harbourName = SampleCoastalData.findHarbourById(parsed.harbourId)?.name
+                    ?: SampleCoastalData.defaultHarbourForLanguage(language).name
+                val totalInr = kotlin.math.round(qty * price).toInt()
+                val draft = CatchDraft(
+                    fishName = fishName,
+                    quantityKg = qty,
+                    pricePerKgInr = price,
+                    totalInr = totalInr,
+                    harbourName = harbourName,
+                    rawTranscript = transcript
+                )
+                val confirmSpeech = LocalizedResponder.catchConfirmPrompt(language, draft)
+
+                _uiState.value = _uiState.value.copy(
+                    activeModule = AppModule.EARNINGS,
+                    pendingCatchDraft = draft,
+                    responseCard = AssistantResponseCard.CatchConfirmCard(
+                        draft = draft,
+                        spokenMessage = confirmSpeech
+                    )
+                )
+                voiceController.speak(confirmSpeech, language)
+            }
+        }
+    }
+
+    fun confirmAndSavePendingCatch() {
+        val draft = _uiState.value.pendingCatchDraft ?: return
+        val language = _uiState.value.selectedLanguage
+        val isOffline = _uiState.value.isOffline
+
+        viewModelScope.launch {
+            catchDao.insert(
+                CatchEntryEntity(
+                    fishName = draft.fishName,
+                    quantityKg = draft.quantityKg,
+                    pricePerKgInr = draft.pricePerKgInr,
+                    totalInr = draft.totalInr,
+                    harbourName = draft.harbourName,
+                    spokenTranscript = draft.rawTranscript,
+                    isSynced = !isOffline
+                )
+            )
+            val savedMsg = LocalizedResponder.savedMessage(language, draft.totalInr, isOffline)
+            _uiState.value = _uiState.value.copy(
+                pendingCatchDraft = null,
+                responseCard = AssistantResponseCard.InfoCard(
+                    title = if (isOffline) "Saved Offline (Pending Sync)" else "Catch Saved",
+                    body = savedMsg
+                )
+            )
+            voiceController.speak(savedMsg, language)
+        }
+    }
+
+    fun cancelPendingCatch() {
+        _uiState.value = _uiState.value.copy(
+            pendingCatchDraft = null,
+            responseCard = AssistantResponseCard.InfoCard(
+                title = "Cancelled",
+                body = "Entry was not saved. Tap the microphone to speak again."
+            )
+        )
+    }
+
+    fun syncPendingEntries() {
+        if (_uiState.value.isOffline) {
+            _uiState.value = _uiState.value.copy(
+                responseCard = AssistantResponseCard.InfoCard(
+                    title = "No Network",
+                    body = "Still offline. Saved entries stay safe on your phone until signal returns.",
+                    isWarning = true
+                )
+            )
+            return
+        }
+        viewModelScope.launch {
+            val count = catchDao.markAllSynced()
+            _uiState.value = _uiState.value.copy(
+                responseCard = AssistantResponseCard.InfoCard(
+                    title = "Sync Complete",
+                    body = if (count > 0) "Synced $count offline catch entries." else "All entries are already synced."
+                )
+            )
+        }
+    }
+
+    fun deleteEntry(id: Long) {
+        viewModelScope.launch {
+            catchDao.deleteById(id)
+        }
+    }
+
+    override fun onCleared() {
+        super.onCleared()
+        runCatching { connectivityManager.unregisterNetworkCallback(networkCallback) }
+        voiceController.release()
+    }
+}

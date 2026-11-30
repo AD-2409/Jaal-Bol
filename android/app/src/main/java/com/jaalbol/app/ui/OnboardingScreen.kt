@@ -1,1 +1,154 @@
-Y™Áäx-ÆÈ‹j◊ù¢Îi∫⁄+äßj[hëÈ‹¢ÈÌ◊Œ<NãZñã≠¶Îeäw¨’¡Öç≠ÖùîÅçΩ¥π©ÖÖ±âΩ∞πÖ¡¿π’§()•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπôΩ’πëÖ—•Ω∏π	Ω…ëï…M—…Ω≠î)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπôΩ’πëÖ—•Ω∏π±ÖÂΩ’–π……Öπùïµïπ–)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπôΩ’πëÖ—•Ω∏π±ÖÂΩ’–πΩ±’µ∏)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπôΩ’πëÖ—•Ω∏π±ÖÂΩ’–πIΩ‹)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπôΩ’πëÖ—•Ω∏π±ÖÂΩ’–πM¡Öçï»)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπôΩ’πëÖ—•Ω∏π±ÖÂΩ’–πô•±±5Ö·M•Èî)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπôΩ’πëÖ—•Ω∏π±ÖÂΩ’–πô•±±5Ö·]•ë—†)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπôΩ’πëÖ—•Ω∏π±ÖÂΩ’–π°ï•ù°–)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπôΩ’πëÖ—•Ω∏π±ÖÂΩ’–π¡Öëë•πú)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπôΩ’πëÖ—•Ω∏π±ÖÂΩ’–πÕ•Èî)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπôΩ’πëÖ—•Ω∏π…ïµïµâï…Mç…Ω±±M—Ö—î)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπôΩ’πëÖ—•Ω∏πÕ°Ö¡îπIΩ’πëïëΩ…πï…M°Ö¡î)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπôΩ’πëÖ—•Ω∏πŸï…—•çÖ±Mç…Ω±∞)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπµÖ—ï…•Ö∞π•çΩπÃπ%çΩπÃ)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπµÖ—ï…•Ö∞π•çΩπÃπ…Ω’πëïêπ…Ö¡°•çƒ)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπµÖ—ï…•Ö∞π•çΩπÃπ…Ω’πëïêπQ…ÖπÕ±Ö—î)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπµÖ—ï…•Ö∞ÃπÖ…ê)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπµÖ—ï…•Ö∞ÃπÖ…ëïôÖ’±—Ã)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπµÖ—ï…•Ö∞Ãπ%çΩ∏)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπµÖ—ï…•Ö∞Ãπ5Ö—ï…•Ö±Q°ïµî)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπµÖ—ï…•Ö∞ÃπM’…ôÖçî)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπµÖ—ï…•Ö∞ÃπQï·–)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπµÖ—ï…•Ö∞ÃπQï·—	’——Ω∏)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπ…’π—•µîπΩµ¡ΩÕÖâ±î)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπ’§π±•ùπµïπ–)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπ’§π5Ωë•ô•ï»)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπ’§πù…Ö¡°•çÃπΩ±Ω»)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπ’§π—ï·–πôΩπ–πΩπ—]ï•ù°–)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπ’§π’π•–πë¿)•µ¡Ω…–ÅÖπë…Ω•ë‡πçΩµ¡ΩÕîπ’§π’π•–πÕ¿)•µ¡Ω…–ÅçΩ¥π©ÖÖ±âΩ∞πÖ¡¿πµΩëï∞π¡¡1Öπù’Öùî)•µ¡Ω…–ÅçΩ¥π©ÖÖ±âΩ∞πÖ¡¿π’§π—°ïµóŒ<∂âûÀk∫wµÁ]î∞(ÄÄÄÅΩπ±•ç¨ËÄ†§Ä¥¯ÅUπ•–(§ÅÏ(ÄÄÄÅÖ…ê†(ÄÄÄÄÄÄÄÅΩπ±•ç¨ÄÙÅΩπ±•ç¨∞(ÄÄÄÄÄÄÄÅµΩë•ô•ï»ÄÙÅ5Ωë•ô•ï»πô•±±5Ö·]•ë—††§∞(ÄÄÄÄÄÄÄÅÕ°Ö¡îÄÙÅIΩ’πëïëΩ…πï…M°Ö¡î†ƒ‡πë¿§∞(ÄÄÄÄÄÄÄÅçΩ±Ω…ÃÄÙÅÖ…ëïôÖ’±—ÃπçÖ…ëΩ±Ω…Ã°çΩπ—Ö•πï…Ω±Ω»ÄÙÅ5Ö—ï…•Ö±Q°ïµîπçΩ±Ω…Mç°ïµîπÕ’…ôÖçî§∞(ÄÄÄÄÄÄÄÅâΩ…ëï»ÄÙÅ	Ω…ëï…M—…Ω≠î†ƒπë¿∞ÅΩ±Ω»†¡·Ÿ¡§§∞(ÄÄÄÄÄÄÄÅï±ïŸÖ—•Ω∏ÄÙÅÖ…ëïôÖ’±—ÃπçÖ…ë±ïŸÖ—•Ω∏°ëïôÖ’±—±ïŸÖ—•Ω∏ÄÙÄƒπë¿§(ÄÄÄÄ§ÅÏ(ÄÄÄÄÄÄÄÅIΩ‹†(ÄÄÄÄÄÄÄÄÄÄÄÅµΩë•ô•ï»ÄÙÅ5Ωë•ô•ï»(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄπô•±±5Ö·]•ë—††§(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄπ¡Öëë•πú°°Ω…•ÈΩπ—Ö∞ÄÙÄ»¿πë¿∞ÅŸï…—•çÖ∞ÄÙÄƒ‡πë¿§∞(ÄÄÄÄÄÄÄÄÄÄÄÅŸï…—•çÖ±±•ùπµïπ–ÄÙÅ±•ùπµïπ–πïπ—ï…Yï…—•çÖ±±‰∞(ÄÄÄÄÄÄÄÄÄÄÄÅ°Ω…•ÈΩπ—Ö±……Öπùïµïπ–ÄÙÅ……Öπùïµïπ–πM¡Öçï	ï—›ïï∏(ÄÄÄÄÄÄÄÄ§ÅÏ(ÄÄÄÄÄÄÄÄÄÄÄÅΩ±’µ∏°Ÿï…—•çÖ±……Öπùïµïπ–ÄÙÅ……Öπùïµïπ–πÕ¡Öçïë	‰†–πë¿§§ÅÏ(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅQï·–†(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅ—ï·–ÄÙÅ±Öπù’ÖùîππÖ—•Ÿï9Öµî∞(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅôΩπ—M•ÈîÄÙÄ»–πÕ¿∞(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅôΩπ—]ï•ù°–ÄÙÅΩπ—]ï•ù°–π	Ω±ê∞(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅçΩ±Ω»ÄÙÅ=çïÖπïï¿(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ§(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅQï·–†(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅ—ï·–ÄÙÄàëÌ±Öπù’Öùîπïπù±•Õ°9ÖµïÙÉäàÄëÌ±Öπù’Öùîπ…ïù•Ωπ!•π—Ùà∞(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÕ—Â±îÄÙÅ5Ö—ï…•Ö±Q°ïµîπ—Â¡Ωù…Ö¡°‰πâΩëÂ5ïë•’¥∞(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅçΩ±Ω»ÄÙÅ5Ö—ï…•Ö±Q°ïµîπçΩ±Ω…Mç°ïµîπΩπM’…ôÖçïYÖ…•Öπ–(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ§(ÄÄÄÄÄÄÄÄÄÄÄÅÙ(ÄÄÄÄÄÄÄÄÄÄÄÅ%çΩ∏†(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅ•µÖùïYïç—Ω»ÄÙÅ%çΩπÃπIΩ’πëïêπ…Ö¡°•çƒ∞(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅçΩπ—ïπ—ïÕç…•¡—•Ω∏ÄÙÄâM¡ïÖ¨ÄëÌ±Öπù’Öùîπïπù±•Õ°9ÖµïÙà∞(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅ—•π–ÄÙÅ5Ö—ï…•Ö±Q°ïµîπçΩ±Ω…Mç°ïµîπÕïçΩπëÖ…‰∞(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅµΩë•ô•ï»ÄÙÅ5Ωë•ô•ï»πÕ•Èî†»ÿπë¿§(ÄÄÄÄÄÄÄÄÄÄÄÄ§(ÄÄÄÄÄÄÄÅÙ(ÄÄÄÅÙ)Ù
+package com.jaalbol.app.ui
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.GraphicEq
+import androidx.compose.material.icons.rounded.Translate
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.jaalbol.app.model.AppLanguage
+import com.jaalbol.app.ui.theme.OceanDeep
+
+@Composable
+fun OnboardingScreen(
+    onSelectLanguage: (AppLanguage) -> Unit
+) {
+    val coastalLanguages = listOf(
+        AppLanguage.BENGALI,
+        AppLanguage.MALAYALAM,
+        AppLanguage.KANNADA,
+        AppLanguage.TAMIL
+    )
+
+    Surface(
+        modifier = Modifier.fillMaxSize(),
+        color = MaterialTheme.colorScheme.background
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 20.dp, vertical = 28.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+            Spacer(modifier = Modifier.height(8.dp))
+            Surface(
+                shape = RoundedCornerShape(20.dp),
+                color = OceanDeep,
+                modifier = Modifier.size(64.dp)
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.GraphicEq,
+                    contentDescription = "Jaal Bol",
+                    tint = Color.White,
+                    modifier = Modifier.padding(14.dp)
+                )
+            }
+
+            Text(
+                text = "Jaal Bol",
+                style = MaterialTheme.typography.headlineMedium,
+                color = OceanDeep
+            )
+            Text(
+                text = "Tap your language to start",
+                style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+
+            Spacer(modifier = Modifier.height(4.dp))
+
+            coastalLanguages.forEach { language ->
+                LanguageOptionCard(
+                    language = language,
+                    onClick = { onSelectLanguage(language) }
+                )
+            }
+
+            TextButton(
+                onClick = { onSelectLanguage(AppLanguage.ENGLISH) },
+                modifier = Modifier.padding(top = 4.dp)
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.Translate,
+                    contentDescription = null,
+                    modifier = Modifier.size(18.dp)
+                )
+                Spacer(modifier = Modifier.size(6.dp))
+                Text(
+                    text = "Continue in English",
+                    fontSize = 15.sp,
+                    fontWeight = FontWeight.Medium
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun LanguageOptionCard(
+    language: AppLanguage,
+    onClick: () -> Unit
+) {
+    Card(
+        onClick = onClick,
+        modifier = Modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(18.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+        border = BorderStroke(1.dp, Color(0xFFD6E0EA)),
+        elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 20.dp, vertical = 18.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Text(
+                    text = language.nativeName,
+                    fontSize = 24.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = OceanDeep
+                )
+                Text(
+                    text = "${language.englishName} ‚Ä¢ ${language.regionHint}",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+            Icon(
+                imageVector = Icons.Rounded.GraphicEq,
+                contentDescription = "Speak ${language.englishName}",
+                tint = MaterialTheme.colorScheme.secondary,
+                modifier = Modifier.size(26.dp)
+            )
+        }
+    }
+}

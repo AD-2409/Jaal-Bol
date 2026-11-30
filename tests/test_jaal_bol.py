@@ -1,3 +1,99 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éí×nøN‹Z–‹­¦ëeŠw¬Õ™É½´Á…Ñ¡±¥ˆ¥µÁ½ÉÐA…Ñ )™É½´™…ÍÑ…Á¤¹Ñ•ÍÑ±¥•¹Ð¥µÁ½ÉÐQ•ÍÑ±¥•¹Ð()™É½´‰…­•¹¥µÁ½ÉÐ‘ˆ)™É½´‰…­•¹¹…ÁÀ¥µÁ½ÉÐ…ÁÀ)™É½´‰…­•¹¹Ù½¥•}Á…ÉÍ•È¥µÁ½ÉÐÁ…ÉÍ•}Ù½¥•}ÅÕ•Éä(()‘•˜Ñ•ÍÑ}Á…ÉÍ•}µÕ±Ñ¥±¥¹Õ…±}Í•…}Í…™•Ñä ¤è(€€€É•Ì€ôÁ…ÉÍ•}Ù½¥•}ÅÕ•Éä ‰…¨5…±Á”µÑ”Í…µÕ‘É„­•µ½¸üˆ°±…¹}½‘”ô‰‰¸ˆ¤(€€€…ÍÍ•ÉÐÉ•Ì¹¥¹Ñ•¹Ð€ôô€‰M}MQdˆ(€€€…ÍÍ•ÉÐÉ•Ì¹¡…É‰½ÕÉ}¥€ôô€‰µ…±Á”ˆ(€€€…ÍÍ•ÉÐÉ•Ì¹½¹™¥‘•¹”€ôô€‰!% ˆ(()‘•˜Ñ•ÍÑ}Á…ÉÍ•}½‘•}ÍÝ¥Ñ¡•‘}™¥Í¡}ÁÉ¥” ¤è(€€€É•Ì€ôÁ…ÉÍ•}Ù½¥•}ÅÕ•Éä ‰…¨!¥±Í„­„µ…É­•ÐÁÉ¥”­½Ñ¼üˆ°±…¹}½‘”ô‰‰¸ˆ¤(€€€…ÍÍ•ÉÐÉ•Ì¹¥¹Ñ•¹Ð€ôô€‰%M!}AI%ˆ(€€€…ÍÍ•ÉÐÉ•Ì¹™¥Í¡}¥€ôô€‰¡¥±Í„ˆ((€€€É•Í}‘¥¡„€ôÁ…ÉÍ•}Ù½¥•}ÅÕ•Éä ‰…¨¥¡„µä¥±¥Í µ•È‘…´­½Ñ¼üˆ°±…¹}½‘”ô‰‰¸ˆ¤(€€€…ÍÍ•ÉÐÉ•Í}‘¥¡„¹¥¹Ñ•¹Ð€ôô€‰%M!}AI%ˆ(€€€…ÍÍ•ÉÐÉ•Í}‘¥¡„¹™¥Í¡}¥€ôô€‰¡¥±Í„ˆ(€€€…ÍÍ•ÉÐÉ•Í}‘¥¡„¹¡…É‰½ÕÉ}¥€ôô€‰‘¥¡„ˆ(()‘•˜Ñ•ÍÑ}Á…ÉÍ•}…Ñ¡}•¹±¥Í¡}…¹‘}‰•¹…±¥}‘¥¥ÑÌ ¤è(€€€É•Ì€ôÁ…ÉÍ•}Ù½¥•}ÅÕ•Éä ‰$…Õ¡Ð€ÈÀ­œ½˜!¥±Í„…¹Í½±¥Ð™½ÈƒŠ
-äØÀÀÁ•È­œˆ°±…¹}½‘”ô‰•¸ˆ¤(€€€…ÍÍ•ÉÐÉ•Ì¹¥¹Ñ•¹Ð€ôô€‰1=}Q ˆ(€€€…ÍÍ•ÉÐÉ•Ì¹ÅÕ…¹Ñ¥Ñå}­œ€ôô€ÈÀ¸À(€€€…ÍÍ•ÉÐÉ•Ì¹ÁÉ¥•}Á•É}­œ€ôô€ØÀÀ(€€€…ÍÍ•ÉÐÉ•Ì¹¹••‘Í}½¹™¥Éµ…Ñ¥½¸¥ÌQÉÕ”((€€€É•Í}‰¸€ôÁ…ÉÍ•}Ù½¥•}ÅÕ•Éä ‹‚ž£‚ž˜ƒ‚šW‚ž‚šs‚šüƒ‚š‚šË‚šÿ‚šØƒ‚ž³‚ž›‚ž˜ƒ‚š‚šû‚šW‚šøƒ‚š³‚šÿ‚šW‚ž7‚šÃ‚šüˆ°±…¹}½‘”ô‰‰¸ˆ¤(€€€…ÍÍ•ÉÐÉ•Í}‰¸¹¥¹Ñ•¹Ð€ôô€‰1=}Q ˆ(€€€…ÍÍ•ÉÐÉ•Í}‰¸¹ÅÕ…¹Ñ¥Ñå}­œ€ôô€ÈÀ¸À(€€€…ÍÍ•ÉÐÉ•Í}‰¸¹ÁÉ¥•}Á•É}­œ€ôô€ØÀÀ(()‘•˜Ñ•ÍÑ}¹½¥Í•}½É}•µÁÑå}É•ÑÕÉ¹Í}Õ¹­¹½Ý¹}±½Ý}½¹™¥‘•¹” ¤è(€€€…ÍÍ•ÉÐÁ…ÉÍ•}Ù½¥•}ÅÕ•Éä ˆ€ˆ°±…¹}½‘”ô‰Ñ„ˆ¤¹¥¹Ñ•¹Ð€ôô€‰U9-9=]8ˆ(€€€¹½¥Í”€ôÁ…ÉÍ—nø¶‰žËkºwµçUÈ¹•Ù•ÈÉ•ÑÕÉ¹ÌM(€€€€€€€µ¥ÍÍ¥¹}Ý•…Ñ¡•È€ô±¥•¹Ð¹Á½ÍÐ (€€€€€€€€€€€€ˆ½…Á¤½Ù½¥”½ÅÕ•Éäˆ°(€€€€€€€€€€€©Í½¸õì‰ÑÉ…¹ÍÉ¥ÁÐˆè€‰9……Á…ÑÑ¥¹…´Í•„Ý•…Ñ¡•Èˆ°€‰±…¹œˆè€‰•¸‰ô°(€€€€€€€€¤(€€€€€€€…ÍÍ•ÉÐµ¥ÍÍ¥¹}Ý•…Ñ¡•È¹ÍÑ…ÑÕÍ}½‘”€ôô€ÈÀÀ(€€€€€€€‰½‘ä€ôµ¥ÍÍ¥¹}Ý•…Ñ¡•È¹©Í½¸ ¤(€€€€€€€…ÍÍ•ÉÐ‰½‘ål‰…É‰ul‰Í…™•Ñå}±•Ù•°‰t€ôô€‰U9Y%1	1ˆ(€€€€€€€…ÍÍ•ÉÐ€‰¼¹½Ð…ÍÍÕµ”¥Ð¥ÌÍ…™”ˆ¥¸‰½‘ål‰ÍÁ½­•¹}µ•ÍÍ…”‰t((€€€€€€€€Œ¥¡„!¥±Í„ÁÉ¥”½µÁ…É¥Í½¸(€€€€€€€ÁÉ¥•}É•Ì€ô±¥•¹Ð¹Á½ÍÐ (€€€€€€€€€€€€ˆ½…Á¤½Ù½¥”½ÅÕ•Éäˆ°(€€€€€€€€€€€©Í½¸õì‰ÑÉ…¹ÍÉ¥ÁÐˆè€‰…¨¥¡„µä¥±¥Í µ•È‘…´­½Ñ¼üˆ°€‰±…¹œˆè€‰‰¸‰ô°(€€€€€€€€¤(€€€€€€€…ÍÍ•ÉÐÁÉ¥•}É•Ì¹ÍÑ…ÑÕÍ}½‘”€ôô€ÈÀÀ(€€€€€€€½µÀ€ôÁÉ¥•}É•Ì¹©Í½¸ ¥l‰…É‰ul‰½µÁ…É¥Í½¸‰t(€€€€€€€…ÍÍ•ÉÐ½µÁl‰ÁÉ¥µ…Éå}ÅÕ½Ñ”‰ul‰ÁÉ¥•}Á•É}­œ‰t€ôô€ØÀÀ(€€€€€€€…ÍÍ•ÉÐ½µÁl‰‰•ÍÑ}¹•…É‰å}ÅÕ½Ñ”‰ul‰ÁÉ¥•}Á•É}­œ‰t€ø€ØÀÀ((€€€€€€€€Œ…Ñ ½¹™¥É´€˜Á•ÉÍ¥ÍÐ™±½Ü(€€€€€€€…Ñ¡}Ä€ô±¥•¹Ð¹Á½ÍÐ (€€€€€€€€€€€€ˆ½…Á¤½Ù½¥”½ÅÕ•Éäˆ°(€€€€€€€€€€€©Í½¸õì‰ÑÉ…¹ÍÉ¥ÁÐˆè€‰$…Õ¡Ð€ÈÀ­œ½˜!¥±Í„…¹Í½±¥Ð™½ÈƒŠ
-äØÀÀÁ•È­œˆ°€‰±…¹œˆè€‰•¸‰ô°(€€€€€€€€¤(€€€€€€€‘É…™Ð€ô…Ñ¡}Ä¹©Í½¸ ¥l‰…É‰ul‰‘É…™Ð‰t(€€€€€€€…ÍÍ•ÉÐ‘É…™Ñl‰Ñ½Ñ…±}¥¹È‰t€ôô€ÄÈÀÀÀ((€€€€€€€Í…Ù•€ô±¥•¹Ð¹Á½ÍÐ ˆ½…Á¤½•¹ÑÉ¥•Ìˆ°©Í½¸õì¨©‘É…™Ð°€‰¥Í}Íå¹•ˆè…±Í•ô¤(€€€€€€€…ÍÍ•ÉÐÍ…Ù•¹ÍÑ…ÑÕÍ}½‘”€ôô€ÈÀÀ((€€€€€€€•¹ÑÉ¥•Ì€ô±¥•¹Ð¹•Ð ˆ½…Á¤½•¹ÑÉ¥•Ìˆ¤¹©Í½¸ ¤(€€€€€€€…ÍÍ•ÉÐ•¹ÑÉ¥•Íl‰Ñ½Ñ…±}•…É¹¥¹Í}¥¹È‰t€ôô€ÄÈÀÀÀ(€€€€€€€…ÍÍ•ÉÐ•¹ÑÉ¥•Íl‰Á•¹‘¥¹}Íå¹}½Õ¹Ð‰t€ôô€Ä((€€€€€€€Íå¹•€ô±¥•¹Ð¹Á½ÍÐ ˆ½…Á¤½•¹ÑÉ¥•Ì½Íå¹Œˆ¤¹©Í½¸ ¤(€€€€€€€…ÍÍ•ÉÐÍå¹•‘l‰Íå¹•‘}½Õ¹Ð‰t€ôô€Ä
+from pathlib import Path
+from fastapi.testclient import TestClient
+
+from backend import db
+from backend.app import app
+from backend.voice_parser import parse_voice_query
+
+
+def test_parse_multilingual_sea_safety():
+    res = parse_voice_query("Aaj Malpe-te samudra kemon?", lang_code="bn")
+    assert res.intent == "SEA_SAFETY"
+    assert res.harbour_id == "malpe"
+    assert res.confidence == "HIGH"
+
+
+def test_parse_code_switched_fish_price():
+    res = parse_voice_query("Aaj Hilsa ka market price koto?", lang_code="bn")
+    assert res.intent == "FISH_PRICE"
+    assert res.fish_id == "hilsa"
+
+    res_digha = parse_voice_query("Aaj Digha-y ilish-er dam koto?", lang_code="bn")
+    assert res_digha.intent == "FISH_PRICE"
+    assert res_digha.fish_id == "hilsa"
+    assert res_digha.harbour_id == "digha"
+
+
+def test_parse_catch_english_and_bengali_digits():
+    res = parse_voice_query("I caught 20 kg of Hilsa and sold it for â‚¹600 per kg", lang_code="en")
+    assert res.intent == "LOG_CATCH"
+    assert res.quantity_kg == 20.0
+    assert res.price_per_kg == 600
+    assert res.needs_confirmation is True
+
+    res_bn = parse_voice_query("à§¨à§¦ à¦•à§‡à¦œà¦¿ à¦‡à¦²à¦¿à¦¶ à§¬à§¦à§¦ à¦Ÿà¦¾à¦•à¦¾ à¦¬à¦¿à¦•à§à¦°à¦¿", lang_code="bn")
+    assert res_bn.intent == "LOG_CATCH"
+    assert res_bn.quantity_kg == 20.0
+    assert res_bn.price_per_kg == 600
+
+
+def test_noise_or_empty_returns_unknown_low_confidence():
+    assert parse_voice_query(" ", lang_code="ta").intent == "UNKNOWN"
+    noise = parse_voice_query("hmm uhh noise", lang_code="kn")
+    assert noise.intent == "UNKNOWN"
+    assert noise.confidence == "LOW"
+
+
+def test_api_works_without_env_keys_and_never_fakes_safe(tmp_path, monkeypatch):
+    monkeypatch.setenv("DB_PATH", str(tmp_path / "test_jaal_bol.db"))
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("OPENWEATHER_API_KEY", raising=False)
+
+    with TestClient(app) as client:
+        # Root main screen loads
+        home = client.get("/")
+        assert home.status_code == 200
+        assert "Jaal Bol" in home.text
+
+        # Health reports missing keys cleanly without crashing
+        health = client.get("/api/health")
+        assert health.status_code == 200
+        assert health.json()["integrations"]["gemini_ai"] == "key not set"
+
+        # Unavailable harbour never returns SAFE
+        missing_weather = client.post(
+            "/api/voice/query",
+            json={"transcript": "Nagapattinam sea weather", "lang": "en"},
+        )
+        assert missing_weather.status_code == 200
+        body = missing_weather.json()
+        assert body["card"]["safety_level"] == "UNAVAILABLE"
+        assert "Do not assume it is safe" in body["spoken_message"]
+
+        # Digha Hilsa price comparison
+        price_res = client.post(
+            "/api/voice/query",
+            json={"transcript": "Aaj Digha-y ilish-er dam koto?", "lang": "bn"},
+        )
+        assert price_res.status_code == 200
+        comp = price_res.json()["card"]["comparison"]
+        assert comp["primary_quote"]["price_per_kg"] == 600
+        assert comp["best_nearby_quote"]["price_per_kg"] > 600
+
+        # Catch confirm & persist flow
+        catch_q = client.post(
+            "/api/voice/query",
+            json={"transcript": "I caught 20 kg of Hilsa and sold it for â‚¹600 per kg", "lang": "en"},
+        )
+        draft = catch_q.json()["card"]["draft"]
+        assert draft["total_inr"] == 12000
+
+        saved = client.post("/api/entries", json={**draft, "is_synced": False})
+        assert saved.status_code == 200
+
+        entries = client.get("/api/entries").json()
+        assert entries["total_earnings_inr"] == 12000
+        assert entries["pending_sync_count"] == 1
+
+        synced = client.post("/api/entries/sync").json()
+        assert synced["synced_count"] == 1
