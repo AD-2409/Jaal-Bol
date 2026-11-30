@@ -1,0 +1,16 @@
+{
+  "name": "Jaal Bol — Voice Assistant for Fishers",
+  "short_name": "Jaal Bol",
+  "description": "Multilingual voice-first assistant for sea safety, daily fish prices, and catch earnings.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F8FA",
+  "theme_color": "#0B3C5D",
+  "icons": [
+    {
+      "src": "/static/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
